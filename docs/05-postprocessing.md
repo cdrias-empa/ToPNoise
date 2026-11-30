@@ -126,7 +126,7 @@ The wheel transverse and rail longitudinal radii of curvature are assumed infini
 
 **4 & 5 — Add/remove**
 
-Add or remove the defined train speed and wheel load to/from the parameter table.
+Add or remove the defined train speed and wheel load to/from the parameters table.
 
 **6 — Parameter sets table**
 
