@@ -1,4 +1,4 @@
-## 5.1 Overview
+## 3.1 Overview
 
 The Wheelset FE module simulates the dynamics of a 3D railway wheelset. The harmonic response of the wheelset is calculated for a **unit force** applied at the wheel/rail contact in **vertical and lateral directions** separately. The main outputs are:
 
@@ -21,7 +21,7 @@ The graphical interface is divided into three tabs:
 - **Modes and properties**
 - **Execution**
 
-## 5.2 General
+## 3.2 General
 
 The **General** tab defines the simulation name, the output location, and whether the wheelset modes are calculated or reused from a previous simulation.
 
@@ -48,7 +48,7 @@ If **Compute modes** is selected, the wheelset modes are calculated.
 **5 — Existing modes folder**  
 If **Compute modes** is not selected, select an existing `Modes` folder. This allows previously calculated modes to be reused without repeating the modal calculation.
 
-## 5.3 Modes and properties
+## 3.3 Modes and properties
 
 The **Modes and properties** tab defines the wheelset geometry, material properties and the settings used for the frequency response.
 
@@ -117,7 +117,7 @@ A separate simulation is added to the queue for each selected force position.
 **7 — Frequency range**  
 Set the minimum and maximum frequencies of the calculated frequency response. The modal basis is calculated to **1.5 times the maximum frequency** including the rigid-body modes.
 
-## 5.4 Execution
+## 3.4 Execution
 
 ![Wheelset FE — Execution tab](images/05-03-wheelset-execution.png)
 
@@ -135,7 +135,7 @@ Remove the selected simulations from the queue.
 
 When **Compute modes** is selected, the modal basis is calculated for the first contact position and reused for the remaining contact positions.
 
-## 5.5 Results
+## 3.5 Results
 
 For a simulation called `wheels_structural`, one folder is created for each selected wheel–rail contact position. The responses to the vertical and lateral unit forces are stored separately.
 
