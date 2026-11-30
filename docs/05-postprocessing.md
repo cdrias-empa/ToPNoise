@@ -318,7 +318,7 @@ where $N_c$ is the number of contact conditions included in the pass-by calculat
 > [!NOTE]
 > The averaging is done over the contact cases common to all detected components. For example, if the acoustic responses are available for 27 contact cases for the rail and wheel but only nine for the sleepers, only these nine contact cases are considered in the averaging.
 
-The spatial distribution of the overall sound pressure level is calculated for each available component and their total contribution. It is obtained by summing the squared sound pressures over the frequency bands:
+The spatial distribution of the overall sound pressure level is calculated for each available component and their total contribution. It is obtained by summing the squared sound pressures at each receiver over the frequency bands:
 
 ```math
 L_p(x)=10\log_{10}\left(
@@ -328,9 +328,9 @@ L_p(x)=10\log_{10}\left(
 
 where $p_j(x)$ is the sound pressure in the frequency band $j$ at the longitudinal position $x$ and $p_0$ is the reference sound pressure (20 µPa).
 
-For a constant, the distance between two consecutive receivers $\Delta x$can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting time history corresponds to the passage of a single axle in front of a stationary receiver. The pass-by of multiple axles is reconstructed as described in (7).
+For a constant train speed, the distance between two consecutive receivers $\Delta x$can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting time history corresponds to the passage of a single axle in front of a stationary receiver. The pass-by of multiple axles is reconstructed as described in (7).
 
-The pass-by calculation is performed separately for each combination of train speed and wheel load. Pass-by signals and spectra are calculated for unit roughness and, if available, for the applied roughness.
+The pass-by signals and spectra are calculated separately for each combination of train speed and wheel load, for unit roughness and, if available, for the applied contact filtered roughness.
 
 The frequency range considered in the pass-by calculation is 100 Hz to 5000 Hz.
 
@@ -344,22 +344,19 @@ The frequency range considered in the pass-by calculation is 100 Hz to 5000 Hz.
 
 Define the time window [s] over which the pass-by spectra are averaged.
 
-Knowing the train speed, the averaging time window $T$ is converted to a spatial averaging window of length $L$:
+For a source moving at a constant speed $v$ over a distance $L$, the temporal average of the squared sound pressure at a stationary receiver is approximated to the spatial average of the squared sound pressure along a line of receivers for a stationary source.
 
-```math
-L=vT
-```
+The averaging time window $T$ is converted to a spatial averaging window of length $L=vT$.
 
-The pass-by spectra are obtained by averaging the squared sound pressure in each frequency band over the spatial window:
+The one-third-octave pass-by spectra are obtained by averaging the squared sound pressures at all receivers within the spatial window $L$:
 
 ```math
 p_{j,\mathrm{eq}}^2=
 \frac{1}{L}\int_{-L/2}^{L/2}p_j^2(x)\,\mathrm{d}x
 ```
+This spatially-averaged SPL is equivalent to an $L_{\text{eq}}$ over the defined time window.
 
-This is equivalent to a temporal average of the squared sound pressure over the defined time window.
-
-The overall equivalent sound pressure level is obtained by summing the contributions of all frequency bands:
+The overall equivalent sound pressure level as a single-number quantity is obtained by summing the contributions of all frequency bands:
 
 ```math
 L_{\mathrm{eq}}=10\log_{10}\left(
@@ -369,7 +366,8 @@ L_{\mathrm{eq}}=10\log_{10}\left(
 
 If A-weighting is applied, the corresponding overall level is $L_{\mathrm{A,eq}}$.
 
-The averaging window is centred on the passage of the midpoint between the first and last axles at the receiver position.
+> [!NOTE]
+> The averaging window is centred on the passage of the midpoint between the first and last axles at the receiver position. 
 
 **7 — Axle positions**
 
@@ -377,7 +375,7 @@ Define the longitudinal positions of the train axles [m], separated by commas.
 
 For a single axle, enter `0`. For multiple axles, enter their positions relative to the first axle.
 
-The pass-by signal is constructed by shifting the spatial distribution of the squared sound pressure according to the axle positions and summing the contributions of the different axles incoherently. The spatial distribution is then converted to a time signal using the train speed.
+The pass-by of multiple train axles is obtained by replicating spatially/temporally shifted results of the single-axle and adding their contributions incoherently, i.e. add the squared sound pressure of each axle. This is done via convolution of the single-axle pass-by signal with an impulse train, in which the separation of the impulses corresponds to the axle distances.
 
 **8 — Apply A-weighting**
 
@@ -388,4 +386,4 @@ Select this option to apply A-weighting to the pass-by signals and spectra.
 Select this option to reuse the acoustic responses calculated in a previous post-processing case. Select its corresponding post-processing results folder.
 
 > [!NOTE]
-> If the selected case contains only the acoustic responses for unit roughness, the roughness can be applied and the pass-by can be calculated. If the roughness has already been applied, only the pass-by calculation is available.
+> If the selected case contains only the acoustic responses for unit roughness, the contact filtered roughness can be applied and the pass-by can be calculated. If the roughness has already been applied, only the pass-by calculation is available.
