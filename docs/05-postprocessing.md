@@ -303,6 +303,8 @@ The frequency range of the resulting acoustic response is limited to the common 
 
 Select this option to construct the pass-by signals and spectra for single or multiple train axles.
 
+The pass-by calculation is based on approximating the **moving source radiating to a stationary receiver by a stationary source radiating to a line of receivers distributed along the track**.
+
 The squared sound pressures are averaged over the different wheel/rail contact conditions:
 
 ```math
