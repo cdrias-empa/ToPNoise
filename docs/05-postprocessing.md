@@ -1,4 +1,4 @@
-## 7.1 Overview
+## 5.1 Overview
 
 The **Post-processing** module combines the structural and acoustic results of the track and wheels calculated with the previous FE and BE modules to predict rolling noise.
 
@@ -36,7 +36,7 @@ The graphical interface is divided into four tabs:
 - **Rolling noise**
 - **Execution**
 
-## 7.2 General
+## 5.2 General
 
 The **General** tab defines the case name and output location for the post-processing results.
 
@@ -52,7 +52,7 @@ The case name must not contain spaces or path separators.
 
 Select the folder where the post-processing results will be stored.
 
-## 7.3 Contact force
+## 5.3 Contact force
 
 The **Contact force** tab defines the inputs for the wheel/track interaction model.
 
@@ -171,7 +171,7 @@ Select this option to reuse the contact forces calculated in a previous post-pro
 
 Select the folder corresponding to the previous post-processing case. The contact-force files (`Interaction.h5`) are copied to the new case.
 
-## 7.4 Rolling noise
+## 5.4 Rolling noise
 
 The Rolling noise tab defines the inputs for the acoustic response scaling and pass-by calculations.
 
