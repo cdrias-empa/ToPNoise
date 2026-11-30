@@ -363,16 +363,7 @@ The one-third-octave pass-by spectra are obtained by averaging the squared sound
 ```
 where $j$ denotes the one-third-octave frequency band. This spatially-averaged SPL is equivalent to an $L_{\text{eq}}$ over the defined time window.
 
-The overall equivalent sound pressure level as a single-number quantity is obtained by adding contributions of all frequency bands:
-
-```math
-L_{\mathrm{eq}} =
-10\log_{10}\left(
-\frac{\sum\limits_{j}\left\langle\overline{p_j^2}\right\rangle}{p_0^2}
-\right)
-```
-
-If A-weighting is applied, the corresponding overall level is $L_{\mathrm{A,eq}}$.
+The overall equivalent sound pressure level as a single-number quantity $L_{\mathrm{eq}}$ is obtained by adding contributions of all frequency bands. If A-weighting is applied, the corresponding overall level is $L_{\mathrm{A,eq}}$.
 
 > [!NOTE]
 > The averaging window is centred on the passage of the midpoint between the first and last axles at the receiver position. 
