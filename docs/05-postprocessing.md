@@ -334,7 +334,7 @@ L_p(x)=10\log_{10}\left(
 
 where $p_j(x)$ is the sound pressure in the one-third-octave frequency band $j$ at the receiver position $x$ and $p_0$ is the reference sound pressure (20 µPa).
 
-For a constant train speed, the distance between two consecutive receivers $\Delta x$ can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting time history corresponds to the passage of a single axle in front of a stationary receiver. The pass-by of multiple axles is reconstructed as described in section (7).
+For a constant train speed, the distance between two consecutive receivers $\Delta x$ can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting time history corresponds to the passage of a single axle in front of a stationary receiver. The pass-by of multiple axles is reconstructed as described in section 7.
 
 The pass-by signals and spectra are calculated separately for each combination of train speed and wheel load, for unit roughness and, if available, for the applied contact filtered roughness.
 
