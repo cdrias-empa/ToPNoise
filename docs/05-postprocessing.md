@@ -285,7 +285,7 @@ W = W_{\mathrm{unit}} \, r^2 \, |H(k)|^2
 ```
 
 > [!NOTE]
-> The multiplication is done in one-third-octave bands. 
+> The multiplication is done in **one-third-octave** bands. 
 
 Select the text files containing the rail and/or wheel acoustic roughness spectra in **one-third-octave wavelength bands**. The roughness levels should correspond to the **RMS roughness** in each wavelength band, expressed in dB re 1 µm.
 
