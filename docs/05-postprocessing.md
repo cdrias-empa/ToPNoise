@@ -366,7 +366,7 @@ where $j$ denotes the one-third-octave frequency band. This spatially-averaged S
 The overall equivalent sound pressure level as a single-number quantity $L_{\mathrm{eq}}$ is obtained by adding contributions of all frequency bands. If A-weighting is applied, the corresponding overall level is $L_{\mathrm{A,eq}}$.
 
 > [!NOTE]
-> The averaging window is centred on the passage of the midpoint between the first and last axles at the receiver position. 
+> The averaging window is centred on the midpoint between the first and last axles. 
 
 **7 — Axle positions**
 
