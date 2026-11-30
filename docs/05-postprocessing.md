@@ -296,7 +296,7 @@ The roughness files should be in `.txt` format and contain the following columns
 | 1 | Centre wavelength of the band | m |
 | 2 | Roughness level | dB re 1 µm |
 
-The two columns must be separated by spaces or tabs. The files must not contain a header.
+The two columns must be separated by **spaces** or **tabs**. The files **must not contain a header**.
 
 If only one roughness file is provided, the roughness of the other component is assumed to be zero.
 
