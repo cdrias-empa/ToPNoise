@@ -368,7 +368,7 @@ The overall equivalent sound pressure level as a single-number quantity is obtai
 ```math
 L_{\mathrm{eq}} =
 10\log_{10}\left(
-\frac{\sum_j \left\langle\overline{p_j^2}\right\rangle}{p_0^2}
+\frac{\sum\limits_{j}\left\langle\overline{p_j^2}\right\rangle}{p_0^2}
 \right)
 ```
 
