@@ -305,7 +305,7 @@ Select this option to construct the pass-by signals and spectra for single or mu
 
 The pass-by calculation is based on approximating the **moving source radiating to a stationary receiver by a stationary source radiating to a line of receivers distributed along the track**.
 
-The squared sound pressures are averaged over the different wheel/rail contact conditions:
+For each component, the one-third octave bands squared sound pressures are averaged over the different wheel/rail contact conditions:
 
 ```math
 \overline{p^2} =
@@ -315,11 +315,9 @@ The squared sound pressures are averaged over the different wheel/rail contact c
 
 where $N_c$ is the number of contact conditions included in the pass-by calculation.
 
-Only contact conditions for which the acoustic responses of all detected components are available are included in the averaging.
+The averaging is done over the contact cases common to all detected components. For example, if the acoustic responses are available for 27 contact cases for the rail and wheel but only nine for the sleepers, only these nine contact cases are considered in the averaging.
 
-The pass-by is reconstructed from the acoustic responses calculated at the 501 receivers distributed along the track, from −25 m to +25 m with a spacing of 0.1 m. At each receiver, the sound pressure spectrum is available in one-third-octave bands.
-
-The overall sound pressure level as a function of the longitudinal distance is obtained by summing the squared sound pressures over the frequency bands:
+The spatial distribution of the overall sound pressure level is calculated for each available component and their total contribution. It is obtained by summing the squared sound pressures over the frequency bands:
 
 ```math
 L_p(x)=10\log_{10}\left(
@@ -329,13 +327,7 @@ L_p(x)=10\log_{10}\left(
 
 where $p_j(x)$ is the sound pressure in the frequency band $j$ at the longitudinal position $x$ and $p_0$ is the reference sound pressure (20 µPa).
 
-Knowing the train speed, the distance between two consecutive receivers can be converted to a time step:
-
-```math
-\Delta t=\frac{\Delta x}{v}
-```
-
-This allows the reconstruction of the pass-by signal at a fixed receiver position.
+For a constant, the distance between two consecutive receivers $\Delta x$can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting time history corresponds to the passage of a single axle in front of a stationary receiver. The pass-by of multiple axles is reconstructed as described in (7).
 
 The pass-by calculation is performed separately for each combination of train speed and wheel load. Pass-by signals and spectra are calculated for unit roughness and, if available, for the applied roughness.
 
