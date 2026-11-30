@@ -206,7 +206,7 @@ p_{\mathrm{wheel}}^2
 ```
 
 > [!NOTE]
-> The scaling step is done separately for the rail, sleepers and wheel and therefore does not require the acoustic transfer functions of all three components.
+> The scaling step is done separately for the rail, sleepers and wheel and therefore does not require the acoustic transfer functions of all three components. The total results comprise the contribution of selected components only. 
 
 **2 — Detected acoustic cases**
 
