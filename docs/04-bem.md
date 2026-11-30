@@ -1,4 +1,4 @@
-## 6.1 Overview
+## 4.1 Overview
 
 The Boundary Elements Method (BEM) module calculates the acoustic radiation of the **rail, sleepers and wheel** from the vibration fields calculated with the FE models. Similar to the structural models, the acoustic calculation is carried out separately using the vibration fields obtained for **vertical and lateral unit forces**.
 
@@ -31,7 +31,7 @@ The graphical interface is divided into four tabs:
 - **Wheel**
 - **Execution**
 
-## 6.2 General
+## 4.2 General
 
 The **General** tab defines the output location, receiver positions, computational backend and force directions used for the acoustic calculations.
 
@@ -75,7 +75,7 @@ Select the force directions to be considered in the acoustic calculation: **vert
 > [!NOTE]
 > Running both directions is necessary for the full rolling noise prediction workflow.
 
-## 6.3 Track
+## 4.3 Track
 
 The **Track** tab defines the input structural response and the BE calculation settings for the **rail and sleepers**.
 
@@ -171,7 +171,7 @@ Leave the field empty if no surface should be excluded from the acoustic radiati
 
 Select this option to export the interpolated vibration field on the complete BE mesh in VTK format for visualization (with ParaView for example).
 
-## 6.4 Wheel
+## 4.4 Wheel
 
 The **Wheel** tab defines the input structural response and the BE calculation settings for the **wheel**.
 
@@ -234,7 +234,7 @@ Increasing the number of workers can reduce the calculation time, provided that 
 
 Select this option to export the interpolated vibration field on the wheel BE mesh in VTK format for visualization (with ParaView for example).
 
-## 6.5 Execution
+## 4.5 Execution
 
 The **Execution** tab defines the components to be calculated and manages the simulation queue.
 
@@ -280,7 +280,7 @@ If a simulation fails, the remaining queued simulations continue to run.
 
 Remove the selected simulation from the queue.
 
-## 6.6 Results
+## 4.6 Results
 
 The BE results are stored separately for each component, contact condition and force direction.
 
