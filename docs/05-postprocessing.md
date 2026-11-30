@@ -194,7 +194,7 @@ p_yF_y +
 p_zF_z
 ```
 
-where $p_y$ and $p_z$ are the acoustic transfer functions for vertical and lateral unit forces, respectively.
+where $p_y$ and $p_z$ are the sound pressure transfer functions for vertical and lateral unit forces, respectively.
 
 The resulting pressure spectra are converted to **one-third-octave bands** and the contributions of the different components are summed **incoherently**:
 
