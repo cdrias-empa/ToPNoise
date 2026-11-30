@@ -271,7 +271,7 @@ The finite size of the wheel/rail contact patch reduces the excitation from roug
 
 where $a$ is the semi-axis of the contact patch in the rolling direction and $k$ is the roughness wavenumber.
 
-For each component (rail, sleepers and wheel) and their total contribution, the squared sound pressure and sound power for unit roughness are multiplied with the contact filtered combined roughness:
+For each component (rail, sleepers and wheel) and their total contribution, the squared sound pressure for unit roughness and sound power for squared unit roughness are multiplied with the squared contact-filtered combined roughness:
 
 ```math
 p^2 = p_{\mathrm{unit}}^2 \, r^2 \, |H(k)|^2
@@ -303,7 +303,10 @@ The frequency range of the resulting acoustic response is limited to the common 
 
 Select this option to construct the pass-by signals and spectra for single or multiple train axles.
 
-The pass-by calculation is based on approximating the **moving source radiating to a stationary receiver by a stationary source radiating to a line of receivers distributed along the track**.
+The pass-by calculation is based on approximating the **moving source radiating to a stationary receiver by a stationary source radiating to a line of receivers distributed along the track**. 
+
+> [!NOTE]
+> **Doppler effects** of source motion are excluded in this static approach.
 
 For each component, the one-third octave bands squared sound pressures are averaged over the different wheel/rail contact conditions:
 
@@ -328,14 +331,14 @@ L_p(x)=10\log_{10}\left(
 
 where $p_j(x)$ is the sound pressure in the frequency band $j$ at the longitudinal position $x$ and $p_0$ is the reference sound pressure (20 µPa).
 
-For a constant train speed, the distance between two consecutive receivers $\Delta x$can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting time history corresponds to the passage of a single axle in front of a stationary receiver. The pass-by of multiple axles is reconstructed as described in (7).
+For a constant train speed, the distance between two consecutive receivers $\Delta x$ can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting time history corresponds to the passage of a single axle in front of a stationary receiver. The pass-by of multiple axles is reconstructed as described in (7).
 
 The pass-by signals and spectra are calculated separately for each combination of train speed and wheel load, for unit roughness and, if available, for the applied contact filtered roughness.
 
 The frequency range considered in the pass-by calculation is 100 Hz to 5000 Hz.
 
 > [!NOTE]
-> The pass-by calculation currently requires the predefined receiver distributions (M75 or M3) described in Chapter 6.
+> The pass-by calculation currently requires the predefined receiver distributions (M75 or M3), consisting of 501 receivers distributed along the track from −25 m to +25 m with a spacing of 0.1 m.
 
 > [!WARNING]
 > **TODO:** Adapt the pass-by calculation to read the receiver positions from the acoustic results files instead of using a fixed receiver distribution.
@@ -344,7 +347,7 @@ The frequency range considered in the pass-by calculation is 100 Hz to 5000 Hz.
 
 Define the time window [s] over which the pass-by spectra are averaged.
 
-For a source moving at a constant speed $v$ over a distance $L$, the temporal average of the squared sound pressure at a stationary receiver is approximated to the spatial average of the squared sound pressure along a line of receivers for a stationary source.
+For a source moving at a constant speed $v$ over a distance $L$, the temporal average of the squared sound pressure at a stationary receiver is approximated by the spatial average of the squared sound pressure along a line of receivers for a stationary source.
 
 The averaging time window $T$ is converted to a spatial averaging window of length $L=vT$.
 
