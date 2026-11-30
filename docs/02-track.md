@@ -1,4 +1,4 @@
-# 4. Track: Multi-Sleeper Model
+# 2. Track: Multi-Sleeper Model
 
 **Checklist for this chapter**
 
@@ -8,9 +8,9 @@
 - [ ] On the **Parts and materials** tab: I have chosen the material files of the rail pad and of the ballast.
 - [ ] On the **Simulation setup** tab: I have chosen the force positions, the FRF type and the frequencies, and ticked the extraction of the rail and sleeper displacement fields if I will run the Boundary Element module.
 - [ ] I have clicked **Add simulation to list**, then **Simulate all**.
-- [ ] The result folders contain the files of section 4.9.
+- [ ] The result folders contain the files of section 2.9.
 
-## 4.1 What this module does
+## 2.1 What this module does
 
 The Multi-Sleeper Model computes how a **railway track vibrates when a force acts at the wheel–rail contact**. It is a three-dimensional finite-element model of a long track, solved with Code_Aster.
 
@@ -30,12 +30,12 @@ For each force position that you choose, and for a vertical and a lateral force,
 
 <!-- TODO: measure the memory and the computation time of a typical calculation on the reference case. -->
 
-## 4.2 What you need before you start
+## 2.2 What you need before you start
 
-- A folder inside your home directory for the results, and an empty folder for the working files (section 4.5).
-- Two **material files** for the rail pad and two for the ballast: the Young's modulus and the damping as a function of frequency. The module supplies a set of them (section 4.6).
+- A folder inside your home directory for the results, and an empty folder for the working files (section 2.5).
+- Two **material files** for the rail pad and two for the ballast: the Young's modulus and the damping as a function of frequency. The module supplies a set of them (section 2.6).
 
-## 4.3 Open the module
+## 2.3 Open the module
 
 In the launcher, click **Multi-Sleeper Model** (chapter 3). A terminal window opens, then the window **Multi-sleeper model**.
 
@@ -43,13 +43,13 @@ The window has four tabs on the left: **Modes definition**, **Execution paramete
 
 > **The fields of the tab *Parts and materials* are greyed out at first.** They become available when you tick *Compute eigenmodes* on the first tab, because the modes depend on these parts and materials. The figures of this chapter are taken with this box ticked.
 
-## 4.4 Step 1: the *Modes definition* tab
+## 2.4 Step 1: the *Modes definition* tab
 
 ![Modes definition tab of the Multi-Sleeper Model](images/04-01-track-modes.png)
 
-*Figure 4.1 — The Modes definition tab, with Compute eigenmodes ticked.*
+*Figure 2.1 — The Modes definition tab, with Compute eigenmodes ticked.*
 
-1. **Compute eigenmodes**: tick it when **no modal basis exists yet for the parts and materials you want** (not only the very first time): the modes of the macro-element (Phase I) are then computed before the main calculation. **The modes change as soon as the rail type, a material or any other part changes**, so a new track needs new modes. Untick it only to **reuse the modes of an earlier simulation**: the track is then exactly the one of that simulation (section 4.10).
+1. **Compute eigenmodes**: tick it when **no modal basis exists yet for the parts and materials you want** (not only the very first time): the modes of the macro-element (Phase I) are then computed before the main calculation. **The modes change as soon as the rail type, a material or any other part changes**, so a new track needs new modes. Untick it only to **reuse the modes of an earlier simulation**: the track is then exactly the one of that simulation (section 2.10).
 2. **Select folder with existing modes…**: for the reuse. Choose the folder `Modes` of an earlier simulation.
 3. **Debug mode**: the terminal windows of the calculation do not close when they are finished, so that you can read them. Use it to look for an error. **The calculation continues only when you close these windows by hand.**
 4. **Largest frequency (Hz)**: the modes are computed up to this frequency. According to the help text of the window, 15 000 Hz (the default) is enough for a calculation up to 1500 Hz, and with under-sleeper pads (USPs) 25 000 Hz is advised to get converged results up to 2000 Hz.
@@ -61,11 +61,11 @@ The window has four tabs on the left: **Modes definition**, **Execution paramete
 
 <!-- TODO: say in which cases the defaults of fields 4 to 7 should be changed, with the developers (confirmed by the developer of the method: the meaning of the two bases and of the cut-off). -->
 
-## 4.5 Step 2: the *Execution parameters* tab
+## 2.5 Step 2: the *Execution parameters* tab
 
 ![Execution parameters tab of the Multi-Sleeper Model](images/04-02-track-execution.png)
 
-*Figure 4.2 — The Execution parameters tab.*
+*Figure 2.2 — The Execution parameters tab.*
 
 1. **Simulation name**: a name for this study, for example `track_study`. It must not contain spaces, `/` or `\`. A folder with this name is created in the results folder.
 2. **Save results to**: click **Select folder…** and choose an existing folder inside your home directory.
@@ -92,7 +92,7 @@ The window has four tabs on the left: **Modes definition**, **Execution paramete
 <!-- TODO(fix pending M1): same issue: with the current check, the default values of the jobs and of the CPUs always fail it. -->
 <!-- TODO: explain how to choose the fields 10 to 13 (convergence), with the developers. -->
 
-## 4.6 Step 3: the *Parts and materials* tab
+## 2.6 Step 3: the *Parts and materials* tab
 
 This tab describes the track. It has seven tabs of its own. The fields are available only when *Compute eigenmodes* is ticked, and the options *USPs* and *Rail Dampers* only when they are ticked as well.
 
@@ -129,7 +129,7 @@ The module supplies the material files of several rail pads, ballasts and USPs. 
 
 ![Rail pads tab of the Multi-Sleeper Model](images/04-03-track-railpads.png)
 
-*Figure 4.3 — The Rail pads tab.*
+*Figure 2.3 — The Rail pads tab.*
 
 1. **Young's modulus…** and
 2. **Damping (tanD)…**: choose the two material files of the rail pad. **They are required.**
@@ -143,7 +143,7 @@ The module supplies the material files of several rail pads, ballasts and USPs. 
 
 ![Ballast tab of the Multi-Sleeper Model](images/04-04-track-ballast.png)
 
-*Figure 4.4 — The Ballast tab.*
+*Figure 2.4 — The Ballast tab.*
 
 1. **Young's modulus…** and
 2. **Damping (tanD)…**: the two material files of the ballast. **They are required.**
@@ -180,11 +180,11 @@ The rail dampers are placed at mid-span. Each of K1–K3 and C1–C3 is a list o
 
 <!-- TODO: add the typical values of a complete study (reference case), and say which meshes are supplied for the rail types. -->
 
-## 4.7 Step 4: the *Simulation setup* tab
+## 2.7 Step 4: the *Simulation setup* tab
 
 ![Simulation setup tab of the Multi-Sleeper Model](images/04-05-track-setup.png)
 
-*Figure 4.5 — The Simulation setup tab, and the list of simulations with its buttons.*
+*Figure 2.5 — The Simulation setup tab, and the list of simulations with its buttons.*
 
 **Parameters**
 
@@ -214,12 +214,12 @@ The rail dampers are placed at mid-span. Each of K1–K3 and C1–C3 is a list o
 
 12. **The list**: the simulations that are ready to run. Click one to see its parameters in the tabs.
 13. **X**: removes the selected simulation from the list. The buttons **▲** and **▼** next to it change the order.
-14. **Add simulation to list**: checks all the tabs, and adds the simulation (section 4.8).
+12. **Add simulation to list**: checks all the tabs, and adds the simulation (section 4.8).
 15. **Update selected simulation**: applies the current values of the tabs to the selected simulation.
 16. **Simulate all**: runs all the simulations of the list, in the order of the list.
 17. **Show mesh**: opens Salome-Meca to show the mesh of the selected simulation.
 
-## 4.8 Step 5: add to the list and run
+## 2.8 Step 5: add to the list and run
 
 1. Check that the fields of the four tabs are filled in.
 2. Click **Add simulation to list**.
@@ -228,19 +228,19 @@ The rail dampers are placed at mid-span. Each of K1–K3 and C1–C3 is a list o
 
    **Expected result**: one line in the list **for each force position you ticked**, called `<simulation name>/<position>`, for example `track_study/midSpan_nominal`. Each line runs **two calculations**: first the lateral, then the vertical response. If you compute the modes, they are computed once, for the first line; the next lines reuse them.
 
-   At this moment the module writes the folders and the parameter files of the simulation (section 4.9).
+   At this moment the module writes the folders and the parameter files of the simulation (section 2.9).
 3. Click **Simulate all**.
 
-   **Expected result**: at the start, **two terminal windows** open for the calculation of the modal bases (if *Compute eigenmodes* is ticked). When they are finished, the windows of the harmonic simulation appear, one for each job (frequency band) that can run at the same time, according to what you asked and to what the computer allows (section 4.5). The windows close when their job ends, unless *Debug mode* is on: in that case, close them by hand, otherwise the calculation does not continue. **The window of the module does not respond while the calculation runs**: wait, and do not close it.
+   **Expected result**: at the start, **two terminal windows** open for the calculation of the modal bases (if *Compute eigenmodes* is ticked). When they are finished, the windows of the harmonic simulation appear, one for each job (frequency band) that can run at the same time, according to what you asked and to what the computer allows (section 2.5). The windows close when their job ends, unless *Debug mode* is on: in that case, close them by hand, otherwise the calculation does not continue. **The window of the module does not respond while the calculation runs**: wait, and do not close it.
 
 <!-- TODO(fix pending M2): the window does not respond during the calculation. -->
 <!-- TODO: typical duration of a calculation with the default parameters (reference case). -->
 
-If a calculation does not end properly, a message appears in the terminal window of the module, and the rest of that line is skipped (for example the vertical calculation, if the lateral one failed). The next lines of the list are still run, so a failure of the line that computes the modes makes the next lines fail too. The Code_Aster messages of each calculation are in its folder `Messages` (section 4.9).
+If a calculation does not end properly, a message appears in the terminal window of the module, and the rest of that line is skipped (for example the vertical calculation, if the lateral one failed). The next lines of the list are still run, so a failure of the line that computes the modes makes the next lines fail too. The Code_Aster messages of each calculation are in its folder `Messages` (section 2.9).
 
 If the folder of a calculation already exists, it is **overwritten without asking** when that calculation starts.
 
-## 4.9 The results
+## 2.9 The results
 
 For a simulation called `track_study`, with the force position *Mid-span / Nominal* and the modes computed, the results folder contains:
 
@@ -276,24 +276,24 @@ The folders of the contact cases are called `midSpan_`, `quarterSpan_` or `onSle
 
 <!-- TODO: expected FRF at the contact point for the reference case (shape, order of magnitude). -->
 
-## 4.10 Reuse the modes, and add a force position later
+## 2.10 Reuse the modes, and add a force position later
 
 The modes (Phase I) are the long part. They do not depend on the force position or on the frequencies, but they **do depend on the rail type, the materials and all the other parts**: reuse them only for exactly the same track, and compute new ones when any of these changes. To add a position without computing them again:
 
 1. On the **Modes definition** tab, untick **Compute eigenmodes** and click **Select folder with existing modes…**. Choose the folder `Modes` of the earlier simulation.
 2. The tabs are filled in from that simulation, and the parts cannot be changed.
 3. On the **Execution parameters** tab, enter the **same simulation name and the same results folder** as before, so that the new folder is created next to the existing ones.
-4. On the **Simulation setup** tab, tick only the new force position, then add to the list and run.
+2. On the **Simulation setup** tab, tick only the new force position, then add to the list and run.
 
 <!-- TODO(fix pending M3): check what happens to an existing Modes folder when a simulation with the same name is added with Compute eigenmodes ticked: the code deletes it when the simulation is added. -->
 
-## 4.11 Custom inputs (advanced)
+## 2.11 Custom inputs (advanced)
 
 The group **Custom inputs** replaces the predefined positions: you give your own *force node label*, the direction of the force (*Vert* positive towards the ground, *Lat* positive outwards; only the direction counts, the force is always 1 N), the **FRF nodes** (button *Select FRF node(s)*) and the **sleepers** from which the FRFs are extracted (button *Select FRF sleeper*). It produces a single calculation, called `custom`, and no TDR.
 
 This mode does not give the folder names that the next modules expect. Use it only to study the track itself.
 
-## 4.12 What the next modules need from this chapter
+## 2.12 What the next modules need from this chapter
 
 - The **Boundary Element** module (chapter 6) reads, for each contact case, the folders `vert/Outputs` and `lat/Outputs` (the displacement fields) and the file `parameters.json` of the folders `vert` and `lat`. It needs the extraction of the rail and sleeper fields to have been ticked, and at least 45 sleeper bays on each side.
 - The **Post-processing** module (chapter 7) reads `FRF.txt` and the file `parameters_vert.json` and `parameters_lat.json` of each contact case. Choose the **simulation folder** (`track_study`) in its *Track folder* field, not a contact case.
