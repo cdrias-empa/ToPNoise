@@ -247,7 +247,7 @@ The total radiated sound power is obtained by summing the sound power radiated b
 
 **4 — Roughness**
 
-Select this option to apply the contact filtered combined roughness of the wheel and rail to the acoustic responses calculated for unit roughness.
+Select this option to apply the **contact filtered combined roughness** of the wheel and rail to the acoustic responses calculated for unit roughness.
 
 The wheel and rail roughness are assumed to be uncorrelated and are combined as:
 
