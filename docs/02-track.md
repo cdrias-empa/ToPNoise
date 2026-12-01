@@ -49,11 +49,11 @@ Select this option to keep the terminal windows open after the modal calculation
 
 **4 — Largest frequency (Hz)**
 
-Define the maximum frequency up to which the eigenmodes of the macro-element are calculated. This frequency should be sufficiently higher than the maximum frequency of the harmonic response calculation to ensure convergence of the modal solution.
+Define the maximum frequency up to which the eigenmodes of the macro-element are calculated. This frequency should be sufficiently higher than the maximum frequency of the harmonic response calculation to ensure convergence of the modal solution. As a general recommendation, use at least **1.5 times the maximum frequency** of the harmonic response calculation.
 
 **5 & 6 — Frequency for freq-dep materials base I and II (Hz)**
 
-To account for the frequency-dependent stiffness of the rail pads, ballast and USPs, two modal bases are calculated. For each modal basis, the stiffness matrix of the macro-element is evaluated at a given reference frequency:
+The harmonic simulation uses frequency dependent material properties for the rail pads, ballast and USPs. However, the modal basis calculation requires constant stiffness. Therefore, to account for the frequency variation, the module computes **two modal bases**, each using material properties taken at a given reference frequency:
 
 - **Base I:** modal basis used for the low-frequency range (default reference frequency: 1000 Hz);
 - **Base II:** modal basis used for the high-frequency range (default reference frequency: 3500 Hz).
@@ -65,3 +65,5 @@ Define the frequency separating the two ranges. Base I is used for frequencies u
 **8 — Number of CPUs**
 
 Define the number of CPUs allocated to the calculation of each modal basis. The two modal calculations are executed in parallel.
+
+
