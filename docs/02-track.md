@@ -26,3 +26,44 @@ The graphical interface is divided into four tabs:
 - **Execution parameters**
 - **Parts and materials**
 - **Simulation setup**
+
+## 2.2 Modes definition
+
+The **Modes definition** tab defines the parameters used for the modal calculation of the macro-element (Phase I).
+
+![Multi-Sleeper Model — Modes definition tab](images/04-01-track-modes.png)
+
+**1 — Compute eigenmodes**
+
+Select this option to calculate the eigenmodes of the macro-element. The modes are calculated with fixed boundary conditions at the rail and sleeper interfaces.
+
+A new modal calculation is required when the geometry or material properties of the track are modified.
+
+**2 — Select folder with existing modes**
+
+If **Compute eigenmodes** is not selected, select an existing `Modes` folder. This allows previously calculated modes to be reused without repeating Phase I.
+
+In this case, the track geometry, material properties and modal calculation parameters are taken from the previous simulation.
+
+**3 — Debug mode**
+
+Select this option to keep the terminal windows open after the modal calculation. The simulation proceeds once the terminal windows are closed manually.
+
+**4 — Largest frequency (Hz)**
+
+Define the maximum frequency up to which the eigenmodes of the macro-element are calculated. This frequency should be sufficiently higher than the maximum frequency of the harmonic response calculation to ensure convergence of the modal solution.
+
+**5 & 6 — Frequency for freq-dep materials base I and II (Hz)**
+
+To account for the frequency-dependent stiffness of the rail pads, ballast and USPs, two modal bases are calculated. For each modal basis, the stiffness matrix of the macro-element is evaluated at a given reference frequency:
+
+- **Base I:** modal basis used for the low-frequency range (default reference frequency: 1000 Hz);
+- **Base II:** modal basis used for the high-frequency range (default reference frequency: 3500 Hz).
+
+**7 — CutOff frequency between base I and II (Hz)**
+
+Define the frequency separating the two ranges. Base I is used for frequencies up to and including the cut-off frequency, and Base II for frequencies above it. The default cut-off frequency is 3000 Hz.
+
+**8 — Number of CPUs**
+
+Define the number of CPUs allocated to the calculation of each modal basis. The two modal calculations are executed in parallel.
