@@ -165,7 +165,7 @@ The frequency-dependent material properties of the rail pads, USPs and ballast a
 
 Each file contains two columns separated by a space, without a header.
 
-You can provide your own material properties or choose from the properties files available in the `MaterialsProperties` folder.
+You can provide your own material properties or choose from the files available in the `MaterialsProperties` folder.
 
 ### Rails
 
@@ -176,18 +176,18 @@ Select **Custom** to use your own rail mesh in MED format.
 Define the Young's modulus, Poisson's ratio, loss factor and density of the rail.
 
 > [!NOTE]
-> - Using a Custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail meshes.
+> - Using a custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail meshes.
 > - The rail and sleeper geometries are linked. When using a custom rail profile, a corresponding custom sleeper mesh must also be provided.
 
 ### Rail pads
 
 ![Multi-Sleeper Model — Rail pads tab](images/04-03-track-railpads.png)
 
-**1 & 2 — Young's modulus and Damping (tanD)**
+**1 — Material properties**
 
 Select the files containing the frequency-dependent material properties of the rail pad.
 
-Some material properties are available for different rail pad types: 
+Material property files are available for the following rail pad types:
 
 | Material | Young's modulus | Damping |
 |---|---|---|
@@ -197,31 +197,19 @@ Some material properties are available for different rail pad types:
 | Soft polyurethane | `E_PUsoft.csv` | `tanD_PUsoft.csv` |
 | Damping pad | `E_damped.csv` | `tanD_damped.csv` |
 
-**3 — Poisson's ratio**
+Define Poisson's ratio and density of the rail pad.
 
-Define the Poisson's ratio of the rail pad material.
-
-**4 — Density (kg/m³)**
-
-Define the density of the rail pad material.
-
-**5 — Mesh**
+**2 — Geometry and mesh**
 
 Two options are available:
 
 - **SingleMat:** predefined rail pad mesh with a thickness of 7 mm;
-- **Custom:** user-defined rail pad mesh.
-
-**6 — Select custom pad mesh**
-
-Select the corresponding MED file when using a custom rail pad.
-
-**7 — Thickness (mm)**
+- **Custom:** user-defined rail pad mesh. Select the corresponding MED file when using a custom rail pad.
 
 Define the thickness of the rail pad. This value can only be modified when using a custom mesh and must correspond to the thickness of the selected mesh.
 
 > [!NOTE]
-> The hard and soft EVA rail pads use the same material properties but have different geometries. A custom mesh is required for the soft EVA rail pad.
+> - For the rail pads as well, using a custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail pad meshes.
 
 ### Sleepers
 
@@ -229,7 +217,7 @@ Two predefined meshes of the **B91 concrete sleeper** are available, correspondi
 
 Select **Custom** to use your own sleeper mesh in MED format.
 
-The sleeper material is modelled as an **orthotropic material**, with three Young's moduli defined in the three principal material directions. Define these moduli, the Poisson's ratio, loss factor and density of the sleeper material.
+The sleeper model uses **orthotropic material** properties, with three Young's moduli E1, E2 and E3 defined in the three principal material directions, longitudinal (along the the reinforcement of the sleeper), vertical and lateral, respectively. Define also Poisson's ratio, loss factor and density of the sleeper.
 
 The **Height** corresponds to the vertical distance between the bottom of the sleeper and the centre of the surface in contact with the rail pad. The default value for the B91 sleeper is 214 mm.
 
