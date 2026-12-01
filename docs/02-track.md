@@ -213,6 +213,8 @@ Define the thickness of the rail pad. This value can only be modified when using
 
 ### Sleepers
 
+![Multi-Sleeper Model — Rail pads tab](images/04-04-track-sleepers.png)
+
 Two predefined meshes of the **B91 concrete sleeper** are available, corresponding to the 60E2 and 54E2 rail profiles. The appropriate mesh is selected automatically according to the rail type.
 
 Select **Custom** to use your own sleeper mesh in MED format.
