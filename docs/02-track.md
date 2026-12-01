@@ -9,7 +9,7 @@ The track module offers two modes of calculation:
 
 Each macro-element represents one half of the track over one sleeper spacing and includes the rail, rail pad, clamps, half-sleeper, ballast and, optionally, an under-sleeper pad (USP). The complete track consists of 400 sleepers, corresponding to a track length of 240 m for a sleeper spacing of 600 mm. The rail, rail pads, sleepers and USPs are modelled using **3D solid elements**, whereas the ballast and clamps are represented by spring-damper elements.
 
-For structural response of the track is calculated in two main steps:
+The structural response of the track is calculated in two main steps:
 
 1. calculation or reuse of the vibration modes of the macro-element (Phase I);
 2. assembly of the complete track using dynamic substructuring and calculation of its harmonic response (Phase II).
@@ -45,7 +45,7 @@ In this case, the track geometry, material properties and modal calculation para
 
 **3 — Debug mode**
 
-Select this option to keep the terminal windows open after the modal calculation. This keeps the error(s) visible for dubugging. **The simulation continues only when the terminal windows are closed manually**.
+Select this option to keep the terminal windows open after the modal calculation. This keeps the error(s) visible for debugging. **The simulation continues only when the terminal windows are closed manually**.
 
 **4 — Largest frequency (Hz)**
 
@@ -53,7 +53,7 @@ Define the maximum frequency up to which the eigenmodes of the macro-element are
 
 **5 & 6 — Frequency for freq-dep materials base I and II (Hz)**
 
-The harmonic simulation uses frequency dependent material properties for the rail pads, ballast and USPs. However, the modal basis calculation requires constant stiffness. Therefore, to account for the frequency variation, the module computes **two modal bases**, each using material properties taken at a given reference frequency:
+The harmonic simulation uses frequency-dependent material properties for the rail pads, ballast and USPs. However, the modal basis calculation requires constant stiffness. Therefore, to account for the frequency variation, the module computes **two modal bases**, each using material properties taken at a given reference frequency:
 
 - **Base I:** modal basis used for the low-frequency range (default reference frequency: 1000 Hz);
 - **Base II:** modal basis used for the high-frequency range (default reference frequency: 3500 Hz).
@@ -65,5 +65,8 @@ Define the frequency separating the two ranges. Base I is used for frequencies u
 **8 — Number of CPUs**
 
 Define the number of CPUs allocated to the calculation of each modal basis. The two modal calculations are executed in parallel.
+
+> [!WARNING]
+> Give recommendations on optimal CPUs number.
 
 
