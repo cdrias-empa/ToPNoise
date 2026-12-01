@@ -165,28 +165,18 @@ The frequency-dependent material properties of the rail pads, USPs and ballast a
 
 Each file contains two columns separated by a space, without a header.
 
-Several material properties are provided in the `MaterialsProperties` folder:
-
-| Material | Young's modulus | Damping |
-|---|---|---|
-| EVA | `E_EVA.csv` | `tanD_EVA.csv` |
-| PIB | `E_PIB.csv` | `tanD_PIB.csv` |
-| Hard polyurethane | `E_PUhard.csv` | `tanD_PUhard.csv` |
-| Soft polyurethane | `E_PUsoft.csv` | `tanD_PUsoft.csv` |
-| Damping pad | `E_damped.csv` | `tanD_damped.csv` |
-| Ballast | `E_bal.csv` | `tanD_bal.csv` |
-| Viscoelastic ballast | `E_bal_viscoelastic.csv` | `tanD_bal_viscoelastic.csv` |
-| USP | `E_USP400.csv` | `tanD_USP.csv` |
+You can provide your own material properties or choose from the several material properties available in the `MaterialsProperties` folder.
 
 ### Rails
 
-Two predefined rail profiles are available: **60E2** and **54E2**.
+Two predefined rail profiles are available: **UIC 60E2** and **UIC 54E2**.
 
 Select **Custom** to use your own rail mesh in MED format.
 
 Define the Young's modulus, Poisson's ratio, loss factor and density of the rail material.
 
 > [!NOTE]
+> Using a Custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail meshes.
 > The rail and sleeper geometries are linked. When using a custom rail profile, a corresponding custom sleeper mesh must also be provided.
 
 ### Rail pads
@@ -196,6 +186,16 @@ Define the Young's modulus, Poisson's ratio, loss factor and density of the rail
 **1 & 2 — Young's modulus and Damping (tanD)**
 
 Select the files containing the frequency-dependent material properties of the rail pad.
+
+Some material properties are available for different rail pad types: 
+
+| Material | Young's modulus | Damping |
+|---|---|---|
+| EVA | `E_EVA.csv` | `tanD_EVA.csv` |
+| PIB | `E_PIB.csv` | `tanD_PIB.csv` |
+| Hard polyurethane | `E_PUhard.csv` | `tanD_PUhard.csv` |
+| Soft polyurethane | `E_PUsoft.csv` | `tanD_PUsoft.csv` |
+| Damping pad | `E_damped.csv` | `tanD_damped.csv` |
 
 **3 — Poisson's ratio**
 
@@ -257,6 +257,10 @@ Two mesh options are available:
 
 For a custom mesh, specify the corresponding USP thickness.
 
+| Material | Young's modulus | Damping |
+|---|---|---|
+| USP | `E_USP400.csv` | `tanD_USP.csv` |
+
 ### Ballast
 
 ![Multi-Sleeper Model — Ballast tab](images/04-04-track-ballast.png)
@@ -266,6 +270,10 @@ The ballast is modelled using discrete spring-damper elements. Their stiffness a
 **1 & 2 — Young's modulus and Damping (tanD)**
 
 Select the files containing the frequency-dependent material properties of the ballast.
+
+| Material | Young's modulus | Damping |
+|---|---|---|
+| Viscoelastic ballast | `E_bal_viscoelastic.csv` | `tanD_bal_viscoelastic.csv` |
 
 **3 — Poisson's ratio**
 
