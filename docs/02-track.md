@@ -165,7 +165,7 @@ The frequency-dependent material properties of the rail pads, USPs and ballast a
 
 Each file contains two columns separated by a space, without a header.
 
-You can provide your own material properties or choose from the several material properties available in the `MaterialsProperties` folder.
+You can provide your own material properties or choose from the properties files available in the `MaterialsProperties` folder.
 
 ### Rails
 
@@ -173,7 +173,7 @@ Two predefined rail profiles are available: **UIC 60E2** and **UIC 54E2**.
 
 Select **Custom** to use your own rail mesh in MED format.
 
-Define the Young's modulus, Poisson's ratio, loss factor and density of the rail material.
+Define the Young's modulus, Poisson's ratio, loss factor and density of the rail.
 
 > [!NOTE]
 > - Using a Custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail meshes.
