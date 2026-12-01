@@ -67,7 +67,7 @@ Define the frequency separating the two ranges. Base I is used for frequencies u
 Define the number of CPUs allocated to the calculation of each modal basis. The two modal calculations are executed in parallel.
 
 > [!WARNING]
-> Give recommendations on optimal CPUs number.
+> **TODO**: Give recommendations on optimal CPUs number.
 
 ## 2.3 Execution parameters
 
@@ -97,30 +97,39 @@ Select this option to additionally export the structural response as MED files f
 
 **5 — Number of Jobs**
 
-The frequency range of the harmonic response calculation is divided into frequency bands, each corresponding to a separate job. These jobs are run in parallel. Increasing the number of jobs improves the approximation of the frequency-dependent material properties. The jobs are calculated in parallel depending on the available computational resources.
-
-
+The frequency range of the harmonic response calculation is divided into frequency bands, each corresponding to a separate job. The jobs are calculated in parallel depending on the available computational resources. Increasing the number of jobs generally improves the approximation of the frequency-dependent material properties.
+> [!WARNING]
+> **TODO**: Explain the approximation of the frequency-dependent material properties within each frequency band.
 
 **6 — Number of CPUs**
 
 Define the number of CPUs allocated to each job.
 
 > [!NOTE]
-> The product of the **Number of Jobs** and the **Number of CPUs** must not exceed the total number of available logical CPUs. If the available RAM or physical CPU cores are insufficient to run all jobs simultaneously, the jobs are executed in batches.
+> The product of the **Number of Jobs** and the **Number of CPUs** must not exceed the total number of available logical CPUs. If the available RAM or physical CPU cores are insufficient to run all jobs simultaneously, the jobs are executed in batches. For example, 6 jobs × 4 CPUs on a computer with 24 cores run all at once; 12 jobs × 4 CPUs run in two rounds.
+
+> [!WARNING]
+> **TODO**: Remove the GUI restriction on Jobs × CPUs. The execution script already supports batching.
 
 **7 — Host server**
 
 Keep the default value `localhost`.
 
+> [!WARNING]
+> **TODO**: Remove this field from the GUI.
+
 **8 — Working directory**
 
-Specify the directory where the temporary files required for the calculation are stored. This directory must already exist. The default working directory is `/mnt/results/tmp/`.
+Specify the directory where the temporary files required for the calculation are stored. This directory must already exist and have sufficient disk space, as these files can occupy several gigabytes.
+
+> [!WARNING]
+> **TODO**: Change the default working directory from /mnt/results/tmp/ back to tmp and give a better estimation of the required storage size for these temporary files.
 
 **9 — Memory limit (MB)**
 
-Define the maximum amount of RAM allocated to each job. The default value is 32 000 MB.
+Define the maximum amount of RAM allocated to each job.
 
-The number of jobs that can be executed simultaneously also depends on the memory limit defined for each job and the total RAM available on the machine.
+The number of jobs that can be executed simultaneously depends on the memory limit per job and the total RAM available on the machine. For example, on a machine with 64 GB of RAM, a memory limit of 16 000 MB per job allows a maximum of four jobs to run simultaneously, provided that sufficient CPU cores are available. The remaining jobs are executed in subsequent batches.
 
 ### Modal selection
 
