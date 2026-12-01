@@ -209,7 +209,7 @@ Two options are available:
 Define the thickness of the rail pad. This value can only be modified when using a custom mesh and must correspond to the thickness of the selected mesh.
 
 > [!NOTE]
-> - For the rail pads as well, using a custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail pad meshes.
+> - Using a custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail pad meshes.
 
 ### Sleepers
 
@@ -233,6 +233,9 @@ Select **Custom** to use your own sleeper mesh in MED format.
 
 The **Height** corresponds to the vertical distance between the bottom of the sleeper and the centre of the surface in contact with the rail pad. The default value for the B91 sleeper is 214 mm.
 
+> [!NOTE]
+> - Using a custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom sleeper meshes.
+
 ### Clamps
 
 Define the stiffness [kN/mm] and damping [Ns/mm] of the clamps in the three directions:
@@ -246,20 +249,28 @@ Define the stiffness [kN/mm] and damping [Ns/mm] of the clamps in the three dire
 
 ### USPs
 
+![Multi-Sleeper Model — USPs tab](images/04-04-track-USPs.png)
+
 Select **Include USPs** to include under-sleeper pads in the track model.
+
+**1 — Material properties**
 
 Define the frequency-dependent material properties, Poisson's ratio and density of the USP material.
 
-Two mesh options are available:
-
-- **USP1:** predefined USP mesh with a thickness of 8.5 mm;
-- **Custom:** user-defined USP mesh in MED format.
-
-For a custom mesh, specify the corresponding USP thickness.
+Material property files are available for the following USPs:
 
 | Material | Young's modulus | Damping |
 |---|---|---|
 | USP | `E_USP400.csv` | `tanD_USP.csv` |
+
+**2 — Geometry and mesh**
+
+One predefined mesh is available (**USP1**), with a thickness of 8.5 mm.
+
+Select **Custom** to use your own USP mesh in MED format. For a custom mesh, specify the corresponding USP thickness.
+
+> [!NOTE]
+> - Using a custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom USP meshes.
 
 ### Ballast
 
