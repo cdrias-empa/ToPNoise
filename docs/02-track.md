@@ -213,24 +213,23 @@ Define the thickness of the rail pad. This value can only be modified when using
 
 ### Sleepers
 
-![Multi-Sleeper Model — Rail pads tab](images/04-04-track-sleepers.png)
+![Multi-Sleeper Model — Sleepers tab](images/04-04-track-sleepers.png)
 
 **1 — Material properties**
 
-The sleeper model uses **orthotropic material** properties, with three Young's moduli:
+The sleeper model uses **orthotropic material** properties, with three Young's moduli defined relative to the local directions of the sleeper:
 
-- E1: longitudinal direction (along the the reinforcement of the sleeper);
+- E1: longitudinal direction;
 - E2: vertical direction;
 - E3: lateral direction.
 
-Define also Poisson's ratio, loss factor and density of the sleeper.
+Also define Poisson's ratio, loss factor and density of the sleeper.
 
 **2 — Geometry and mesh**
 
 Two predefined meshes of the **B91 concrete sleeper** are available, corresponding to the 60E2 and 54E2 rail profiles. The appropriate mesh is selected automatically according to the rail type.
 
 Select **Custom** to use your own sleeper mesh in MED format.
-
 
 The **Height** corresponds to the vertical distance between the bottom of the sleeper and the centre of the surface in contact with the rail pad. The default value for the B91 sleeper is 214 mm.
 
@@ -243,7 +242,7 @@ Define the stiffness [kN/mm] and damping [Ns/mm] of the clamps in the three dire
 - **Z:** lateral direction.
 
 > [!NOTE]
-> The stiffness and damping values are defined per clamp. Each rail pad is compressed by two clamps, each modelled using two discrete elements.
+> The stiffness and damping values are defined per clamp. Each rail pad is compressed by two clamps, each modelled using two discrete edge elements.
 
 ### USPs
 
