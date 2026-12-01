@@ -35,9 +35,7 @@ The **Modes definition** tab defines the parameters used for the modal calculati
 
 **1 — Compute eigenmodes**
 
-Select this option to calculate the eigenmodes of the macro-element. The modes are calculated with fixed boundary conditions at the rail and sleeper interfaces.
-
-A new modal calculation is required when the geometry or material properties of the track are modified.
+Select this option to calculate the eigenmodes of the macro-element. A new modal calculation is required when the geometry or material properties of the track are modified.
 
 **2 — Select folder with existing modes**
 
@@ -47,7 +45,7 @@ In this case, the track geometry, material properties and modal calculation para
 
 **3 — Debug mode**
 
-Select this option to keep the terminal windows open after the modal calculation. The simulation proceeds once the terminal windows are closed manually.
+Select this option to keep the terminal windows open after the modal calculation. This keeps the error(s) visible for dubugging. **The simulation continues only when the terminal windows are closed manually**.
 
 **4 — Largest frequency (Hz)**
 
