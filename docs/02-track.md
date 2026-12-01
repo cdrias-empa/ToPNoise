@@ -151,3 +151,131 @@ The ratio defines the fraction of modes selected using the effective mass criter
 Define the number of eigenmodes retained from the modal basis calculated in Phase I. The default value is 500.
 
 The required number of eigenmodes and interface modes can be determined through a convergence study by progressively increasing their number and comparing the resulting frequency responses.
+
+## 2.4 Parts and materials
+
+The **Parts and materials** tab defines the geometry and material properties of the different track components. These parameters cannot be modified when reusing an existing modal basis (see Section 2.2).
+
+### Frequency-dependent material properties
+
+The frequency-dependent material properties of the rail pads, USPs and ballast are defined using two separate `.csv` or `.txt` files:
+
+- **Young's modulus:** frequency [Hz] and corresponding storage modulus [MPa];
+- **Damping (tanD):** frequency [Hz] and corresponding loss factor [-].
+
+Each file contains two columns separated by a space, without a header.
+
+Several material properties are provided in the `MaterialsProperties` folder:
+
+| Material | Young's modulus | Damping |
+|---|---|---|
+| EVA | `E_EVA.csv` | `tanD_EVA.csv` |
+| PIB | `E_PIB.csv` | `tanD_PIB.csv` |
+| Hard polyurethane | `E_PUhard.csv` | `tanD_PUhard.csv` |
+| Soft polyurethane | `E_PUsoft.csv` | `tanD_PUsoft.csv` |
+| Damping pad | `E_damped.csv` | `tanD_damped.csv` |
+| Ballast | `E_bal.csv` | `tanD_bal.csv` |
+| Viscoelastic ballast | `E_bal_viscoelastic.csv` | `tanD_bal_viscoelastic.csv` |
+| USP | `E_USP400.csv` | `tanD_USP.csv` |
+
+### Rails
+
+Two predefined rail profiles are available: **60E2** and **54E2**.
+
+Select **Custom** to use your own rail mesh in MED format.
+
+Define the Young's modulus, Poisson's ratio, loss factor and density of the rail material.
+
+> [!NOTE]
+> The rail and sleeper geometries are linked. When using a custom rail profile, a corresponding custom sleeper mesh must also be provided.
+
+### Rail pads
+
+![Multi-Sleeper Model — Rail pads tab](images/04-03-track-railpads.png)
+
+**1 & 2 — Young's modulus and Damping (tanD)**
+
+Select the files containing the frequency-dependent material properties of the rail pad.
+
+**3 — Poisson's ratio**
+
+Define the Poisson's ratio of the rail pad material.
+
+**4 — Density (kg/m³)**
+
+Define the density of the rail pad material.
+
+**5 — Mesh**
+
+Two options are available:
+
+- **SingleMat:** predefined rail pad mesh with a thickness of 7 mm;
+- **Custom:** user-defined rail pad mesh.
+
+**6 — Select custom pad mesh**
+
+Select the corresponding MED file when using a custom rail pad.
+
+**7 — Thickness (mm)**
+
+Define the thickness of the rail pad. This value can only be modified when using a custom mesh and must correspond to the thickness of the selected mesh.
+
+> [!NOTE]
+> The hard and soft EVA rail pads use the same material properties but have different geometries. A custom mesh is required for the soft EVA rail pad.
+
+### Sleepers
+
+Two predefined meshes of the **B91 concrete sleeper** are available, corresponding to the 60E2 and 54E2 rail profiles. The appropriate mesh is selected automatically according to the rail type.
+
+Select **Custom** to use your own sleeper mesh in MED format.
+
+The sleeper material is modelled as an **orthotropic material**, with three Young's moduli defined in the three principal material directions. Define these moduli, the Poisson's ratio, loss factor and density of the sleeper material.
+
+The **Height** corresponds to the vertical distance between the bottom of the sleeper and the centre of the surface in contact with the rail pad. The default value for the B91 sleeper is 214 mm.
+
+### Clamps
+
+Define the stiffness [kN/mm] and damping [Ns/mm] of the clamps in the three directions:
+
+- **X:** longitudinal direction;
+- **Y:** vertical direction;
+- **Z:** lateral direction.
+
+> [!NOTE]
+> The stiffness and damping values are defined per clamp. Each rail pad is compressed by two clamps, each modelled using two discrete elements.
+
+### USPs
+
+Select **Include USPs** to include under-sleeper pads in the track model.
+
+Define the frequency-dependent material properties, Poisson's ratio and density of the USP material.
+
+Two mesh options are available:
+
+- **USP1:** predefined USP mesh with a thickness of 8.5 mm;
+- **Custom:** user-defined USP mesh in MED format.
+
+For a custom mesh, specify the corresponding USP thickness.
+
+### Ballast
+
+![Multi-Sleeper Model — Ballast tab](images/04-04-track-ballast.png)
+
+The ballast is modelled using discrete spring-damper elements. Their stiffness and damping properties are calculated from the material properties and the effective dimensions of the ballast layer.
+
+**1 & 2 — Young's modulus and Damping (tanD)**
+
+Select the files containing the frequency-dependent material properties of the ballast.
+
+**3 — Poisson's ratio**
+
+Define the Poisson's ratio of the ballast material. This parameter is used to calculate the shear modulus of the ballast.
+
+**4 — Virtual height (m)**
+
+Define the effective height of the ballast layer used to calculate the stiffness of the spring-damper elements.
+
+**5 — Effective area coef (-)**
+
+Define the ratio between the effective loaded area of the ballast underneath the sleeper and the area of the bottom surface of the sleeper. The default value is 1.5.
+
