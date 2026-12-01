@@ -69,4 +69,76 @@ Define the number of CPUs allocated to the calculation of each modal basis. The 
 > [!WARNING]
 > Give recommendations on optimal CPUs number.
 
+## 2.3 Execution parameters
 
+The **Execution parameters** tab defines the simulation name, output location, computational resources and modal selection parameters used for the harmonic response calculation (Phase II).
+
+![Multi-Sleeper Model — Execution parameters tab](images/04-02-track-execution.png)
+
+### Harmonic simulation parameters
+
+**1 — Simulation name**
+
+Enter a name for the simulation. The name must not contain spaces or path separators (`/` or `\`).
+
+The results are stored in a folder with this name inside the selected output folder.
+
+**2 — Save results to**
+
+Select the folder where the simulation results will be stored.
+
+**3 — Debug mode**
+
+Same as for the modal calculation (see Section 2.2), but applied to the harmonic response calculation.
+
+**4 — Write MED files**
+
+Select this option to additionally export the structural response as MED files for visualization (with ParaView for example). **This increases the computation time and the disk space required to store the results**.
+
+**5 — Number of Jobs**
+
+The frequency range of the harmonic response calculation is divided into frequency bands, each corresponding to a separate job. These jobs are run in parallel. Increasing the number of jobs improves the approximation of the frequency-dependent material properties. The jobs are calculated in parallel depending on the available computational resources.
+
+
+
+**6 — Number of CPUs**
+
+Define the number of CPUs allocated to each job.
+
+> [!NOTE]
+> The product of the **Number of Jobs** and the **Number of CPUs** must not exceed the total number of available logical CPUs. If the available RAM or physical CPU cores are insufficient to run all jobs simultaneously, the jobs are executed in batches.
+
+**7 — Host server**
+
+Keep the default value `localhost`.
+
+**8 — Working directory**
+
+Specify the directory where the temporary files required for the calculation are stored. This directory must already exist. The default working directory is `/mnt/results/tmp/`.
+
+**9 — Memory limit (MB)**
+
+Define the maximum amount of RAM allocated to each job. The default value is 32 000 MB.
+
+The number of jobs that can be executed simultaneously also depends on the memory limit defined for each job and the total RAM available on the machine.
+
+### Modal selection
+
+**10 & 11 — Number of rail and sleeper interface modes**
+
+Define the number of interface modes used to represent the coupling between adjacent macro-elements at the rail interfaces and between the two halves of the track at the sleeper interface. The default value is 10 modes per interface.
+
+**12 — Ratio of modes selected with mass filter**
+
+Two criteria are used to select the eigenmodes retained for the harmonic response calculation:
+
+- **Effective mass:** modes are selected according to their effective mass;
+- **Modal contribution:** modes are selected according to their contribution to the structural response at a reference contact position, depending on the excitation direction.
+
+The ratio defines the fraction of modes selected using the effective mass criterion. The remaining modes are selected using the modal contribution criterion. The default value is 0.5.
+
+**13 — Number of mode used for phase II**
+
+Define the number of eigenmodes retained from the modal basis calculated in Phase I. The default value is 500.
+
+The required number of eigenmodes and interface modes can be determined through a convergence study by progressively increasing their number and comparing the resulting frequency responses.
