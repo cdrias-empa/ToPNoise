@@ -176,8 +176,8 @@ Select **Custom** to use your own rail mesh in MED format.
 Define the Young's modulus, Poisson's ratio, loss factor and density of the rail material.
 
 > [!NOTE]
-> Using a Custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail meshes.
-> The rail and sleeper geometries are linked. When using a custom rail profile, a corresponding custom sleeper mesh must also be provided.
+> - Using a Custom FE mesh is an advanced option. Contact the developers for further information on how to prepare and configure custom rail meshes.
+> - The rail and sleeper geometries are linked. When using a custom rail profile, a corresponding custom sleeper mesh must also be provided.
 
 ### Rail pads
 
