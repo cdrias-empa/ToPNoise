@@ -187,7 +187,7 @@ Define the Young's modulus, Poisson's ratio, loss factor and density of the rail
 
 Select the files containing the frequency-dependent material properties of the rail pad.
 
-Material property files are available for the following rail pad types:
+Sample material property files for different rail pad types are provided:
 
 | Material | Young's modulus | Damping |
 |---|---|---|
@@ -255,9 +255,9 @@ Select **Include USPs** to include under-sleeper pads in the track model.
 
 **1 — Material properties**
 
-Define the frequency-dependent material properties, Poisson's ratio and density of the USP material.
+Define the frequency-dependent material properties, Poisson's ratio and density of the USP.
 
-Material property files are available for the following USPs:
+Sample material property files for a USP are provided:
 
 | Material | Young's modulus | Damping |
 |---|---|---|
