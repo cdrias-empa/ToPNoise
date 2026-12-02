@@ -5,7 +5,7 @@ The Multi-Sleeper Model is a 3D Finite Elements (FE) model of a railway track. T
 The track module offers two modes of calculation:
 
 - **Predefined inputs:** intended for rolling noise prediction. In this case, the harmonic response of the track is calculated for **vertical and lateral unit forces** applied separately at **predefined contact positions** on the rail. The results are structured for use in the Boundary Elements (BE) and Post-processing modules.
-- **Custom inputs:** intended for independent investigations of the track dynamics. The user defines the excitation position and direction, as well as the locations at which the FRFs are extracted. Since this documentation focuses on rolling noise prediction, please refer to the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox) repository for further details on this mode of execution.
+- **Custom inputs:** intended for independent investigations of the track dynamics. The user defines the excitation position and direction, as well as the locations at which the Frequency Response Functions (FRFs) are extracted. Since this documentation focuses on rolling noise prediction, please refer to the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox) repository for further details on this mode of execution.
 
 Each macro-element represents one half of the track over one sleeper spacing and includes the rail, rail pad, clamps, half-sleeper, ballast and, optionally, an under-sleeper pad (USP). The complete track consists of 400 sleepers, corresponding to a track length of 240 m for a sleeper spacing of 600 mm. The rail, rail pads, sleepers and USPs are modelled using **3D solid elements**, whereas the ballast and clamps are represented by spring-damper elements.
 
@@ -35,7 +35,7 @@ The **Modes definition** tab defines the parameters used for the modal calculati
 
 **1 — Compute eigenmodes**
 
-Select this option to calculate the eigenmodes of the macro-element. A new modal calculation is required when the geometry or material properties of the track are modified.
+Select this option to calculate the eigenmodes of the macro-element. A new modal calculation is required if no corresponding modal basis exists for the given track.
 
 **2 — Select folder with existing modes**
 
@@ -98,6 +98,7 @@ Select this option to additionally export the structural response as MED files f
 **5 — Number of Jobs**
 
 The frequency range of the harmonic response calculation is divided into frequency bands, each corresponding to a separate job. The jobs are calculated in parallel depending on the available computational resources. Increasing the number of jobs generally improves the approximation of the frequency-dependent material properties.
+
 > [!WARNING]
 > **TODO**: Explain the approximation of the frequency-dependent material properties within each frequency band.
 
@@ -123,7 +124,7 @@ Keep the default value `localhost`.
 Specify the directory where the temporary files required for the calculation are stored. This directory must already exist and have sufficient disk space, as these files can occupy several gigabytes.
 
 > [!WARNING]
-> **TODO**: Change the default working directory from /mnt/results/tmp/ back to tmp and give a better estimation of the required storage size for these temporary files.
+> **TODO**: Change the default working directory from `/mnt/results/tmp/` back to `tmp` and give a better estimation of the required storage size for these temporary files.
 
 **9 — Memory limit (MB)**
 
@@ -255,13 +256,15 @@ Select **Include USPs** to include under-sleeper pads in the track model.
 
 **1 — Material properties**
 
-Define the frequency-dependent material properties, Poisson's ratio and density of the USP.
+Select the files containing the frequency-dependent material properties of the USP
 
 Sample material property files for a USP are provided:
 
 | Material | Young's modulus | Damping |
 |---|---|---|
 | USP | `E_USP400.csv` | `tanD_USP.csv` |
+
+Define Poisson's ratio and density of the USP
 
 **2 — Geometry and mesh**
 
@@ -281,6 +284,8 @@ The ballast is modelled using discrete spring-damper elements. Their stiffness a
 **1 — Young's modulus and Damping (tanD)**
 
 Select the files containing the frequency-dependent material properties of the ballast.
+
+Sample material property files for the ballast are provided:
 
 | Material | Young's modulus | Damping |
 |---|---|---|
