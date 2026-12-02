@@ -278,7 +278,7 @@ Select **Custom** to use your own USP mesh in MED format. For a custom mesh, spe
 
 The ballast is modelled using discrete spring-damper elements. Their stiffness and damping properties are calculated from the material properties and the effective dimensions of the ballast layer.
 
-**1 & 2 — Young's modulus and Damping (tanD)**
+**1 — Young's modulus and Damping (tanD)**
 
 Select the files containing the frequency-dependent material properties of the ballast.
 
@@ -286,15 +286,12 @@ Select the files containing the frequency-dependent material properties of the b
 |---|---|---|
 | Viscoelastic ballast | `E_bal_viscoelastic.csv` | `tanD_bal_viscoelastic.csv` |
 
-**3 — Poisson's ratio**
+Define the Poisson's ratio of the ballast. This parameter is used to calculate the shear modulus of the ballast.
 
-Define the Poisson's ratio of the ballast material. This parameter is used to calculate the shear modulus of the ballast.
+**2 — Virtual height (m)**
 
-**4 — Virtual height (m)**
+Define the effective height of the ballast layer used to calculate the stiffness of the spring-damper elements. The default value is 0.3 m.
 
-Define the effective height of the ballast layer used to calculate the stiffness of the spring-damper elements.
-
-**5 — Effective area coef (-)**
+**3 — Effective area coef (-)**
 
 Define the ratio between the effective loaded area of the ballast underneath the sleeper and the area of the bottom surface of the sleeper. The default value is 1.5.
-
