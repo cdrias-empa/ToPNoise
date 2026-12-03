@@ -302,3 +302,59 @@ Define the effective height of the ballast layer used to calculate the stiffness
 **3 — Effective area coef (-)**
 
 Define the ratio between the effective loaded area of the ballast underneath the sleeper and the area of the bottom surface of the sleeper. The default value is 1.5.
+
+## 2.5 Simulation setup
+
+The Simulation setup tab defines the dimensions of the track, the frequencies and excitation positions for the harmonic response calculation, and the results to be extracted.
+
+### Parameters
+
+**1 — Number of sleepers**
+
+Define the number of sleepers used to represent the track. This value must be an **even integer**.
+
+The default value of 400 sleepers was found sufficient to limit reflections from the track ends for most of the track configurations investigated during the validation of the model. For other track configurations, a convergence study is recommended.
+
+**2 — Sleeper spacing (mm)**
+
+The sleeper spacing is fixed at 600 mm in the current version.
+
+**3 — Rail tilt (-)**
+
+Define the inclination of the rail as a fraction (e.g. 1/40) or a decimal value (e.g. 0.025). This parameter cannot be modified when reusing an existing modal basis.
+
+**4 — FRF type**
+
+Select the type of FRFs to be extracted:
+- Acceleration [g/N];
+- Velocity [m/(N·s)];
+- Displacement [mm/N].
+  
+**5 — Select frequencies**
+
+Define the frequencies at which the harmonic response is calculated. By default, the harmonic response is calculated at 350 logarithmically spaced frequencies between 10 and 5700 Hz.
+
+The frequencies can be entered manually or copied and pasted from an external table (e.g. Excel).
+> [!NOTE]
+> The number of frequencies must be at least equal to the Number of Jobs defined in the Execution parameters tab.
+
+### Inputs for BEM
+
+**6 & 7 — Extract rail/sleepers displacement field**
+
+Select this option to extract the displacement field on the surface of the rail or/and sleepers for the BE calculations.
+
+The displacement fields are projected onto predefined surface meshes corresponding to the selected rail and sleeper geometries. For predefined geometries these are elected automatically. For custom meshes, provid the projection MED mesh. 
+
+> [!NOTE]
+> Using a custom projection mesh is an advanced option. Contact the developers for further information on how to prepare and configure the projection meshes.
+
+**8 — N° sleeper sections to extract (left/right of loaded sleeper)**
+
+Define the number of sleeper sections on each side of the loaded sleeper for which the displacement fields are extracted.
+
+The default value is 45, corresponding to a total of 91 sleeper sections (including the loaded sleeper) and a track length of 54.6 m.
+
+The maximum value depends on the total number of sleepers in the track model and is equal to half the number of sleepers minus one.
+
+This parameter also defines the portion of the track for which the structural response is exported when Write MED files is selected.
