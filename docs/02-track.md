@@ -107,7 +107,11 @@ The frequency range of the harmonic response calculation is divided into frequen
 Define the number of CPUs allocated to each job.
 
 > [!NOTE]
-> The product of the **Number of Jobs** and the **Number of CPUs** must not exceed the total number of available logical CPUs. If the available RAM or physical CPU cores are insufficient to run all jobs simultaneously, the jobs are executed in batches. For example, 6 jobs × 4 CPUs on a computer with 24 cores run all at once; 12 jobs × 4 CPUs run in two rounds.
+> The product of the Number of Jobs and the Number of CPUs may exceed the number of physical cores but must not exceed the number of logical CPUs. If the available physical cores or RAM are insufficient to run all jobs simultaneously, the jobs are executed in batches.
+> To check the number of physical cores and logical CPUs, run lscpu in a terminal:
+>   - CPU(s): number of logical CPUs;
+>   - Core(s) per socket × Socket(s): number of physical cores.
+> For example, on a machine with 10 physical cores and 20 logical CPUs, 5 jobs × 4 CPUs are executed with a maximum of two simultaneous jobs, provided that sufficient RAM is available.
 
 > [!WARNING]
 > **TODO**: Remove the GUI restriction on Jobs × CPUs. The execution script already supports batching.
