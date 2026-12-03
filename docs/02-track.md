@@ -7,8 +7,6 @@ The track module offers two modes of calculation:
 - **Predefined inputs:** intended for rolling noise prediction. In this case, the harmonic response of the track is calculated for **vertical and lateral unit forces** applied separately at **predefined contact positions** on the rail. The results are structured for use in the Boundary Elements (BE) and Post-processing modules.
 - **Custom inputs:** intended for independent investigations of the track dynamics. The user defines the excitation position and direction, as well as the locations at which the Frequency Response Functions (FRFs) are extracted. Since this documentation focuses on rolling noise prediction, please refer to the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox) repository for further details on this mode of execution.
 
-Each macro-element represents one half of the track over one sleeper spacing and includes the rail, rail pad, clamps, half-sleeper, ballast and, optionally, an under-sleeper pad (USP). The complete track consists of 400 sleepers, corresponding to a track length of 240 m for a sleeper spacing of 600 mm. The rail, rail pads, sleepers and USPs are modelled using **3D solid elements**, whereas the ballast and clamps are represented by spring-damper elements.
-
 The structural response of the track is calculated in two main steps:
 
 1. calculation or reuse of the vibration modes of the macro-element (Phase I);
