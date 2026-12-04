@@ -342,9 +342,9 @@ The frequencies can be entered manually or copied and pasted from an external ta
 
 **6 & 7 — Extract rail/sleepers displacement field**
 
-Select this option to extract the displacement field on the surface of the rail or/and sleepers for the BE calculations.
+Select these options to extract the displacement field on the surface of the rail and/or sleepers for the BE calculations.
 
-The displacement fields are projected onto predefined surface meshes corresponding to the selected rail and sleeper geometries. For predefined geometries these are elected automatically. For custom meshes, provid the projection MED mesh. 
+The displacement fields are projected onto predefined surface meshes corresponding to the selected rail and sleeper geometries. For predefined geometries these are selected automatically. For custom meshes, provide the corresponding projection mesh in MED format. 
 
 > [!NOTE]
 > Using a custom projection mesh is an advanced option. Contact the developers for further information on how to prepare and configure the projection meshes.
@@ -355,6 +355,26 @@ Define the number of sleeper sections on each side of the loaded sleeper for whi
 
 The default value is 45, corresponding to a total of 91 sleeper sections (including the loaded sleeper) and a track length of 54.6 m.
 
-The maximum value depends on the total number of sleepers in the track model and is equal to half the number of sleepers minus one.
+The maximum value depends on the total number of sleepers in the track model and is equal to **half the number of sleepers minus one**.
 
-This parameter also defines the portion of the track for which the structural response is exported when Write MED files is selected.
+This parameter also defines the portion of the track for which the structural response is exported when **Write MED** files is selected.
+
+### Predefined inputs
+
+Select this option when using the track module for **rolling noise prediction**.
+
+**9 — Force position**
+
+Nine predefined excitation positions are available, corresponding to combinations of three longitudinal positions within a sleeper span (Mid-span, Quarter-span and On-sleeper) and three lateral positions on the rail head:
+- Nominal (at the center of the rail head)
+- Offset-in (1 cm offset toward the inner part of the track)
+- Offset-out (1 cm offset toward the outer part of the track)
+
+Select one or several excitation positions. For each selected position, two separate harmonic response calculations are performed (vertical and lateral excitation). The corresponding direct and cross FRFs at the excitation position are extracted automatically.
+
+**11 — Compute Track Decay Rate (TDR)**
+
+Select this option to calculate the vertical and lateral Track Decay Rates. The Mid-span Nominal excitation position is automatically selected when this option is toggled, and the FRFs required for the TDR calculation are extracted at predefined positions along the track.
+
+> [!NOTE]
+> At least 134 sleepers are required to calculate the TDR. This minimum number is needed for the predefined FRF extraction positions. It does not ensure convergence of the harmonic response.
