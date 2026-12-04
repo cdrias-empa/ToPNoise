@@ -48,9 +48,12 @@ Select this option to keep the terminal windows open after the modal calculation
 > [!NOTE]
 > The simulation continues only when the terminal windows are closed manually.
 
-**4 — Largest frequency (Hz)**
+**4 — Largest frequency**
 
-Define the maximum frequency up to which the eigenmodes of the macro-element are calculated. This frequency should be sufficiently higher than the maximum frequency of the harmonic response calculation to ensure convergence of the modal solution. As a general recommendation, use at least **1.5 times the maximum frequency** of the harmonic response calculation.
+Define the maximum frequency up to which the eigenmodes of the macro-element are calculated. This frequency should be sufficiently higher than the maximum frequency of the harmonic response calculation to ensure convergence of the modal solution.
+
+> [!NOTE]
+> As a general recommendation, use at least **1.5 times the maximum frequency** of the harmonic response calculation.
 
 **5 & 6 — Frequency for freq-dep materials base I and II (Hz)**
 
