@@ -442,3 +442,58 @@ Click Simulate all to execute the simulations sequentially in the order in which
 
 > [!WARNING]
 > **TODO**: Verify that for custom inputs a simulation can reuse a modal basis from another simulation in the queue before the latter has been executed.
+
+## 2.7 Results
+
+The results are stored in the Results folder defined in the Execution parameters tab. When using predefined inputs, the output folder is organised as follows (example with three selected excitation positions):
+
+    SimulationName/
+    ├── Modes/
+    ├── Phase1/
+    ├── midSpan_nominal/
+    │   ├── parameters_lat.json
+    │   ├── parameters_vert.json
+    │   ├── lat/
+    │   │   ├── Inputs/
+    │   │   ├── Outputs/
+    │   │   ├── Messages/
+    │   │   └── parameters.json
+    │   └── vert/
+    │       ├── Inputs/
+    │       ├── Outputs/
+    │       ├── Messages/
+    │       └── parameters.json
+    ├── quarterSpan_nominal/
+    │   └── ...
+    ├── onSleeper_nominal/
+    │   └── ...
+    └── TDR.txt
+
+The `Modes` and `Phase1` folders are generated when Compute eigenmodes is selected. The `TDR.txt` file is generated when Compute Track Decay Rate (TDR) is selected.
+
+### Modal basis
+
+The calculated modal bases are stored in the `Modes` folder. To reuse them for subsequent simulations, select this folder in the Modes definition tab.
+
+The `Phase1` folder contains the files generated during the calculation of the modal bases. The files `modes1.med` and `modes2.med` allow the mode shapes of the macro-element to be visualised in Salome.
+
+### Harmonic response
+
+For each excitation position and direction, the results of the harmonic response calculation are stored in the `Outputs` folder.
+
+The main output files are:
+- `FRF.txt`: magnitude and phase of the FRFs extracted at the selected positions;
+- `resultsHarmonic.med`: real part of the displacement field of the selected portion of the track, generated when Write MED files is selected;
+- `nodeCoordinates_rail.txt` and `nodeDisplacement_rail.txt`: node coordinates and displacement fields projected onto the rail surface mesh;
+- `nodeCoordinates_sleepers.txt` and `nodeDisplacement_sleepers.txt`: node coordinates and displacement fields projected onto the sleepers surface mesh;
+- `meshProj_rail.med` and `meshProj_sleepers.med`: assembled projection meshes;
+- `resuProj_rail.med` and `resuProj_sleepers.med`: real part of the projected displacement fields for visualisation in Salome.
+
+The projection files are generated when the corresponding displacement field extraction options are selected in the Simulation setup tab.
+
+### Track Decay Rate (TDR)
+
+The vertical and lateral Track Decay Rates are stored in the `TDR.txt` file in the simulation folder. The file contains three columns:
+- Frequency [Hz];
+- Vertical TDR [dB/m];
+- Lateral TDR [dB/m].
