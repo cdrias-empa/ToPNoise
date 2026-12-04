@@ -9,8 +9,8 @@ The track module offers two modes of calculation:
 
 The structural response of the track is calculated in two main steps:
 
-1. calculation or reuse of the vibration modes of the macro-element (Phase I);
-2. assembly of the complete track using dynamic substructuring and calculation of its harmonic response (Phase II).
+1. calculation or reuse of the vibration modes of the macro-element (*Phase I*);
+2. assembly of the complete track using dynamic substructuring and calculation of its harmonic response (*Phase II*).
 
 The main outputs for the rolling noise prediction workflow are:
 
