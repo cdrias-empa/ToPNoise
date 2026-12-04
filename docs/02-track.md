@@ -37,7 +37,7 @@ Select this option to calculate the eigenmodes of the macro-element. A new modal
 
 **2 — Select folder with existing modes**
 
-If **Compute eigenmodes** is not selected, select an existing `Modes` folder. This allows previously calculated modes to be reused without repeating Phase I.
+If **Compute eigenmodes** is not selected, select an existing modes folder. This allows previously calculated modes to be reused without repeating Phase I.
 
 In this case, the track geometry, material properties and modal calculation parameters are taken from the previous simulation.
 
