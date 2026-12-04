@@ -81,7 +81,7 @@ Define the number of CPUs allocated to the calculation of each modal basis. The 
 
 ## 2.3 Execution parameters
 
-The **Execution parameters** tab defines the simulation name, output location, computational resources and modal selection parameters used for the harmonic response calculation (Phase II).
+The **Execution parameters** tab defines the simulation name, output location, computational resources and modal selection parameters used for the harmonic response calculation (*Phase II*).
 
 ![Multi-Sleeper Model — Execution parameters tab](images/04-02-track-execution.png)
 
