@@ -64,7 +64,10 @@ The harmonic simulation uses frequency-dependent material properties for the rai
 
 **7 — CutOff frequency between base I and II**
 
-Define the frequency separating the two ranges. *Base I* is used for frequencies up to and including the cut-off frequency, and *Base II* for frequencies above it. The default cut-off frequency is 3000 Hz.
+Define the frequency separating the two ranges. *Base I* is used for frequencies up to and including the cut-off frequency, and *Base II* for frequencies above it. 
+
+> [!NOTE]
+> A cut-off frequency of 3000 Hz was used for the tracks that were investigated during the validation of the model.
 
 **8 — Number of CPUs**
 
