@@ -103,7 +103,7 @@ Same as for the modal calculation (see Section 2.2).
 
 **4 — Write MED files**
 
-Select this option to export the structural response as MED files for visualization (with ParaView for example). The number of sleeper sections for which the structural response is exported is defined by the N° sleeper sections to extract (left/right of loaded sleeper) parameter in the Simulation setup tab (see Section 2.5). **This increases the computation time and the disk space required to store the results**.
+Select this option to export the structural response as MED files for visualization (with ParaView for example). The number of sleeper sections for which the structural response is exported is defined by the *N° sleeper sections to extract (left/right of loaded sleeper)* parameter in the *Simulation setup* tab (see Section 2.5). **This increases the computation time and the disk space required to store the results**.
 
 **5 — Number of Jobs**
 
