@@ -365,7 +365,8 @@ Select this option when using the track module for **rolling noise prediction**.
 
 **9 — Force position**
 
-Nine predefined excitation positions are available, corresponding to combinations of three longitudinal positions within a sleeper span (Mid-span, Quarter-span and On-sleeper) and three lateral positions on the rail head:
+The different force positions are provided to account for variations in the lateral position of the wheel–rail contact as the train moves along the track. Nine predefined excitation positions are available, corresponding to combinations of three longitudinal positions within a sleeper span (Mid-span, Quarter-span and On-sleeper) and three lateral positions on the rail head:
+
 - Nominal (at the center of the rail head)
 - Offset-in (1 cm offset toward the inner part of the track)
 - Offset-out (1 cm offset toward the outer part of the track)
@@ -378,3 +379,64 @@ Select this option to calculate the vertical and lateral Track Decay Rates. The 
 
 > [!NOTE]
 > At least 134 sleepers are required to calculate the TDR. This minimum number is needed for the predefined FRF extraction positions. It does not ensure convergence of the harmonic response.
+
+### Custom inputs
+
+Select this option for independent investigations of the track dynamics.
+
+**10 — Force node label**
+
+Define the label of the node group on which the force is applied.
+
+**11 — Vert and Lat**
+
+Define the direction of the excitation force through its vertical and lateral components. These values define only the direction of the force, as the FRFs are **normalized to a unit force**.
+
+**12 — Select FRF node(s)**
+
+Select the node groups at which the FRFs are extracted.
+
+**13 — Select FRF sleeper**
+
+Select the sleeper sections for which the FRFs are extracted.
+
+> [!NOTE]
+> If the number of sleepers is modified after selecting the FRF sleepers, the selection must be reviewed and confirmed again.
+
+For further details on the use of custom inputs, please refer to the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox) repository.
+
+## 2.6 Execution
+
+**14 — List of simulations**
+
+The list on the right-hand side of the GUI contains the simulations to be executed. Select a simulation from the list to display its parameters.
+
+**15 — Manage simulations**
+
+Use the up and down arrows to change the order of execution of the simulations. Use the X button to remove the selected simulation from the list.
+
+**16 — Show mesh**
+
+Select a simulation and click Show mesh to visualize the mesh of the assembled macro-element in Salome.
+
+**17 — Add simulation to list**
+
+Once all the parameters are defined, click Add simulation to list.
+
+When using predefined inputs, a separate entry is added to the list for each selected excitation position. The entries are displayed as `SimulationName/ContactPosition`.
+
+The modal basis is calculated only once (if Compute eigenmodes is selected) and reused for the remaining excitation positions.
+
+**18 — Update selected simulation**
+
+Select a simulation from the list, modify its parameters and click Update selected simulation. The modifications apply to all the entries associated with the same simulation name.
+
+**19 — Simulate all**
+
+Click Simulate all to execute the simulations sequentially in the order in which they appear in the list.
+
+> [!NOTE]
+> When several simulations share the same modal basis, make sure that the simulation calculating the eigenmodes is executed before those reusing them.
+
+> [!WARNING]
+> **TODO**: Verify that for custom inputs a simulation can reuse a modal basis from another simulation in the queue before the latter has been executed.
