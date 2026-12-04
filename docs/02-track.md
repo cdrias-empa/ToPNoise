@@ -307,6 +307,8 @@ Define the ratio between the effective loaded area of the ballast underneath the
 
 The Simulation setup tab defines the dimensions of the track, the frequencies and excitation positions for the harmonic response calculation, and the results to be extracted.
 
+![Multi-Sleeper Model — Rail pads tab](images/04-05-track-setup.png)
+
 ### Parameters
 
 **1 — Number of sleepers**
