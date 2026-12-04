@@ -176,7 +176,7 @@ The **Parts and materials** tab defines the geometry and material properties of 
 
 ### Frequency-dependent material properties
 
-The frequency-dependent material properties of the rail pads, USPs and ballast are defined using two separate `.csv` or `.txt` files:
+The rail pads, USPs and ballast.The frequency-dependent material properties of the rail pads, USPs and ballast are defined using two separate `.csv` or `.txt` files:
 
 - **Young's modulus:** frequency [Hz] and corresponding storage modulus [MPa];
 - **Damping (tanD):** frequency [Hz] and corresponding loss factor [-].
