@@ -150,22 +150,25 @@ The number of jobs that can be executed simultaneously depends on the memory lim
 
 **10 & 11 — Number of rail and sleeper interface modes**
 
-Define the number of interface modes used to represent the coupling between adjacent macro-elements at the rail interfaces and between the two halves of the track at the sleeper interface. The default value is 10 modes per interface.
+Define the number of interface modes used to represent the coupling between adjacent macro-elements at the rail interfaces and between the two halves of the track at the sleeper interface.
 
 **12 — Ratio of modes selected with mass filter**
 
 Two criteria are used to select the eigenmodes retained for the harmonic response calculation:
 
-- **Effective mass:** modes are selected according to their effective mass;
+- **Effective mass:** modes are selected according to their effective modal mass;
 - **Modal contribution:** modes are selected according to their contribution to the structural response at a reference contact position, depending on the excitation direction.
 
-The ratio defines the fraction of modes selected using the effective mass criterion. The remaining modes are selected using the modal contribution criterion. The default value is 0.5.
+The ratio defines the fraction of modes selected using the effective mass criterion. The remaining modes are selected using the modal contribution criterion.
 
 **13 — Number of mode used for phase II**
 
-Define the number of eigenmodes retained from the modal basis calculated in Phase I. The default value is 500.
+Define the number of eigenmodes retained from the modal basis calculated in Phase I.
 
 The required number of eigenmodes and interface modes can be determined through a convergence study by progressively increasing their number and comparing the resulting frequency responses.
+
+> [!NOTE]
+> Keeping the default values present in the GUI for the modal selection is recommended. These values, were determined for the track configurations investigated during the validation of the model.
 
 ## 2.4 Parts and materials
 
