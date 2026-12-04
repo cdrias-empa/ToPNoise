@@ -62,7 +62,7 @@ The harmonic simulation uses frequency-dependent material properties for the rai
 - **Base I:** modal basis used for the low-frequency range (default reference frequency: 1000 Hz);
 - **Base II:** modal basis used for the high-frequency range (default reference frequency: 3500 Hz).
 
-**7 — CutOff frequency between base I and II (Hz)**
+**7 — CutOff frequency between base I and II**
 
 Define the frequency separating the two ranges. Base I is used for frequencies up to and including the cut-off frequency, and Base II for frequencies above it. The default cut-off frequency is 3000 Hz.
 
