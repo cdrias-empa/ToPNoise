@@ -176,7 +176,7 @@ The **Parts and materials** tab defines the geometry and material properties of 
 
 ### Frequency-dependent material properties
 
-The rail pads, USPs and ballast are modelled using frequency-dependent material properties. These are defined using `.csv` or `.txt` files. Two separate files for **Young's modulus and loss factor $\tan\delta$** are required. Each file contains two columns separated by a space, without a header. The first column corresponds to frequency (Hz) and the second to Young's modulus or $\tan\delta$.
+The rail pads, USPs and ballast are modelled using frequency-dependent material properties. These are defined using `.csv` or `.txt` files. Two separate files for **Young's modulus and loss factor $\tan\delta$** are required. Each file must contain two columns separated by a space, without a header. The first column corresponds to frequency (Hz) and the second to Young's modulus or $\tan\delta$.
 
 You can provide your own material properties or choose from the files available in the `MaterialsProperties` folder.
 
