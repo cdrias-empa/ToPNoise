@@ -43,7 +43,10 @@ In this case, the track geometry, material properties and modal calculation para
 
 **3 — Debug mode**
 
-Select this option to keep the terminal windows open after the modal calculation. This keeps the error(s) visible for debugging. **The simulation continues only when the terminal windows are closed manually**.
+Select this option to keep the terminal windows open after the modal calculation. This keeps the error(s) visible for debugging. 
+
+> [!NOTE]
+> The simulation continues only when the terminal windows are closed manually.
 
 **4 — Largest frequency (Hz)**
 
