@@ -140,7 +140,7 @@ Specify the directory where the temporary files required for the calculation are
 > [!WARNING]
 > **TODO**: Change the default working directory from `/mnt/results/tmp/` back to `tmp` and give a better estimation of the required storage size for these temporary files.
 
-**9 — Memory limit (MB)**
+**9 — Memory limit**
 
 Define the maximum amount of RAM allocated to each job.
 
