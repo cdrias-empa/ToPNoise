@@ -55,7 +55,7 @@ Define the maximum frequency up to which the eigenmodes of the macro-element are
 > [!NOTE]
 > As a general recommendation, use at least **1.5 times the maximum frequency** of the harmonic response calculation.
 
-**5 & 6 — Frequency for freq-dep materials base I and II (Hz)**
+**5 & 6 — Frequency for freq-dep materials base I and II**
 
 The harmonic simulation uses frequency-dependent material properties for the rail pads, ballast and USPs. However, the modal basis calculation requires constant stiffness. Therefore, to account for the frequency variation, the module computes **two modal bases**, each using material properties taken at a given reference frequency:
 
