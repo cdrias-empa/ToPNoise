@@ -487,7 +487,7 @@ The main output files are:
 - `nodeCoordinates_rail.txt` and `nodeDisplacement_rail.txt`: node coordinates and displacement fields projected onto the rail surface mesh;
 - `nodeCoordinates_sleepers.txt` and `nodeDisplacement_sleepers.txt`: node coordinates and displacement fields projected onto the sleepers surface mesh;
 - `meshProj_rail.med` and `meshProj_sleepers.med`: assembled projection meshes;
-- `resuProj_rail.med` and `resuProj_sleepers.med`: real part of the projected displacement fields for visualisation in Salome.
+- `resuProj_rail.med` and `resuProj_sleepers.med`: real part of the projected displacement fields for visualisation in Salome or Paraview.
 
 The projection files are generated when the corresponding displacement field extraction options are selected in the Simulation setup tab.
 
