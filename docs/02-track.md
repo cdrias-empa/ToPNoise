@@ -4,7 +4,7 @@ The Multi-Sleeper Model is a 3D Finite Elements (FE) model of a railway track. T
 
 The track module offers two modes of calculation:
 
-- **Predefined inputs:** intended for rolling noise prediction. In this case, the harmonic response of the track is calculated for **vertical and lateral unit forces** applied separately at **predefined contact positions** on the rail. The results are structured for use in the Boundary Elements (BE) and Post-processing modules.
+- **Predefined inputs:** intended for rolling noise prediction. In this case, the harmonic response of the track is calculated for **vertical and lateral unit forces** applied separately at **predefined contact positions** on the rail. The results are structured for use in the [Boundary Elements (BE)](04-bem.md) and [Post-processing](05-postprocessing.md) modules.
 - **Custom inputs:** intended for independent investigations of the track dynamics. The user defines the excitation position and direction, as well as the locations at which the Frequency Response Functions (FRFs) are extracted. Since this documentation focuses on rolling noise prediction, please refer to the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox) repository for further details on this mode of execution.
 
 The structural response of the track is calculated in two main steps:
