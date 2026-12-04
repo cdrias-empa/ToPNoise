@@ -74,7 +74,7 @@ Define the frequency separating the two ranges. *Base I* is used for frequencies
 Define the number of CPUs allocated to the calculation of each modal basis. The two modal calculations are executed in parallel.
 
 > [!NOTE]
-> It is recommended to use fewer than the total number of CPUs available on the machine.
+> It is recommended to use a value below the total number of CPUs available on the machine.
 
 > [!WARNING]
 > **TODO**: Give recommendations on optimal CPUs number for the VM machine.
