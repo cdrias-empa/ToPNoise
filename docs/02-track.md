@@ -466,8 +466,8 @@ For a simulation called `track_structural`, one folder is created for each selec
 | `track_structural/Modes/` | Modal bases of the macro-element |
 | `track_structural/Phase1/` | Files generated during the calculation of the modal bases |
 | `track_structural/<contact_position>/` | Harmonic results for the selected contact position |
-| `<contact_position>/vert/Outputs/` | Harmonic-response results for unit vertical force |
-| `<contact_position>/lat/Outputs/` | Harmonic-response results for unit lateral force |
+| `<contact_position>/vert/Outputs/` | Harmonic response results for unit vertical force |
+| `<contact_position>/lat/Outputs/` | Harmonic response results for unit lateral force |
 
 where `<contact_position>` corresponds to one of the nine predefined track contact positions, for example `midSpan_nominal` or `onSleeper_offsetOUT`.
 
