@@ -146,15 +146,15 @@ wheels_structural/
 ├── Modes/                            # Modal basis of the wheelset
 └── <contact_position>/
     ├── parameters.json               # Parameters of the simulation
-    ├── nodeCoordinates_FE.txt        # Node coordinates and connectivity of the FE mesh
-    ├── nodeCoordinates.txt           # Node coordinates and connectivity of the BE projection mesh
+    ├── nodeCoordinates_FE.txt        # Node coordinates and connectivity of the wheelset FE mesh
+    ├── nodeCoordinates.txt           # Node coordinates and connectivity of the wheel BE projection mesh
     └── <direction>/
         ├── parameters.json
         └── Outputs/
-            ├── FRFcontact_<dir>.txt   # Driving-point FRFs
+            ├── FRFcontact_<dir>.txt   # Real and imaginary parts of the driving-point FRFs
             ├── nodeCoordinates_FE.txt
             ├── nodeCoordinates.txt
-            ├── FRF_<dir>.txt          # Vibration field projected onto the BE mesh
+            ├── FRF_<dir>.txt          # ibration field projected onto the wheel BE projection mesh
             └── FRF_<dir>.med          # Projected vibration field for visualisation
 ```
 
@@ -167,7 +167,7 @@ The `Modes` folder is generated when *Compute modes* is selected. It contains th
 
 The files `nodeCoordinates.txt` and `FRF_<dir>.txt` in the `Outputs` folder are generated when *Export displacement field for BEM* is selected and are used as input for the Boundary Elements calculation. The exported vibration field depends on the selected *FRF type*.
 
-If *Write MED* is also selected, the projected vibration fields are additionally exported as `FRF_<dir>.med`. These files contain only the real part of the calculated vibration fields and can be opened in Salome or ParaView.
+If *Write MED* is selected in addition to *Export displacement field for BEM*, the projected vibration fields are also exported as `FRF_<dir>.med`. These files contain only the real part of the calculated vibration fields and can be opened in Salome or ParaView.
 
 ## References
 
