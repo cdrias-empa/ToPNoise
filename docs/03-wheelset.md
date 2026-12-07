@@ -146,8 +146,8 @@ wheels_structural/
 ├── Modes/                            # Modal basis of the wheelset
 └── <contact_position>/
     ├── parameters.json               # Parameters of the simulation
-    ├── nodeCoordinates_FE.txt        # Node coordinates of the FE mesh
-    ├── nodeCoordinates.txt           # Node coordinates of the BE projection mesh
+    ├── nodeCoordinates_FE.txt        # Node coordinates and connectivity of the FE mesh
+    ├── nodeCoordinates.txt           # Node coordinates and connectivity of the BE projection mesh
     └── <direction>/
         ├── parameters.json
         └── Outputs/
@@ -165,7 +165,7 @@ where:
 
 The `Modes` folder is generated when *Compute modes* is selected. It contains the modal basis used for the harmonic response calculations and can be reused for subsequent simulations.
 
-The files `nodeCoordinates.txt` and `FRF_<dir>.txt` in the `Outputs` folder are generated when *Export displacement field for BEM* is selected and are used as input for the Boundary Elements calculation.
+The files `nodeCoordinates.txt` and `FRF_<dir>.txt` in the `Outputs` folder are generated when *Export displacement field for BEM* is selected and are used as input for the Boundary Elements calculation. The exported vibration field depends on the selected *FRF type*.
 
 If *Write MED* is also selected, the projected vibration fields are additionally exported as `FRF_<dir>.med`. These files contain only the real part of the calculated vibration fields and can be opened in Salome or ParaView.
 
