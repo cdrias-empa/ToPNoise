@@ -304,7 +304,7 @@ For both track and wheel simulations, the files generated in the `<direction>` f
 ├── bemData_<component>_<direction>.h5      # BE boundary solution and corresponding BE mesh
 ├── acouRes_<component>_<direction>.h5      # Acoustic results
 ├── parameters_<component>_<direction>.json # Parameters used for the calculation
-├── <component>_<direction>.vtk             # Interpolated vibration field on the BE mesh
+├── <component>_<direction>.vtk             # Interpolated displacement field on the BE mesh
 └── log.txt                                 # Calculation log
 ```
 
