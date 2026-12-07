@@ -395,19 +395,37 @@ For a post-processing case called `rolling_noise`, the results are organised as 
 rolling_noise/
 ├── ContactFRFs/
 │   └── <contact_condition>/
+│       ├── wheel_FRFcontact_vert.h5
+│       ├── wheel_FRFcontact_lat.h5
+│       ├── track_FRFcontact_vert.h5
+│       └── track_FRFcontact_lat.h5
 ├── Roughness/
+│   ├── <rail_roughness_file>.txt
+│   └── <wheel_roughness_file>.txt
 ├── <speed_load>/
 │   ├── <contact_condition>/
+│   │   ├── Interaction.h5
+│   │   ├── ContactForce.png
+│   │   ├── Response_unit_<component>.h5
+│   │   └── Response_<component>.h5
 │   └── Pass-by/
-├── ...
+│       ├── signal_unit.h5
+│       ├── signal_unit.png
+│       ├── spectra_unit.h5
+│       ├── spectra_unit.png
+│       ├── signal.h5
+│       ├── signal.png
+│       ├── spectra.h5
+│       └── spectra.png
 └── TDR.png
 ```
 
 where:
 - `<speed_load>` corresponds to a combination of train speed and static wheel load, for example `V120_F54000` (120 km/h and 54 kN);
-- `<contact_condition>` corresponds to a combination of wheel and track contact positions, for example `Wnominal_TmidSpan_nominal`.
+- `<contact_condition>` corresponds to a combination of wheel and track contact positions, for example `Wnominal_TmidSpan_nominal`;
+- `<component>` corresponds to `rail`, `sleepers`, `wheel` or `total`.
 
-The `Roughness` folder contains a copy of the roughness input files. If the selected track structural results folder contains `TDR.txt`, the vertical and lateral Track Decay Rates are plotted and saved as `TDR.png`.
+The folders and files generated depend on the selected calculation options.
 
 The main result files for each speed/load combination and contact condition are:
 
