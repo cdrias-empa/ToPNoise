@@ -31,13 +31,13 @@ The **Modes definition** tab defines the parameters used for the modal calculati
 
 ![Multi-Sleeper Model — Modes definition tab](images/04-01-track-modes.png)
 
-**1 — Compute eigenmodes**
+**1 — **
 
 Select this option to calculate the eigenmodes of the macro-element. A new modal calculation is required if no corresponding modal basis exists for the given track.
 
 **2 — Select folder with existing modes**
 
-If *Compute eigenmodes* is not selected, select an existing modes folder. This allows previously calculated modes to be reused without repeating *Phase I*.
+If ** is not selected, select an existing modes folder. This allows previously calculated modes to be reused without repeating *Phase I*.
 
 In this case, the track geometry, material properties and modal calculation parameters are taken from the previous simulation.
 
@@ -441,7 +441,7 @@ Once all the parameters are defined, click Add simulation to list.
 
 When using predefined inputs, a separate entry is added to the list for each selected excitation position. The entries are displayed as `SimulationName/ContactPosition`.
 
-The modal basis is calculated only once (if Compute eigenmodes is selected) and reused for the remaining excitation positions.
+The modal basis is calculated only once (if *Compute eigenmodes* is selected) and reused for the remaining excitation positions.
 
 **18 — Update selected simulation**
 
@@ -471,7 +471,7 @@ For a simulation called `track_structural`, one folder is created for each selec
 
 where `<contact_position>` corresponds to one of the nine predefined track contact positions, for example `midSpan_nominal` or `onSleeper_offsetOUT`.
 
-The `Modes` and `Phase1` folders are generated when **Compute eigenmodes** is selected. The `Modes` folder contains the modal bases used for the harmonic response calculations and can be reused for subsequent simulations.
+The `Modes` and `Phase1` folders are generated when *Compute eigenmodes* is selected. The `Modes` folder contains the modal bases used for the harmonic response calculations and can be reused for subsequent simulations.
 
 The main result files for each contact position and force direction are:
 
@@ -491,15 +491,16 @@ The projected displacement fields are also saved for visualisation. They can be 
 - `Outputs/resuProj_rail.med`
 - `Outputs/resuProj_sleepers.med`
 
-If **Write MED** is also selected, the displacement fields of the selected portion of the track are additionally exported as:
+If *Write MED* is also selected, the displacement fields of the selected portion of the track are additionally exported as:
 
 `Outputs/resultsHarmonic.med`
 
-The displacement fields exported in MED format contain only the real part of the calculated displacement fields.
+> [!NOTE]
+> The displacement fields exported in MED format contain only the real part of the calculated displacement fields.
 
 ### Track Decay Rate (TDR)
 
-If **Compute Track Decay Rate (TDR)** is selected, the file `TDR.txt` is generated in the `track_structural/` folder.
+If *Compute Track Decay Rate (TDR)* is selected, the file `TDR.txt` is generated in the `track_structural/` folder.
 
 | Column | Content | Unit |
 |---|---|---|
