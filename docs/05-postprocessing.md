@@ -391,14 +391,23 @@ Select this option to reuse the acoustic responses calculated in a previous post
 
 For a post-processing case called `rolling_noise`, the results are organised as follows:
 
-| Path | Content |
-|---|---|
-| `rolling_noise/ContactFRFs/<contact_condition>/` | Wheel and track contact mobilities |
-| `rolling_noise/Roughness/` | Roughness input files |
-| `rolling_noise/<speed_load>/<contact_condition>/` | Contact forces and acoustic responses |
-| `rolling_noise/<speed_load>/Pass-by/` | Pass-by signals and spectra |
+```text
+rolling_noise/
+├── ContactFRFs/
+│   └── <contact_condition>/
+├── Roughness/
+├── <speed_load>/
+│   ├── <contact_condition>/
+│   └── Pass-by/
+├── ...
+└── TDR.png
+```
 
-where `<speed_load>` corresponds to a combination of train speed and static wheel load, for example `V120_F54000` (120 km/h and 54 kN), and `<contact_condition>` corresponds to a combination of wheel and track contact positions, for example `Wnominal_TmidSpan_nominal`.
+where:
+- `<speed_load>` corresponds to a combination of train speed and static wheel load, for example `V120_F54000` (120 km/h and 54 kN);
+- `<contact_condition>` corresponds to a combination of wheel and track contact positions, for example `Wnominal_TmidSpan_nominal`.
+
+The `Roughness` folder contains a copy of the roughness input files. If the selected track structural results folder contains `TDR.txt`, the vertical and lateral Track Decay Rates are plotted and saved as `TDR.png`.
 
 The main result files for each speed/load combination and contact condition are:
 
@@ -425,14 +434,12 @@ The file `Interaction.h5` contains the calculated contact forces and the paramet
 | Dataset | Content |
 |---|---|
 | `contactforce_frq` | Frequencies of the calculated contact forces **[Hz]** |
-| `contactforce_vert`, `contactforce_lat` | Vertical and lateral contact forces for unit roughness (complex) |
-| `mobility_wheel`, `mobility_track`, `mobility_contact` | Wheel, track and contact zone mobility matrices (complex) |
+| `contactforce_vert`, `contactforce_lat` | Vertical and lateral contact forces for unit roughness (complex) **[N/m]** |
+| `mobility_wheel`, `mobility_track`, `mobility_contact` | Wheel, track and contact zone mobility matrices (complex) **[ms⁻¹/N]** |
 | `frequency_wheel`, `frequency_track`, `frequency_contact` | Corresponding frequency vectors **[Hz]** |
 | `patch_a`, `patch_b` | Semi-axes of the contact ellipse **[m]** |
 | `hertz_vert`, `hertz_lat`, `hertz_long` | Vertical, lateral and longitudinal contact stiffnesses **[N/m]** |
 | `speed` | Train speed **[km/h]** |
-
-If the selected track structural results folder contains `TDR.txt`, the vertical and lateral Track Decay Rates are plotted and saved as `TDR.png` in the post-processing case folder.
 
 ### Acoustic response for unit roughness
 
@@ -454,7 +461,7 @@ The main datasets of the acoustic results group are:
 
 The sound power datasets are generated when the sound power calculation is selected.
 
-The total acoustic response (`Response_unit_total.h5`) is calculated in one-third-octave frequency bands by summing the squared sound pressures and sound powers of the available components.
+The total acoustic response (`Response_unit_total.h5`) contains only the one-third-octave band results (`frequencies3`, `pressure3` and, if calculated, `power3`).
 
 ### Acoustic response with applied roughness
 
@@ -493,7 +500,7 @@ The HDF5 files contain two groups:
 - `metadata`: parameters used for the pass-by calculation, components and contact conditions included in the averaging;
 - `results`: calculated pass-by signals or spectra.
 
-The main datasets of the acoustic results group are:
+The main datasets of the `results` group are:
 
 | Dataset | Content |
 |---|---|
