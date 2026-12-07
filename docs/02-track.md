@@ -465,11 +465,11 @@ For a simulation called `track_structural`, one folder is created for each selec
 |---|---|
 | `track_structural/Modes/` | Modal bases of the macro-element |
 | `track_structural/Phase1/` | Files generated during the calculation of the modal bases |
-| `track_structural/<contact_condition>/` | Harmonic results for the selected contact condition |
-| `<contact_condition>/vert/Outputs/` | Harmonic-response results for unit vertical force |
-| `<contact_condition>/lat/Outputs/` | Harmonic-response results for unit lateral force |
+| `track_structural/<contact_position>/` | Harmonic results for the selected contact condition |
+| `<contact_position>/vert/Outputs/` | Harmonic-response results for unit vertical force |
+| `<contact_position>/lat/Outputs/` | Harmonic-response results for unit lateral force |
 
-where `<contact_condition>` corresponds to one of the nine predefined track contact positions, for example `midSpan_nominal` or `onSleeper_offsetOUT`.
+where `<contact_position>` corresponds to one of the nine predefined track contact positions, for example `midSpan_nominal` or `onSleeper_offsetOUT`.
 
 The `Modes` and `Phase1` folders are generated when **Compute eigenmodes** is selected. The `Modes` folder contains the modal bases used for the harmonic response calculations and can be reused for subsequent simulations.
 
@@ -481,7 +481,7 @@ The main result files for each contact position and force direction are:
 | `Outputs/nodeCoordinates_rail.txt` | Node coordinates of the rail projection mesh |
 | `Outputs/nodeDisplacement_rail.txt` | Displacement field projected onto the rail surface mesh |
 | `Outputs/nodeCoordinates_sleepers.txt` | Node coordinates of the sleepers projection mesh |
-| `Outputs/nodeDisplacement_sleepers.txt` | Displacement field projected onto the sleepers surface mesh |
+| `Outputs/nodeDisplacement_sleepers.txt` | Displacement field projected onto the sleeper surface mesh |
 | `parameters.json` | Parameters of the simulation |
 
 The node coordinates and displacement field files are generated when *Extract rail displacement field* and/or *Extract sleepers displacement field* are selected and are used as input for the Boundary Elements calculation.
