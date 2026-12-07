@@ -303,7 +303,7 @@ Sample material property files for the ballast are provided:
 |---|---|---|
 | Viscoelastic ballast | `E_bal_viscoelastic.csv` | `tanD_bal_viscoelastic.csv` |
 
-Define the Poisson's ratio of the ballast. It is used to calculate the shear modulus of the ballast.
+Define the Poisson's ratio of the ballast to calculate its shear modulus.
 
 **2 — Virtual height (m)**
 
