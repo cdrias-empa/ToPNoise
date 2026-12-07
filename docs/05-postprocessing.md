@@ -391,19 +391,15 @@ Select this option to reuse the acoustic responses calculated in a previous post
 
 For a post-processing case called `rolling_noise`, the results are organised as follows:
 
-## 5.5 Results
-
-For a post-processing case called `rolling_noise`, the results are organised as follows:
-
 ```text
 rolling_noise/
-├── ContactFRFs/
+├── ContactFRFs/                        # Wheel/track contact mobilities for each contact condition combination
 │   └── <contact_condition>/
 │       ├── wheel_FRFcontact_vert.h5     # Wheel contact mobilities for vertical excitation
 │       ├── wheel_FRFcontact_lat.h5      # Wheel contact mobilities for lateral excitation
 │       ├── track_FRFcontact_vert.h5     # Track contact mobilities for vertical excitation
 │       └── track_FRFcontact_lat.h5      # Track contact mobilities for lateral excitation
-├── Roughness/                          # Copy of the roughness input files
+├── Roughness/                          # Copy of the roughness files
 │   ├── <rail_roughness_file>.txt
 │   └── <wheel_roughness_file>.txt
 ├── <speed_load>/
@@ -411,22 +407,22 @@ rolling_noise/
 │   │   ├── Interaction.h5              # Contact forces, mobility matrices and contact parameters
 │   │   ├── ContactForce.png            # Plot of the vertical and lateral contact forces
 │   │   ├── Response_unit_<component>.h5 # Acoustic response for unit roughness
-│   │   └── Response_<component>.h5      # Acoustic response with applied roughness
+│   │   └── Response_<component>.h5      # Acoustic response with applied contact-filtered roughness
 │   └── Pass-by/
 │       ├── signal_unit.h5              # Pass-by signals for unit roughness
 │       ├── signal_unit.png
 │       ├── spectra_unit.h5             # Pass-by spectra for unit roughness
 │       ├── spectra_unit.png
-│       ├── signal.h5                   # Pass-by signals with applied roughness
+│       ├── signal.h5                   # Pass-by signals with applied contact-filtered roughness
 │       ├── signal.png
-│       ├── spectra.h5                  # Pass-by spectra with applied roughness
+│       ├── spectra.h5                  # Pass-by spectra with applied contact-filtered roughness
 │       └── spectra.png
 └── TDR.png                             # Plot of the vertical and lateral Track Decay Rates
 ```
 
 where:
 - `<speed_load>` corresponds to a combination of train speed and static wheel load, for example `V120_F54000` (120 km/h and 54 kN);
-- `<contact_condition>` corresponds to a combination of wheel and track contact positions, for example `Wnominal_TmidSpan_nominal`;
+- `<contact_condition>` corresponds to a combination of wheel and track contact positions, for example `Wnominal_TmidSpan_nominal`, i.e. nominal contact on the wheels and nominal contact on the rail head applied at mid-span between two sleepers;
 - `<component>` corresponds to `rail`, `sleepers`, `wheel` or `total`.
 
 The folders and files generated depend on the selected calculation options.
@@ -452,7 +448,7 @@ The file `Interaction.h5` contains the calculated contact forces and the paramet
 
 The file `Response_unit_<component>.h5` contains two groups:
 - `contact_parameters`: longitudinal semi-axis of the contact ellipse (`a`) and train speed (`train_speed`);
-- `<component>`: acoustic results.
+- `<component>`: acoustic results for a given component.
 
 The acoustic results group contains:
 
@@ -497,15 +493,22 @@ The pass-by HDF5 files contain two groups:
 - `metadata`: parameters used for the pass-by calculation, components and contact conditions included in the averaging;
 - `results`: calculated pass-by signals or spectra.
 
-The main datasets of the `results` group are:
+The `results` group of the signal files (`signal_unit.h5` and `signal.h5`) contains:
 
 | Dataset | Content |
 |---|---|
-| `time` | Time vector of the pass-by signal **[s]** (signal files only) |
+| `time` | Time vector **[s]** |
 | `frequencies` | One-third-octave band centre frequencies **[Hz]** |
-| `p2_<component>` | Squared sound pressure of each component averaged over the contact conditions |
-| `p2_total` | Total squared sound pressure averaged over the contact conditions |
+| `p2_<component>` | Squared sound pressure of each component as a function of frequency and time, averaged over the contact conditions |
+| `p2_total` | Total squared sound pressure as a function of frequency and time, averaged over the contact conditions |
+
+The `results` group of the spectra files (`spectra_unit.h5` and `spectra.h5`) contains:
+
+| Dataset | Content |
+|---|---|
+| `frequencies` | One-third-octave band centre frequencies **[Hz]** |
+| `p2_<component>` | Squared sound pressure spectrum of each component averaged over the contact conditions and the specified time window |
+| `p2_total` | Total squared sound pressure spectrum averaged over the contact conditions and the specified time window |
+| `p2_per_contact/<contact_condition>/` | Squared sound pressure spectra of each component and their total contribution for each individual contact condition |
 
 The squared sound pressures are expressed in **[Pa²/m²]** for unit roughness and in **[Pa²]** after applying the roughness.
-
-The spectra files additionally contain the pass-by spectra for each individual contact condition in the `results/p2_per_contact/` group.
