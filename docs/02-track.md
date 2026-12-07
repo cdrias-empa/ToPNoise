@@ -474,16 +474,17 @@ track_structural/
         ├── parameters.json
         └── Outputs/
             ├── FRF.txt                      # Magnitude and phase of the extracted FRFs
-            ├── nodeCoordinates_rail.txt     # Node coordinates of the rail projection mesh
-            ├── nodeDisplacement_rail.txt    # Displacement field projected onto the rail projection surface mesh
-            ├── nodeCoordinates_sleepers.txt # Node coordinates of the sleeper projection mesh
-            ├── nodeDisplacement_sleepers.txt # Displacement field projected onto the sleeper projection surface mesh
+            ├── nodeCoordinates_rail.txt     # Node coordinates and connectivity of the rail BE projection mesh
+            ├── nodeDisplacement_rail.txt    # Displacement field projected onto the rail BE projection mesh
+            ├── nodeCoordinates_sleepers.txt # Node coordinates and connectivity of the sleeper BE projection mesh
+            ├── nodeDisplacement_sleepers.txt # Displacement field projected onto the sleeper BE projection mesh
             ├── meshProj_rail.med            # Rail BE projection mesh
             ├── meshProj_sleepers.med        # Sleeper BE projection mesh
             ├── skeletonProj_rail.med        # Rail FE surface mesh
             ├── skeletonProj_sleepers.med    # Sleeper FE surface mesh
             ├── resuProj_rail.med            # Projected rail displacement field for visualisation
             ├── resuProj_sleepers.med        # Projected sleeper displacement field for visualisation
+            ├── skeleton.med                 # FE mesh of the selected portion of the track
             └── resultsHarmonic.med          # Displacement field of the selected portion of the track
 ```
 
