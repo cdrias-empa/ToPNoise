@@ -391,33 +391,37 @@ Select this option to reuse the acoustic responses calculated in a previous post
 
 For a post-processing case called `rolling_noise`, the results are organised as follows:
 
+## 5.5 Results
+
+For a post-processing case called `rolling_noise`, the results are organised as follows:
+
 ```text
 rolling_noise/
 ├── ContactFRFs/
 │   └── <contact_condition>/
-│       ├── wheel_FRFcontact_vert.h5
-│       ├── wheel_FRFcontact_lat.h5
-│       ├── track_FRFcontact_vert.h5
-│       └── track_FRFcontact_lat.h5
-├── Roughness/
+│       ├── wheel_FRFcontact_vert.h5     # Wheel contact mobilities for vertical excitation
+│       ├── wheel_FRFcontact_lat.h5      # Wheel contact mobilities for lateral excitation
+│       ├── track_FRFcontact_vert.h5     # Track contact mobilities for vertical excitation
+│       └── track_FRFcontact_lat.h5      # Track contact mobilities for lateral excitation
+├── Roughness/                          # Copy of the roughness input files
 │   ├── <rail_roughness_file>.txt
 │   └── <wheel_roughness_file>.txt
 ├── <speed_load>/
 │   ├── <contact_condition>/
-│   │   ├── Interaction.h5
-│   │   ├── ContactForce.png
-│   │   ├── Response_unit_<component>.h5
-│   │   └── Response_<component>.h5
+│   │   ├── Interaction.h5              # Contact forces, mobility matrices and contact parameters
+│   │   ├── ContactForce.png            # Plot of the vertical and lateral contact forces
+│   │   ├── Response_unit_<component>.h5 # Acoustic response for unit roughness
+│   │   └── Response_<component>.h5      # Acoustic response with applied roughness
 │   └── Pass-by/
-│       ├── signal_unit.h5
+│       ├── signal_unit.h5              # Pass-by signals for unit roughness
 │       ├── signal_unit.png
-│       ├── spectra_unit.h5
+│       ├── spectra_unit.h5             # Pass-by spectra for unit roughness
 │       ├── spectra_unit.png
-│       ├── signal.h5
+│       ├── signal.h5                   # Pass-by signals with applied roughness
 │       ├── signal.png
-│       ├── spectra.h5
+│       ├── spectra.h5                  # Pass-by spectra with applied roughness
 │       └── spectra.png
-└── TDR.png
+└── TDR.png                             # Plot of the vertical and lateral Track Decay Rates
 ```
 
 where:
