@@ -459,48 +459,50 @@ Click Simulate all to execute the simulations sequentially in the order in which
 
 ## 2.7 Results
 
-For a simulation called `track_structural`, one folder is created for each selected wheel–rail contact position. The responses to the vertical and lateral forces are stored separately.
+For a simulation called `track_structural`, one folder is created for each selected wheel–rail contact position. For predefined contact positions, the responses to the vertical and lateral forces are stored separately.
 
-| Path | Content |
-|---|---|
-| `track_structural/Modes/` | Modal bases of the macro-element |
-| `track_structural/Phase1/` | Files generated during the calculation of the modal bases |
-| `track_structural/<contact_position>/` | Harmonic results for the selected contact position |
-| `<contact_position>/vert/Outputs/` | Harmonic response results for unit vertical force |
-| `<contact_position>/lat/Outputs/` | Harmonic response results for unit lateral force |
+The main result files are organised as follows:
 
-where `<contact_position>` corresponds to one of the nine predefined track contact positions, for example `midSpan_nominal` or `onSleeper_offsetOUT`.
+```text
+track_structural/
+├── Modes/                              # Modal bases of the macro-element 
+├── Phase1/                             # Files generated during the calculation of the modal bases
+├── TDR.txt                             # Vertical and lateral Track Decay Rates
+└── <contact_position>/
+    ├── parameters_<direction>.json      # Parameters of the simulation
+    └── <direction>/
+        ├── parameters.json
+        └── Outputs/
+            ├── FRF.txt                      # Magnitude and phase of the extracted FRFs
+            ├── nodeCoordinates_rail.txt     # Node coordinates of the rail projection mesh
+            ├── nodeDisplacement_rail.txt    # Displacement field projected onto the rail projection surface mesh
+            ├── nodeCoordinates_sleepers.txt # Node coordinates of the sleeper projection mesh
+            ├── nodeDisplacement_sleepers.txt # Displacement field projected onto the sleeper projection surface mesh
+            ├── meshProj_rail.med            # Rail BE projection mesh
+            ├── meshProj_sleepers.med        # Sleeper BE projection mesh
+            ├── skeletonProj_rail.med        # Rail FE surface mesh
+            ├── skeletonProj_sleepers.med    # Sleeper FE surface mesh
+            ├── resuProj_rail.med            # Projected rail displacement field for visualisation
+            ├── resuProj_sleepers.med        # Projected sleeper displacement field for visualisation
+            └── resultsHarmonic.med          # Displacement field of the selected portion of the track
+```
 
-The `Modes` and `Phase1` folders are generated when *Compute eigenmodes* is selected. The `Modes` folder contains the modal bases used for the harmonic response calculations and can be reused for subsequent simulations.
-
-The main result files for each contact position and force direction are:
-
-| File | Content |
-|---|---|
-| `Outputs/FRF.txt` | Magnitude and phase of the extracted FRFs |
-| `Outputs/nodeCoordinates_rail.txt` | Node coordinates of the rail projection mesh |
-| `Outputs/nodeDisplacement_rail.txt` | Displacement field projected onto the rail surface mesh |
-| `Outputs/nodeCoordinates_sleepers.txt` | Node coordinates of the sleepers projection mesh |
-| `Outputs/nodeDisplacement_sleepers.txt` | Displacement field projected onto the sleeper surface mesh |
-| `parameters.json` | Parameters of the simulation |
-
-The node coordinates and displacement field files are generated when *Extract rail displacement field* and/or *Extract sleepers displacement field* are selected and are used as input for the Boundary Elements calculation.
-
-The projected displacement fields are also saved for visualisation. They can be opened in Salome or ParaView:
-
-- `Outputs/resuProj_rail.med`
-- `Outputs/resuProj_sleepers.med`
-
-If *Write MED* is also selected, the displacement fields of the selected portion of the track are additionally exported as:
-
-`Outputs/resultsHarmonic.med`
+where:
+- `<contact_position>` corresponds to one of the nine predefined track contact positions, for example `midSpan_nominal` or `onSleeper_offsetOUT`;
+- `<direction>` corresponds to `vert` or `lat` for predefined inputs, and to `custom` for a user-defined force direction.
 
 > [!NOTE]
-> The displacement fields exported in MED format contain only the real part of the calculated displacement fields.
+> For custom inputs, the folder is named after the selected force node. If this node corresponds to one of the nine predefined contact positions, the folder takes the name of that contact position instead.
+
+The `Modes` and `Phase1` folders are generated when *Compute eigenmodes* is selected.
+
+The node coordinates, projected displacement fields and corresponding MED files are generated when *Extract rail displacement field* and/or *Extract sleepers displacement field* are selected. The node coordinates and displacement field text files are used as input for the Boundary Elements calculation.
+
+If *Write MED* is selected, the displacement field of the portion of the track defined by the *N° sleeper sections to extract (left/right of loaded sleeper)* is exported as `resultsHarmonic.med`. The saved displacement field MED files contain only the real part of the calculated displacement fields and can be opened in Salome or ParaView.
 
 ### Track Decay Rate (TDR)
 
-If *Compute Track Decay Rate (TDR)* is selected, the file `TDR.txt` is generated in the `track_structural/` folder.
+If *Compute Track Decay Rate (TDR)* is selected, the file `TDR.txt` is generated in the `track_structural/` folder after completing both excitation directions for the `midSpan_nominal` contact position.
 
 | Column | Content | Unit |
 |---|---|---|
