@@ -307,11 +307,14 @@ Define the Poisson's ratio of the ballast to calculate its shear modulus.
 
 **2 — Virtual height (m)**
 
-Define the effective height of the ballast layer used to calculate the stiffness of the spring-damper elements. The default value is 0.3 m.
+Define the effective height of the ballast layer used to calculate the stiffness of the spring-damper elements.
 
 **3 — Effective area coef (-)**
 
-Define the ratio between the effective loaded area of the ballast underneath the sleeper and the area of the bottom surface of the sleeper. The default value is 1.5.
+Define the ratio between the effective loaded area of the ballast underneath the sleeper and the area of the bottom surface of the sleeper.
+
+> [!NOTE]
+> The default values  of the ballast virtual height and effective area coefficient were determined for the track configurations investigated during the validation of the model.
 
 ## 2.5 Simulation setup
 
