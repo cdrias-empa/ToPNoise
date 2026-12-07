@@ -284,38 +284,37 @@ Remove the selected simulation from the queue.
 
 The BE results are stored separately for each component, contact condition and force direction.
 
-For a track simulation called `track_acoustic`, the results are organized as:
+For track and wheel simulations called `track_acoustic` and `wheel_acoustic`, respectively, the results are organized as follows:
 
-| Path | Content |
-|---|---|
-| `track_acoustic/<contact condition>/Rail/vertical/` | Rail acoustic response for vertical unit force |
-| `track_acoustic/<contact condition>/Rail/lateral/` | Rail acoustic response for lateral unit force |
-| `track_acoustic/<contact condition>/Sleepers/vertical/` | Sleepers acoustic response for vertical unit force |
-| `track_acoustic/<contact condition>/Sleepers/lateral/` | Sleepers acoustic response for lateral unit force |
+```text
+track_acoustic/
+└── <contact_position>/
+    └── <component_folder>/
+        └── <direction>/
 
-where `<contact condition>` corresponds to one of the track contact cases, for example `midSpan_nominal` or `onSleeper_offsetOUT`.
+wheel_acoustic/
+└── <contact_position>/
+    └── <direction>/
+```
 
-For a wheel simulation called `wheel_acoustic`, the results are organized as:
+For both track and wheel simulations, the files generated in the `<direction>` folder for a complete BE calculation are:
 
-| Path | Content |
-|---|---|
-| `wheel_acoustic/<contact position>/vertical/` | Wheel acoustic response for vertical unit force |
-| `wheel_acoustic/<contact position>/lateral/` | Wheel acoustic response for lateral unit force |
+```text
+<direction>/
+├── bemData_<component>_<direction>.h5      # BE boundary solution and corresponding BE mesh
+├── acouRes_<component>_<direction>.h5      # Acoustic results
+├── parameters_<component>_<direction>.json # Parameters used for the calculation
+├── <component>_<direction>.vtk             # Interpolated vibration field on the BE mesh
+└── log.txt                                 # Calculation log
+```
 
-where `<contact position>` corresponds to `nominal`, `offsetIN` or `offsetOUT`.
+where:
+- `<contact_position>` corresponds to one of the nine predefined track contact positions (e.g. `midSpan_nominal` or `onSleeper_offsetOUT`) for the track, and to `nominal`, `offsetIN` or `offsetOUT` for the wheel;
+- `<component_folder>` corresponds to `Rail` or `Sleepers`;
+- `<component>` corresponds to `rail`, `sleepers` or `wheel`;
+- `<direction>` corresponds to `vertical` or `lateral`.
 
-For a complete BE calculation, the main files generated for each component and force direction are:
-
-| File | Content |
-|---|---|
-| `bemData_<component>_<direction>.h5` | BE boundary solution and corresponding BE mesh |
-| `acouRes_<component>_<direction>.h5` | Acoustic results (pressure, power, radiation efficiency...) |
-| `parameters_<component>_<direction>.json` | Parameters used for the calculation |
-| `log.txt` | Calculation log |
-
-If **Save VTK** is selected, the interpolated vibration field on the BE mesh is additionally exported as:
-
-`<component>_<direction>.vtk`
+The VTK files are generated when *Save VTK* is selected.
 
 ### Boundary solution
 
@@ -323,14 +322,14 @@ The file `bemData_<component>_<direction>.h5` contains the BE boundary solution.
 
 | Dataset | Content |
 |---|---|
-| `frequencies` | Calculated frequencies **[Hz]**|
+| `frequencies` | Calculated frequencies **[Hz]** |
 | `vertices`, `elements` | BE mesh |
-| `nodal_displacement` | Structural displacement on the BE mesh nodes (complex) **[m/N]**|
-| `normal_velocity` | Normal surface velocity on the BE mesh elements (complex) **[ms⁻¹/N]**|
+| `nodal_displacement` | Structural displacement on the BE mesh nodes (complex) **[m/N]** |
+| `normal_velocity` | Normal surface velocity on the BE mesh elements (complex) **[ms⁻¹/N]** |
 | `nodal_pressure` | Pressure on the BE mesh nodes (complex) **[Pa/N]** |
-| `element_areas` | Areas of mesh elements **[m²]**|
+| `element_areas` | Areas of mesh elements **[m²]** |
 | `iterations` | Number of solver iterations |
-| `times` | Calculation time **[s]**|
+| `times` | Calculation time **[s]** |
 
 This file contains the information required to evaluate the acoustic pressure at other receiver positions without solving the first step of the BE problem again.
 
@@ -340,11 +339,11 @@ The file `acouRes_<component>_<direction>.h5` contains:
 
 | Dataset | Content |
 |---|---|
-| `frequencies` | Calculated frequencies **[Hz]**|
-| `receiver_positions` | Absolute Cartesian coordinates of the receiver positions **[m]**|
+| `frequencies` | Calculated frequencies **[Hz]** |
+| `receiver_positions` | Absolute Cartesian coordinates of the receiver positions **[m]** |
 | `pressure` | Acoustic pressure at each receiver (complex) **[Pa/N]** |
 | `power` | Radiated sound power **[W/N²]** |
 | `mean_square_velocity` | Spatially averaged mean square velocity **[m²s⁻²/N²]** |
 | `radiation_efficiency` | Radiation efficiency |
 
-When **Use existing BE results** is selected, the existing `bemData` boundary solution is reused and only a new `acouRes_<component>_<direction>.h5` file is generated for the new receiver positions.
+When *Use existing BE results* is selected, the existing `bemData` boundary solution is reused and a new `acouRes_<component>_<direction>.h5` file is generated for the new receiver positions without recalculating the boundary solution.
