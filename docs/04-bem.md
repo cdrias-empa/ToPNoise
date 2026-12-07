@@ -256,7 +256,7 @@ Displays the progress of the simulation queue and reports when a calculation sta
 
 **5 — Simulation queue**  
 
-Shows the simulations added to the queue, including the simulation name, component, contact condition, force direction and current status.
+Shows the simulations added to the queue, including the simulation name, component, contact position, force direction and current status.
 
 Each combination of **component** and **force direction** is treated as a separate simulation. For example, selecting the rail and sleepers together with both vertical and lateral directions adds four simulations to the queue.
 
@@ -266,7 +266,7 @@ The simulations in the queue are executed sequentially. The parallelization defi
 
 Add the defined simulations to the queue according to the selected components and force directions.
 
-If a simulation with the same name, component, contact condition and force direction is already present in the queue, the user is asked whether it should be replaced.
+If a simulation with the same name, component, contact position and force direction is already present in the queue, the user is asked whether it should be replaced.
 
 If results for the same simulation already exist in the output folder, the user is asked whether they can be overwritten.
 
@@ -282,7 +282,7 @@ Remove the selected simulation from the queue.
 
 ## 4.6 Results
 
-The BE results are stored separately for each component, contact condition and force direction.
+The BE results are stored separately for each component, contact position and force direction.
 
 For track and wheel simulations called `track_acoustic` and `wheel_acoustic`, respectively, the results are organized as follows:
 
@@ -314,7 +314,11 @@ where:
 - `<component>` corresponds to `rail`, `sleepers` or `wheel`;
 - `<direction>` corresponds to `vertical` or `lateral`.
 
-The VTK files are generated when *Save VTK* is selected.
+> [!NOTE]
+> The VTK files are generated when *Save VTK* is selected and contain both the real and imaginary parts of the interpolated displacement fields. For the rail and sleepers, the normalisation applied during the BE calculation is reversed to recover the original FE displacement scale (mm for a force of 100 kN). For the wheel, the displacement field is exported without additional scaling (m for a unit force).
+
+> [!WARNING]
+> **TODO**:Fix this scaling inconsistency
 
 ### Boundary solution
 
@@ -323,13 +327,18 @@ The file `bemData_<component>_<direction>.h5` contains the BE boundary solution.
 | Dataset | Content |
 |---|---|
 | `frequencies` | Calculated frequencies **[Hz]** |
-| `vertices`, `elements` | BE mesh |
+| `vertices`, `elements` | Node coordinates **[m]** and connectivity of the BE mesh |
 | `nodal_displacement` | Structural displacement on the BE mesh nodes (complex) **[m/N]** |
 | `normal_velocity` | Normal surface velocity on the BE mesh elements (complex) **[ms⁻¹/N]** |
 | `nodal_pressure` | Pressure on the BE mesh nodes (complex) **[Pa/N]** |
 | `element_areas` | Areas of mesh elements **[m²]** |
-| `iterations` | Number of solver iterations |
-| `times` | Calculation time **[s]** |
+| `domain_indices` | Physical domain indices of the BE mesh elements (when available) |
+| `c` | Speed of sound **[m/s]** |
+| `rho` | Air density **[kg/m³]** |
+| `iterations` | Number of solver iterations per frequency |
+| `times` | Calculation time per frequency **[s]** |
+
+For the rail and sleepers, the number of solver iterations and calculation times are stored separately for each substructure and frequency.
 
 This file contains the information required to evaluate the acoustic pressure at other receiver positions without solving the first step of the BE problem again.
 
@@ -346,4 +355,7 @@ The file `acouRes_<component>_<direction>.h5` contains:
 | `mean_square_velocity` | Spatially averaged mean square velocity **[m²s⁻²/N²]** |
 | `radiation_efficiency` | Radiation efficiency |
 
-When *Use existing BE results* is selected, the existing `bemData` boundary solution is reused and a new `acouRes_<component>_<direction>.h5` file is generated for the new receiver positions without recalculating the boundary solution.
+When *Use existing BE results* is selected, the existing `bemData_<component>_<direction>.h5` and `acouRes_<component>_<direction>.h5` files are used to generate a new acoustic results file for the new receiver positions. Only the acoustic pressure is recalculated. The radiated sound power, mean square velocity and radiation efficiency are retrieved from the existing acoustic results.
+
+> [!NOTE]
+> The boundary solution file is not copied into the new results folder. If sound power is to be calculated in the Post-processing module, the corresponding `bemData_<component>_<direction>.h5` file must be copied into that folder.
