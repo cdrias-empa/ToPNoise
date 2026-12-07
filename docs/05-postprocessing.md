@@ -431,25 +431,7 @@ where:
 
 The folders and files generated depend on the selected calculation options.
 
-The main result files for each speed/load combination and contact condition are:
-
-| File | Content |
-|---|---|
-| `Interaction.h5` | Contact forces, contact parameters and mobility matrices |
-| `ContactForce.png` | Contact force spectra |
-| `Response_unit_<component>.h5` | Acoustic response for unit roughness |
-| `Response_<component>.h5` | Acoustic response after applying the contact filtered combined roughness |
-
-where `<component>` corresponds to `rail`, `sleepers`, `wheel` or `total`.
-
 ### Contact force
-
-The contact FRFs extracted from the structural results are converted to mobilities and stored in the `ContactFRFs/<contact_condition>/` folder:
-
-- `wheel_FRFcontact_vert.h5`;
-- `wheel_FRFcontact_lat.h5`;
-- `track_FRFcontact_vert.h5`;
-- `track_FRFcontact_lat.h5`.
 
 The file `Interaction.h5` contains the calculated contact forces and the parameters of the wheel/track interaction. Its main datasets are:
 
@@ -461,6 +443,9 @@ The file `Interaction.h5` contains the calculated contact forces and the paramet
 | `frequency_wheel`, `frequency_track`, `frequency_contact` | Corresponding frequency vectors **[Hz]** |
 | `patch_a`, `patch_b` | Semi-axes of the contact ellipse **[m]** |
 | `hertz_vert`, `hertz_lat`, `hertz_long` | Vertical, lateral and longitudinal contact stiffnesses **[N/m]** |
+| `patch_g` | Aspect ratio of the contact ellipse |
+| `radius_wheel`, `radius_wheel_transverse` | Wheel radii of curvature **[m]** |
+| `radius_rail`, `radius_rail_transverse` | Rail radii of curvature **[m]** |
 | `speed` | Train speed **[km/h]** |
 
 ### Acoustic response for unit roughness
@@ -469,7 +454,7 @@ The file `Response_unit_<component>.h5` contains two groups:
 - `contact_parameters`: longitudinal semi-axis of the contact ellipse (`a`) and train speed (`train_speed`);
 - `<component>`: acoustic results.
 
-The main datasets of the acoustic results group are:
+The acoustic results group contains:
 
 | Dataset | Content |
 |---|---|
@@ -483,42 +468,32 @@ The main datasets of the acoustic results group are:
 
 The sound power datasets are generated when the sound power calculation is selected.
 
-The total acoustic response (`Response_unit_total.h5`) contains only the one-third-octave band results (`frequencies3`, `pressure3` and, if calculated, `power3`).
+The `Response_unit_total.h5` file contains only the one-third-octave band results (`frequencies3`, `pressure3` and, if calculated, `power3`).
 
 ### Acoustic response with applied roughness
 
-The file `Response_<component>.h5` is generated when **Roughness** is selected. The main datasets of the acoustic results group are:
+The file `Response_<component>.h5` contains the same two groups as `Response_unit_<component>.h5`.
+
+The acoustic results group contains:
 
 | Dataset | Content |
 |---|---|
 | `frequencies3` | One-third-octave band centre frequencies **[Hz]** |
 | `combined_roughness3` | Combined wheel and rail roughness before applying the contact filter **[m]** |
-| `pressure3` | Sound pressure at each receiver **[Pa]** |
-| `power3` | Sound power **[W]** |
+| `pressure3` | One-third-octave band sound pressure at each receiver **[Pa]** |
+| `power3` | One-third-octave band sound power **[W]** |
 | `Leq_p3` | Overall sound pressure level at each receiver **[dB]** |
 | `Leq_w3` | Overall sound power level **[dB]** |
 | `frequencies3_w` | Centre frequencies of the A-weighted results **[Hz]** |
-| `pressure3_w` | A-weighted sound pressure at each receiver **[Pa]** |
-| `power3_w` | A-weighted sound power **[W]** |
+| `pressure3_w` | A-weighted one-third-octave band sound pressure at each receiver **[Pa]** |
+| `power3_w` | A-weighted one-third-octave band sound power **[W]** |
 | `Leq_p3_w` | Overall A-weighted sound pressure level at each receiver **[dB(A)]** |
 | `Leq_w3_w` | Overall A-weighted sound power level **[dB(A)]** |
+| `receiver_positions` | Absolute Cartesian coordinates of the receiver positions **[m]** (individual components only) |
 
 ### Pass-by
 
-The pass-by results are stored in the `Pass-by` folder for each combination of train speed and static wheel load.
-
-| File | Content |
-|---|---|
-| `signal_unit.h5` | Pass-by signals for unit roughness |
-| `spectra_unit.h5` | Pass-by spectra for unit roughness |
-| `signal_unit.png` | Plot of the pass-by signals for unit roughness |
-| `spectra_unit.png` | Plot of the pass-by spectra for unit roughness |
-| `signal.h5` | Pass-by signals with applied roughness |
-| `spectra.h5` | Pass-by spectra with applied roughness |
-| `signal.png` | Plot of the pass-by signals with applied roughness |
-| `spectra.png` | Plot of the pass-by spectra with applied roughness |
-
-The HDF5 files contain two groups:
+The pass-by HDF5 files contain two groups:
 - `metadata`: parameters used for the pass-by calculation, components and contact conditions included in the averaging;
 - `results`: calculated pass-by signals or spectra.
 
@@ -528,7 +503,9 @@ The main datasets of the `results` group are:
 |---|---|
 | `time` | Time vector of the pass-by signal **[s]** (signal files only) |
 | `frequencies` | One-third-octave band centre frequencies **[Hz]** |
-| `p2_<component>` | Squared sound pressure averaged over the contact conditions |
+| `p2_<component>` | Squared sound pressure of each component averaged over the contact conditions |
 | `p2_total` | Total squared sound pressure averaged over the contact conditions |
+
+The squared sound pressures are expressed in **[Pa²/m²]** for unit roughness and in **[Pa²]** after applying the roughness.
 
 The spectra files additionally contain the pass-by spectra for each individual contact condition in the `results/p2_per_contact/` group.
