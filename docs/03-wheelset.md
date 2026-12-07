@@ -139,38 +139,35 @@ When **Compute modes** is selected, the modal basis is calculated for the first 
 
 For a simulation called `wheels_structural`, one folder is created for each selected wheel–rail contact position. The responses to the vertical and lateral unit forces are stored separately.
 
-| Path | Content |
-|---|---|
-| `wheels_structural/Modes/` | Modal basis results of the wheelset |
-| `wheels_structural/nominal/` | Harmonic results for the nominal contact position |
-| `wheels_structural/offsetIN/` | Harmonic results for the inward contact position |
-| `wheels_structural/offsetOUT/` | Harmonic results for the outward contact position |
-| `<contact position>/vertical/Outputs/` | Harmonic response results for unit vertical force|
-| `<contact position>/lateral/Outputs/` | Harmonic response results for unit lateral force|
+The main result files are organised as follows:
 
-The main result files for each contact position are:
+```text
+wheels_structural/
+├── Modes/                            # Modal basis of the wheelset
+└── <contact_position>/
+    ├── parameters.json               # Parameters of the simulation
+    ├── nodeCoordinates_FE.txt        # Node coordinates of the FE mesh
+    ├── nodeCoordinates.txt           # Node coordinates of the BE projection mesh
+    └── <direction>/
+        ├── parameters.json
+        └── Outputs/
+            ├── FRFcontact_<dir>.txt   # Driving-point FRFs
+            ├── nodeCoordinates_FE.txt
+            ├── nodeCoordinates.txt
+            ├── FRF_<dir>.txt          # Vibration field projected onto the BE mesh
+            └── FRF_<dir>.med          # Projected vibration field for visualisation
+```
 
-| File | Content |
-|---|---|
-| `vertical/Outputs/FRFcontact_vert.txt` | Driving-point FRFs for the vertical excitation |
-| `lateral/Outputs/FRFcontact_lat.txt` | Driving-point FRFs for the lateral excitation |
-| `vertical/Outputs/FRF_vert.txt` | Vibration field over the wheel surface for the vertical excitation |
-| `lateral/Outputs/FRF_lat.txt` | Vibration field over the wheel surface for the lateral excitation |
-| `parameters.json` | Parameters of the simulation |
+where:
+- `<contact_position>` corresponds to `nominal`, `offsetIN` or `offsetOUT`;
+- `<direction>` corresponds to `vertical` or `lateral`;
+- `<dir>` corresponds to `vert` or `lat`, respectively.
 
-The files `FRF_vert.txt` and `FRF_lat.txt` are generated when **Export displacement field for BEM** is selected and are used as input for the Boundary Elements calculation.
+The `Modes` folder is generated when *Compute modes* is selected. It contains the modal basis used for the harmonic response calculations and can be reused for subsequent simulations.
 
-If **Write MED** is also selected, the vibration fields are additionally exported as:
+The files `nodeCoordinates.txt` and `FRF_<dir>.txt` in the `Outputs` folder are generated when *Export displacement field for BEM* is selected and are used as input for the Boundary Elements calculation.
 
-- `vertical/Outputs/FRF_vert.med`
-- `lateral/Outputs/FRF_lat.med`
-
-The `Modes` folder contains:
-
-- `fn.txt`: natural frequencies of the wheelset;
-- `modes.med`: calculated mode shapes in MED format;
-- `base_modes/`: modal basis used for the harmonic simulation;
-- `parameters.json`: parameters used for the modes calculation.
+If *Write MED* is also selected, the projected vibration fields are additionally exported as `FRF_<dir>.med`. These files contain only the real part of the calculated vibration fields and can be opened in Salome or ParaView.
 
 ## References
 
