@@ -336,7 +336,7 @@ The sleeper spacing is fixed at 600 mm in the current version.
 
 **3 — Rail tilt (-)**
 
-Define the inclination of the rail as a fraction (e.g. 1/40) or a decimal value (e.g. 0.025). This parameter cannot be modified when reusing an existing modal basis.
+Define the inclination of the rail as a fraction (e.g. 1/40) or a decimal value (e.g. 0.025).
 
 **4 — FRF type**
 
