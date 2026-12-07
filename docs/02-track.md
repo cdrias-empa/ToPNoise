@@ -347,9 +347,10 @@ Select the type of FRFs to be extracted:
   
 **5 — Select frequencies**
 
-Define the frequencies at which the harmonic response is calculated. By default, the harmonic response is calculated at 350 logarithmically spaced frequencies between 10 and 5700 Hz.
+Define the frequencies at which the harmonic response is calculated. A default list of 350 logarithmically spaced frequencies between 10 and 5700 Hz is given.
 
 The frequencies can be entered manually or copied and pasted from an external table (e.g. Excel).
+
 > [!NOTE]
 > The number of frequencies must be at least equal to the Number of Jobs defined in the Execution parameters tab.
 
@@ -368,7 +369,7 @@ The displacement fields are projected onto predefined surface meshes correspondi
 
 Define the number of sleeper sections on each side of the loaded sleeper for which the displacement fields are extracted.
 
-The default value is 45, corresponding to a total of 91 sleeper sections (including the loaded sleeper) and a track length of 54.6 m.
+The default value of 45, corresponds to a total of 91 sleeper sections (including the loaded sleeper) and a track length of 54.6 m.
 
 The maximum value depends on the total number of sleepers in the track model and is equal to **half the number of sleepers minus one**.
 
@@ -380,26 +381,26 @@ Select this option when using the track module for **rolling noise prediction**.
 
 **9 — Force position**
 
-The different force positions are provided to account for variations in the lateral position of the wheel–rail contact as the train moves along the track. Nine predefined excitation positions are available, corresponding to combinations of three longitudinal positions within a sleeper span (Mid-span, Quarter-span and On-sleeper) and three lateral positions on the rail head:
+The different force positions are provided to account for variations in the lateral position of the wheel–rail contact as the train moves along the track. Nine predefined excitation positions are available. They correspond to combinations of three longitudinal positions within a sleeper span (Mid-span, Quarter-span and On-sleeper) and three lateral positions on the rail head:
 
 - Nominal (at the center of the rail head)
 - Offset-in (1 cm offset toward the inner part of the track)
 - Offset-out (1 cm offset toward the outer part of the track)
 
-Select one or several excitation positions. For each selected position, two separate harmonic response calculations are performed (vertical and lateral excitation). The corresponding direct and cross FRFs at the excitation position are extracted automatically.
+Select one or several excitation positions. For each selected position, two separate harmonic response calculations are executed (vertical and lateral excitation). The corresponding direct and cross FRFs at the excitation position are extracted automatically.
 
-**11 — Compute Track Decay Rate (TDR)**
+**10 — Compute Track Decay Rate (TDR)**
 
-Select this option to calculate the vertical and lateral Track Decay Rates. The Mid-span Nominal excitation position is automatically selected when this option is toggled, and the FRFs required for the TDR calculation are extracted at predefined positions along the track.
+Select this option to calculate the vertical and lateral TDR. The Mid-span Nominal excitation position is automatically selected when this option is activated, and the FRFs required for the TDR calculation are extracted at predefined positions along the track.
 
 > [!NOTE]
-> At least 134 sleepers are required to calculate the TDR. This minimum number is needed for the predefined FRF extraction positions. It does not ensure convergence of the harmonic response.
+> At least 134 sleepers are required to calculate the TDR. This minimum number is needed for the predefined FRF extraction positions. However, it does not ensure convergence of the harmonic response.
 
 ### Custom inputs
 
 Select this option for independent investigations of the track dynamics.
 
-**10 — Force node label**
+**11 — Force node label**
 
 Define the label of the node group on which the force is applied.
 
@@ -458,55 +459,50 @@ Click Simulate all to execute the simulations sequentially in the order in which
 
 ## 2.7 Results
 
-The results are stored in the Results folder defined in the Execution parameters tab. When using predefined inputs, the output folder is organised as follows (example with three selected excitation positions):
+For a simulation called `track_structural`, one folder is created for each selected wheel–rail contact position. The responses to the vertical and lateral forces are stored separately.
 
-    SimulationName/
-    ├── Modes/
-    ├── Phase1/
-    ├── midSpan_nominal/
-    │   ├── parameters_lat.json
-    │   ├── parameters_vert.json
-    │   ├── lat/
-    │   │   ├── Inputs/
-    │   │   ├── Outputs/
-    │   │   ├── Messages/
-    │   │   └── parameters.json
-    │   └── vert/
-    │       ├── Inputs/
-    │       ├── Outputs/
-    │       ├── Messages/
-    │       └── parameters.json
-    ├── quarterSpan_nominal/
-    │   └── ...
-    ├── onSleeper_nominal/
-    │   └── ...
-    └── TDR.txt
+| Path | Content |
+|---|---|
+| `track_structural/Modes/` | Modal bases of the macro-element |
+| `track_structural/Phase1/` | Files generated during the calculation of the modal bases |
+| `track_structural/<contact_condition>/` | Harmonic results for the selected contact condition |
+| `<contact_condition>/vert/Outputs/` | Harmonic-response results for unit vertical force |
+| `<contact_condition>/lat/Outputs/` | Harmonic-response results for unit lateral force |
 
-The `Modes` and `Phase1` folders are generated when Compute eigenmodes is selected. The `TDR.txt` file is generated when Compute Track Decay Rate (TDR) is selected.
+where `<contact_condition>` corresponds to one of the nine predefined track contact positions, for example `midSpan_nominal` or `onSleeper_offsetOUT`.
 
-### Modal basis
+The `Modes` and `Phase1` folders are generated when **Compute eigenmodes** is selected. The `Modes` folder contains the modal bases used for the harmonic response calculations and can be reused for subsequent simulations.
 
-The calculated modal bases are stored in the `Modes` folder. To reuse them for subsequent simulations, select this folder in the Modes definition tab.
+The main result files for each contact position and force direction are:
 
-The `Phase1` folder contains the files generated during the calculation of the modal bases. The files `modes1.med` and `modes2.med` allow the mode shapes of the macro-element to be visualised in Salome.
+| File | Content |
+|---|---|
+| `Outputs/FRF.txt` | Magnitude and phase of the extracted FRFs |
+| `Outputs/nodeCoordinates_rail.txt` | Node coordinates of the rail projection mesh |
+| `Outputs/nodeDisplacement_rail.txt` | Displacement field projected onto the rail surface mesh |
+| `Outputs/nodeCoordinates_sleepers.txt` | Node coordinates of the sleepers projection mesh |
+| `Outputs/nodeDisplacement_sleepers.txt` | Displacement field projected onto the sleepers surface mesh |
+| `parameters.json` | Parameters of the simulation |
 
-### Harmonic response
+The node coordinates and displacement field files are generated when *Extract rail displacement field* and/or *Extract sleepers displacement field* are selected and are used as input for the Boundary Elements calculation.
 
-For each excitation position and direction, the results of the harmonic response calculation are stored in the `Outputs` folder.
+The projected displacement fields are also saved for visualisation. They can be opened in Salome or ParaView:
 
-The main output files are:
-- `FRF.txt`: magnitude and phase of the FRFs extracted at the selected positions;
-- `resultsHarmonic.med`: real part of the displacement field of the selected portion of the track, generated when Write MED files is selected;
-- `nodeCoordinates_rail.txt` and `nodeDisplacement_rail.txt`: node coordinates and displacement fields projected onto the rail surface mesh;
-- `nodeCoordinates_sleepers.txt` and `nodeDisplacement_sleepers.txt`: node coordinates and displacement fields projected onto the sleepers surface mesh;
-- `meshProj_rail.med` and `meshProj_sleepers.med`: assembled projection meshes;
-- `resuProj_rail.med` and `resuProj_sleepers.med`: real part of the projected displacement fields for visualisation in Salome or Paraview.
+- `Outputs/resuProj_rail.med`
+- `Outputs/resuProj_sleepers.med`
 
-The projection files are generated when the corresponding displacement field extraction options are selected in the Simulation setup tab.
+If **Write MED** is also selected, the displacement fields of the selected portion of the track are additionally exported as:
+
+`Outputs/resultsHarmonic.med`
+
+The displacement fields exported in MED format contain only the real part of the calculated displacement fields.
 
 ### Track Decay Rate (TDR)
 
-The vertical and lateral Track Decay Rates are stored in the `TDR.txt` file in the simulation folder. The file contains three columns:
-- Frequency [Hz];
-- Vertical TDR [dB/m];
-- Lateral TDR [dB/m].
+If **Compute Track Decay Rate (TDR)** is selected, the file `TDR.txt` is generated in the `track_structural/` folder.
+
+| Column | Content | Unit |
+|---|---|---|
+| 1 | Frequency | Hz |
+| 2 | Vertical TDR | dB/m |
+| 3 | Lateral TDR | dB/m |
