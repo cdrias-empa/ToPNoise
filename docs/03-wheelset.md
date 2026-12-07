@@ -145,8 +145,8 @@ For a simulation called `wheels_structural`, one folder is created for each sele
 | `wheels_structural/nominal/` | Harmonic results for the nominal contact position |
 | `wheels_structural/offsetIN/` | Harmonic results for the inward contact position |
 | `wheels_structural/offsetOUT/` | Harmonic results for the outward contact position |
-| `<contact position>/vertical/Outputs/` | Harmonic-response results for unit vertical force|
-| `<contact position>/lateral/Outputs/` | Harmonic-response results for unit lateral force|
+| `<contact position>/vertical/Outputs/` | Harmonic response results for unit vertical force|
+| `<contact position>/lateral/Outputs/` | Harmonic response results for unit lateral force|
 
 The main result files for each contact position are:
 
