@@ -17,7 +17,7 @@ The structural response of the track is calculated in two main steps:
 The main outputs for the rolling noise prediction workflow are:
 
 - **Direct and cross FRFs** at the wheel–rail contact, used to calculate the wheel–rail interaction;
-- **Vibration fields over the rail and sleeper surfaces**, used to calculate the acoustic radiation with the Boundary Elements Method;
+- **Displacement fields over the rail and sleeper surfaces**, used to calculate the acoustic radiation with the Boundary Element Method;
 - **Track Decay Rates (TDR)** in the vertical and lateral directions.
 
 The graphical interface is divided into four tabs:
