@@ -125,6 +125,9 @@ The selected folder is accessible inside the ToPNoise containers as:
 
 The selected folder is saved and used again the next time ToPNoise is launched.
 
+> [!NOTE]
+> To change the shared folder, close the launcher, delete the `runtime/launcher_config.json` file in the ToPNoise installation folder and restart ToPNoise. You will be asked to select a new shared folder.
+
 The ToPNoise launcher then opens:
 
 ![The ToPNoise launcher](images/03-02-launcher.png)
