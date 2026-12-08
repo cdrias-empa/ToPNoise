@@ -18,16 +18,16 @@ uname -m
 > [!NOTE]
 > **Windows users**: Ubuntu running inside Windows using WSL2 can also be used. It has been tested only briefly: the containers and the module windows start, but no full calculation has been checked.
 
-### Disk space
+### Disk space 
 
 At least **10 GB of free disk space** is required for the ToPNoise installation. Additional disk space is required for calculation results. Depending on the calculation, the results of a full study can require several gigabytes.
 
 > [!WARNING]
 > **TODO:** Give a rough estimate of the required space for a given standard case.
 
-### Computing power
+### Computing resources
 
-The ToPNoise calculations are computationally demanding and can take from minutes to hours. We recommend having at least **8 CPU cores** and **64 GB of RAM**. More computational power will reduce computation time.
+The ToPNoise calculations are computationally demanding and can take from minutes to hours. We recommend having at least **8 CPU cores** and **64 GB of RAM**, preferably more.
 
 ### Display
 
