@@ -51,7 +51,7 @@ echo $DISPLAY
 
 ### Download ToPNoise
 
-Open the ToPNoise repository on GitHub, click **Code**, and select **Download ZIP**.
+Open the ToPNoise repository on GitHub. Make sure the `main` branch is selected, click **Code**, and select **Download ZIP**.
 
 Extract the downloaded ZIP file somewhere inside your Linux home directory.
 
@@ -107,15 +107,13 @@ Open a terminal, move to the ToPNoise folder, and run:
 bash run.sh
 ```
 
-When ToPNoise is launched for the first time, you are asked to select a folder to share with the ToPNoise modules.
+By default, the user's home directory is accessible from the ToPNoise modules. To access files located in other directories, an additional folder can be shared with the containers.
+
+When ToPNoise is launched for the first time, you are asked to select this folder. 
 
 ![Select local folder](images/03-01-shared-folder.png)
 
-The selected folder is accessible inside the ToPNoise containers as:
-
-```text
-/mnt/shared
-```
+The selected folder is accessible from all four ToPNoise modules under `/mnt/shared`.
 
 The selected folder is saved and used again the next time ToPNoise is launched.
 
