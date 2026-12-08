@@ -39,7 +39,7 @@ To check that a display is available, type:
 echo $DISPLAY
 ```
 
-**Expected result**: a value such as `:0`.
+**Expected result**: a non-empty value (e.g. `:0`).
 
 > [!WARNING]
 > **TODO:** Remove the appendix on remote access until remote connection support is implemented and documented.
