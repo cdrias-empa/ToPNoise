@@ -52,7 +52,7 @@ Select this option to keep the terminal windows open after the modal calculation
 
 **4 — Largest frequency**
 
-Define the maximum frequency up to which the eigenmodes of the macro-element are calculated. This frequency should be sufficiently higher than the maximum frequency of the harmonic response calculation to ensure convergence of the modal solution.
+Define the maximum frequency up to which the eigenmodes of the macro-element are calculated. This frequency should be sufficiently higher than the maximum frequency of the harmonic response calculation to ensure convergence of the harmonic solution.
 
 > [!NOTE]
 > As a general recommendation, use at least **1.5 times the maximum frequency** of the harmonic response calculation.
