@@ -112,7 +112,7 @@ Select this option to export the structural response as MED files for visualizat
 The frequency range of the harmonic response calculation is divided into frequency bands, each corresponding to a separate job. The jobs are calculated in parallel depending on the available computational resources. Increasing the number of jobs generally improves the approximation of the frequency-dependent material properties.
 
 > [!WARNING]
-> **TODO**: Explain the approximation of the frequency-dependent material properties within each frequency band.
+> **TODO**: Explain the approaches used to approximate the frequency-dependent material properties within each frequency band.
 
 **6 — Number of CPUs**
 
