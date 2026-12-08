@@ -33,7 +33,7 @@ The **Modes definition** tab defines the parameters used for the modal calculati
 
 ![Multi-Sleeper Model — Modes definition tab](images/04-01-track-modes.png)
 
-**1 — **
+**1 — Compute eigenmodes**
 
 Select this option to calculate the eigenmodes of the macro-element. A new modal calculation is required if no corresponding modal basis exists for the given track.
 
