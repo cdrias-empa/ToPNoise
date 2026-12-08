@@ -13,7 +13,7 @@ lsb_release -ds
 uname -m
 ```
 
-**Expected result**: the first command prints Ubuntu 24.04 LTS, a 24.04 point release, or a later Ubuntu release, and the second prints `x86_64`.
+**Expected result**: the first command prints Ubuntu 24.04 LTS or a later Ubuntu release, and the second prints `x86_64`.
 
 > [!NOTE]
 > **Windows users**: Ubuntu running inside Windows using WSL2 can also be used. It has been tested only briefly: the containers and the module windows start, but no full calculation has been checked.
