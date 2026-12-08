@@ -6,7 +6,7 @@
 
 ToPNoise has been tested on **Ubuntu 24.04 LTS, on 64-bit PCs (x86_64 / amd64)**. Later Ubuntu releases may also be used provided that the packages required by the installation script are available.
 
-To check your operating system and architecture, open a terminal and type:
+The operating system and architecture can be checked using the following commands:
 
 ```bash
 lsb_release -ds
@@ -44,13 +44,8 @@ echo $DISPLAY
 > [!WARNING]
 > **TODO:** Remove the appendix on remote access until remote connection support is implemented and documented.
 
-### Internet connection
-
-An internet connection is required during the installation to download the required system packages and the ToPNoise container images.
-
-### Administrator rights
-
-Administrator rights (`sudo`) are required during the installation to install the necessary system packages.
+> [!NOTE]
+> An internet connection is required to download the system packages and the ToPNoise container images. Administrator rights (`sudo`) are required to install the system packages.
 
 ## 1.2 Installation
 
@@ -101,8 +96,6 @@ images/
 ├── topnoisebem.sif
 └── Postprocessing.sif
 ```
-
-Once both scripts complete without errors, continue to [section 1.3](#13-launching-topnoise) to launch the ToPNoise graphical user interface.
 
 ## 1.3 Launching ToPNoise
 
