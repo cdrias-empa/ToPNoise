@@ -69,7 +69,7 @@ The harmonic simulation uses frequency-dependent material properties for the rai
 Define the frequency separating the two ranges. *Base I* is used for frequencies up to and including the cut-off frequency, and *Base II* for frequencies above it. 
 
 > [!NOTE]
-> The default values for the modal bases calculation were determined for the track configurations investigated during the validation of the model.
+> The default values for the modal bases calculation available in the GUI were determined for the track configurations investigated during the validation of the model.
 
 **8 — Number of CPUs**
 
