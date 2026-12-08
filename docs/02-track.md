@@ -120,7 +120,7 @@ Define the number of CPUs allocated to each job. The number of CPUs allocated to
 
 > [!NOTE]
 > The product **Number of Jobs x Number of CPUs** may exceed the number of physical cores but must not exceed the number of logical CPUs. If the available physical cores or RAM are insufficient to run all jobs simultaneously, the jobs are executed in batches.
-> To check the number of physical cores and logical CPUs, run lscpu in a terminal:
+> To check the number of physical cores and logical CPUs, run `lscpu` in a terminal:
 >   - CPU(s): number of logical CPUs;
 >   - Core(s) per socket × Socket(s): number of physical cores.
 > For example, on a machine with 10 physical cores and 20 logical CPUs, 5 jobs × 4 CPUs are executed with a maximum of two simultaneous jobs, provided that sufficient RAM is available.
