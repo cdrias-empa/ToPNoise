@@ -1,3 +1,5 @@
+# 3. Wheelset FE
+
 ## 3.1 Overview
 
 The Wheelset FE module simulates the dynamics of a 3D railway wheelset. The harmonic response of the wheelset is calculated for a **unit force** applied at the wheel/rail contact in **vertical and lateral directions** separately. The main outputs are:
