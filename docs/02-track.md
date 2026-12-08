@@ -29,7 +29,7 @@ The graphical interface is divided into four tabs:
 
 ## 2.2 Modes definition
 
-The **Modes definition** tab defines the parameters used for the modal calculation of the macro-element (Phase I).
+The **Modes definition** tab defines the parameters used for the modal calculation of the macro-element (*Phase I*).
 
 ![Multi-Sleeper Model — Modes definition tab](images/04-01-track-modes.png)
 
@@ -165,7 +165,7 @@ The ratio defines the fraction of modes selected using the effective mass criter
 
 **13 — Number of mode used for phase II**
 
-Define the number of eigenmodes retained from the modal basis calculated in Phase I.
+Define the number of eigenmodes retained from the modal basis calculated in *Phase I*.
 
 The required number of eigenmodes and interface modes can be determined through a convergence study by progressively increasing their number and comparing the resulting frequency responses.
 
