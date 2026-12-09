@@ -118,9 +118,9 @@ The frequency range of the harmonic response calculation is divided into frequen
 
 **6 — Number of cores per job**
 
-Define the number of CPU cores allocated to each job. This value must not exceed the number of physical cores on the machine.
+Define the number of CPU cores allocated to each job.
 
-If there are not enough cores to run all jobs simultaneously, the remaining jobs are launched as the running jobs finish. For example, on a machine with 10 physical cores, if 5 jobs are defined with 4 cores per job, a maximum of two jobs can run simultaneously, provided that sufficient RAM is available.
+The number of jobs that can run simultaneously depends on the number of physical cores and the RAM of the machine. For example, on a machine with 10 physical cores, if 5 jobs are defined with 4 cores per job, a maximum of two jobs can run in parallel, provided that sufficient RAM is available. The remaining jobs are launched automatically as the running jobs finish.
 
 > [!NOTE]
 > To check the number of physical cores on your machine, run `lscpu` in a terminal and multiply the values of **Core(s) per socket** and **Socket(s)**.okay given 
