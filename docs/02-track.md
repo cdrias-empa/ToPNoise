@@ -71,9 +71,11 @@ Define the frequency separating the two ranges. *Base I* is used for frequencies
 > [!NOTE]
 > The default values for the modal bases calculation available in the GUI were determined for the track configurations investigated during the validation of the model.
 
-**8 — Number of CPUs**
+**8 — Number of cores**
 
-Define the number of CPUs allocated to the calculation of each modal basis. Since the two modal calculations are executed in parallel, it is recommended not to exceed half the total number of available CPUs.
+Define the number of CPU cores allocated to the calculation of each modal basis. 
+
+Since the two modal calculations are executed in parallel, it is recommended to use no more than half the number of physical cores.
 
 > [!WARNING]
 > **TODO**: Give recommendations on optimal CPUs number for the VM machine.
@@ -114,18 +116,14 @@ The frequency range of the harmonic response calculation is divided into frequen
 > [!WARNING]
 > **TODO**: Explain the approaches used to approximate the frequency-dependent material properties within each frequency band.
 
-**6 — Number of CPUs**
+**6 — Number of cores per job**
 
-Define the number of CPUs allocated to each job. The number of CPUs allocated to each job must not exceed the number of physical cores.
+Define the number of CPU cores allocated to each job. This value must not exceed the number of physical cores on the machine.
+
+If there are not enough cores to run all jobs simultaneously, the remaining jobs are launched as the running jobs finish. For example, on a machine with 10 physical cores, if 5 jobs are defined with 4 cores per job, a maximum of two jobs can run simultaneously, provided that sufficient RAM is available.
 
 > [!NOTE]
-> The total number of requested CPUs (**Number of Jobs × Number of CPUs**) must not exceed the number of logical CPUs on the machine. However, the number of jobs that can run simultaneously is determined by the number of physical cores and the total RAM.
->
-> To check the number of physical cores and logical CPUs on your machine, run `lscpu` in a terminal:
-> - **CPU(s):** number of logical CPUs;
-> - **Core(s) per socket × Socket(s):** number of physical cores.
->
-> For example, on a machine with 10 physical cores and 20 logical CPUs, you can define 5 jobs with 4 CPUs per job. However, only two jobs can run simultaneously, provided that sufficient RAM is available. The remaining jobs are started automatically as the running jobs finish.
+> To check the number of physical cores on your machine, run `lscpu` in a terminal and multiply the values of **Core(s) per socket** and **Socket(s)**.okay given 
 
 > [!WARNING]
 > **TODO**: Remove the GUI restriction on Jobs × CPUs. The execution script already supports batching.
