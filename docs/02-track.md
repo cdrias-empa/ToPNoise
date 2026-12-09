@@ -78,7 +78,7 @@ Define the number of CPU cores allocated to the calculation of each modal basis.
 Since the two modal calculations are executed in parallel, it is recommended to use no more than half the number of physical cores.
 
 > [!WARNING]
-> **TODO**: Give recommendations on optimal CPUs number for the VM machine.
+> **TODO**: Give recommendations on optimal CPU cores number for the VM machine.
 
 ## 2.3 Execution parameters
 
