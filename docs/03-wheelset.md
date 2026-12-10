@@ -166,14 +166,14 @@ wheels_structural/
 └── <contact_position>/
     ├── parameters.json               # Parameters of the simulation
     ├── nodeCoordinates_FE.txt        # Node coordinates and connectivity of the wheelset FE mesh
-    ├── nodeCoordinates.txt           # Node coordinates and connectivity of the wheel BE projection mesh
+    ├── nodeCoordinates.txt           # Node coordinates and connectivity of the wheel projection mesh
     └── <direction>/
         ├── parameters.json
         └── Outputs/
             ├── FRFcontact_<dir>.txt   # Real and imaginary parts of the driving-point FRFs
             ├── nodeCoordinates_FE.txt
             ├── nodeCoordinates.txt
-            ├── FRF_<dir>.txt          # ibration field projected onto the wheel BE projection mesh
+            ├── FRF_<dir>.txt          # Vibration field projected onto the wheel BE projection mesh
             └── FRF_<dir>.med          # Projected vibration field for visualisation
 ```
 
