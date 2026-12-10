@@ -47,7 +47,8 @@ Select it to additionally export the wheelset vibration response as MED files to
 
 If **Compute modes** is selected, the wheelset modes are calculated.
 
-**5 — Existing modes folder**  
+**5 — Existing modes folder**
+
 If *Compute modes* is not selected, select an existing `Modes` folder. This allows previously calculated modes to be reused without repeating the modal calculation.
 
 ## 3.3 Modes and properties
@@ -56,7 +57,8 @@ The **Modes and properties** tab defines the wheelset geometry, material propert
 
 ![Wheelset FE — Modes and properties tab](images/05-02-wheelset-modes.png)
 
-**1 — Wheel geometry**  
+**1 — Wheel geometry**
+
 Two predefined railway passenger wheels are available. Their geometries are shown below.
 
 <p align="center">
@@ -81,7 +83,8 @@ If an existing `Modes` folder is used, the wheel geometry and material propertie
 > [!NOTE]
 > Using a **Custom** wheelset is an advanced option. Contact the developers for further information on how to prepare and configure a custom model.
 
-**2 — Export displacement field for BEM**  
+**2 — Export displacement field for BEM**
+
 Select this option to export the vibration response over the surface of one wheel for the Boundary Element calculation. If it is not selected, only the driving-point FRFs at the selected contact positions are calculated.
 
 > [!NOTE]
@@ -104,16 +107,19 @@ Select whether the frequency response is calculated as:
 - **Mobility [m/(N·s)]**;
 - **Receptance [m/N]**.
 
-**4 — Material properties**  
+**4 — Material properties**
+
 Define the density, Young's modulus and Poisson's ratio of the wheelset material. These properties are used when calculating the wheelset modes.
 
-**5 — Damping**  
+**5 — Damping**
+
 Two damping options are available:
 
 - **Nominal**: the damping ratio is assigned according to the number of nodal diameters of the mode. The values are adopted from **[1]**.
 - **Constant**: the value specified under **Zeta** is applied to all modes.
 
-**6 — Force position**  
+**6 — Force position**
+
 The different force positions are provided to account for variations in the lateral position of the wheel–rail contact as the train moves along the track. Select one or more wheel–rail contact positions on the wheel tread:
 
 - **Nominal**: reference contact position, located **7 cm from the back face rim of the wheel**;
@@ -122,23 +128,28 @@ The different force positions are provided to account for variations in the late
 
 A separate simulation is added to the queue for each selected force position.
 
-**7 — Frequency range**  
+**7 — Frequency range**
+
 Set the minimum and maximum frequencies of the calculated frequency response. The modal basis is calculated to **1.5 times the maximum frequency** including the rigid-body modes.
 
 ## 3.4 Execution
 
 ![Wheelset FE — Execution tab](images/05-03-wheelset-execution.png)
 
-**1 — Simulation queue**  
+**1 — Simulation queue**
+
 Shows the simulations added to the queue, the corresponding contact position and their current status.
 
-**2 — Add to queue**  
+**2 — Add to queue**
+
 Add the defined simulation to the queue. One simulation is added for each selected force position.
 
-**3 — Start queue**  
+**3 — Start queue**
+
 Run the queued simulations sequentially. The status of each simulation changes from `Queued` to `Running` and then to `Done` or `Failed`.
 
-**4 — Remove selected**  
+**4 — Remove selected**
+
 Remove the selected simulations from the queue.
 
 When **Compute modes** is selected, the modal basis is calculated for the first contact position and reused for the remaining contact positions.
