@@ -136,7 +136,7 @@ Specify the directory where the temporary files required for the calculation are
 
 Define the maximum amount of RAM allocated to each job.
 
-The number of jobs that can be executed simultaneously depends on the memory limit per job and the total RAM available on the machine. For example, on a machine with 64 GB of RAM, a memory limit of 16 000 MB per job allows a maximum of four jobs to run simultaneously, provided that sufficient CPU cores are available. The remaining jobs are executed in subsequent batches.
+The memory limit per job also determines how many jobs can run simultaneously. For example, on a machine with 64 000 MB of RAM, a memory limit of 16 000 MB per job allows up to four jobs to run in parallel, provided that sufficient cores are available. The remaining jobs are executed in subsequent batches.
 
 ### Modal selection
 
