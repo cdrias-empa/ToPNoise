@@ -152,7 +152,7 @@ Run the queued simulations sequentially. The status of each simulation changes f
 
 Remove the selected simulations from the queue.
 
-When **Compute modes** is selected, the modal basis is calculated for the first contact position and reused for the remaining contact positions.
+When *Compute modes* is selected, the modal basis is calculated for the first contact position and reused for the remaining contact positions.
 
 ## 3.5 Results
 
