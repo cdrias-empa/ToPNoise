@@ -130,7 +130,7 @@ A separate simulation is added to the queue for each selected force position.
 
 **7 — Frequency range**
 
-Set the minimum and maximum frequencies of the calculated frequency response. The modal basis is calculated to **1.5 times the maximum frequency** including the rigid-body modes.
+Set the minimum and maximum frequencies of the calculated frequency response. The modal basis includes rigid-body motion and is calculated up to **1.5 times the maximum frequency**.
 
 ## 3.4 Execution
 
