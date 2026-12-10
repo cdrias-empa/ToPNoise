@@ -130,7 +130,7 @@ The number of jobs that can run simultaneously depends on the number of cores an
 Specify the directory where the temporary files required for the calculation are stored. This directory must already exist and have sufficient disk space, as these files can occupy several gigabytes.
 
 > [!WARNING]
-> **TODO**: Change the default working directory from `/mnt/results/tmp/` back to `tmp` and give a better estimation of the required storage size for these temporary files.
+> **TODO**: Give a better estimation of the required storage size for these temporary files.
 
 **8 — Memory limit**
 
