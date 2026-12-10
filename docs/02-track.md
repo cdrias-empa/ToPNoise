@@ -164,7 +164,10 @@ The required number of eigenmodes and interface modes can be determined through 
 
 ## 2.4 Parts and materials
 
-The **Parts and materials** tab defines the geometry and material properties of the different track components. These parameters cannot be modified when reusing an existing modal basis (see Section 2.2).
+The **Parts and materials** tab defines the geometry and material properties of the different track components. 
+
+> [!NOTE]
+> These parameters cannot be modified when reusing an existing modal basis (see Section 2.2).
 
 ### Frequency-dependent material properties
 
