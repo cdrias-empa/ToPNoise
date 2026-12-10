@@ -125,24 +125,14 @@ The number of jobs that can run simultaneously depends on the number of cores an
 > [!NOTE]
 > To check the number of physical cores on your machine, run `lscpu` in a terminal and multiply the values of **Core(s) per socket** and **Socket(s)**.
 
-> [!WARNING]
-> **TODO**: Remove the GUI restriction on Jobs × CPUs. The execution script already supports batching.
-
-**7 — Host server**
-
-Keep the default value `localhost`.
-
-> [!WARNING]
-> **TODO**: Remove this field from the GUI.
-
-**8 — Working directory**
+**7 — Working directory**
 
 Specify the directory where the temporary files required for the calculation are stored. This directory must already exist and have sufficient disk space, as these files can occupy several gigabytes.
 
 > [!WARNING]
 > **TODO**: Change the default working directory from `/mnt/results/tmp/` back to `tmp` and give a better estimation of the required storage size for these temporary files.
 
-**9 — Memory limit**
+**8 — Memory limit**
 
 Define the maximum amount of RAM allocated to each job.
 
@@ -150,11 +140,11 @@ The number of jobs that can be executed simultaneously depends on the memory lim
 
 ### Modal selection
 
-**10 & 11 — Number of rail and sleeper interface modes**
+**9 & 10 — Number of rail and sleeper interface modes**
 
 Define the number of interface modes used to represent the coupling between adjacent macro-elements at the rail interfaces and between the two halves of the track at the sleeper interface.
 
-**12 — Ratio of modes selected with mass filter**
+**11 — Ratio of modes selected with mass filter**
 
 Two criteria are used to select the eigenmodes retained for the harmonic response calculation:
 
@@ -163,7 +153,7 @@ Two criteria are used to select the eigenmodes retained for the harmonic respons
 
 The ratio defines the fraction of modes selected using the effective mass criterion. The remaining modes are selected using the modal contribution criterion.
 
-**13 — Number of mode used for phase II**
+**12 — Number of mode used for phase II**
 
 Define the number of eigenmodes retained from the modal basis calculated in *Phase I*.
 
