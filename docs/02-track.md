@@ -244,14 +244,13 @@ The **Height** corresponds to the vertical distance between the bottom of the sl
 
 ### Clamps
 
-Define the **stiffness [kN/mm]** and **damping [Ns/mm]** of the clamps in the three directions:
+Define the **stiffness [kN/mm]** and **damping [Ns/mm]** of the clamps in the three directions relative to the global coordinate system of the track:
 
 - **X:** longitudinal direction;
 - **Y:** vertical direction;
 - **Z:** lateral direction.
 
-> [!NOTE]
-> The stiffness and damping values are defined per clamp. Each rail pad is compressed by two clamps, each modelled using two discrete edge elements.
+The stiffness and damping values are defined per clamp. Each rail pad is compressed by two clamps, each modelled using two discrete edge elements.
 
 ### USPs
 
@@ -263,7 +262,7 @@ Select **Include USPs** to include under-sleeper pads in the track model.
 
 Select the files containing the frequency-dependent material properties of the USP and define its Poisson's ratio and density.
 
-Sample material property files for a USP are provided:
+Sample material property files for USPs are provided:
 
 | Material | Young's modulus | Damping |
 |---|---|---|
@@ -282,7 +281,7 @@ Select **Custom** to use your own USP mesh in MED format. For a custom mesh, spe
 
 ![Multi-Sleeper Model — Ballast tab](images/04-04-track-ballast.png)
 
-The ballast is modelled using discrete spring-damper elements attached to the bottom of the sleepers (or USPs when it is selected). The provided Young's modulus, loss factor, Poisson's ratio and the effective dimensions of the ballast layer are used to calculate stiffness and damping.
+The ballast is modelled using discrete spring-damper elements connected to the bottom of the sleepers (or USPs when it is selected). The provided Young's modulus, loss factor, Poisson's ratio and the effective dimensions of the ballast layer are used to calculate stiffness and damping.
 
 **1 — Young's modulus and Damping (tanD)**
 
