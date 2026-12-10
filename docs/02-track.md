@@ -331,7 +331,7 @@ Define the inclination of the rail as a fraction (e.g. 1/40) or a decimal value 
 Select the type of FRFs to be extracted:
 - Acceleration [g/N];
 - Velocity [m/(N·s)];
-- Displacement [mm/N].
+- Displacement [m/N].
   
 **5 — Select frequencies**
 
