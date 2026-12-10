@@ -340,7 +340,7 @@ Define the frequencies at which the harmonic response is calculated. A default l
 The frequencies can be entered manually or copied and pasted from an external table (e.g. Excel).
 
 > [!NOTE]
-> The number of frequencies must be at least equal to the Number of Jobs defined in the Execution parameters tab.
+> The number of frequencies must be at least equal to the *Number of Jobs* defined in the *Execution parameters* tab.
 
 ### Inputs for BEM
 
@@ -348,7 +348,7 @@ The frequencies can be entered manually or copied and pasted from an external ta
 
 Select these options to extract the displacement field on the surface of the rail and/or sleepers for the BE calculations.
 
-The displacement fields are projected onto predefined surface meshes corresponding to the selected rail and sleeper geometries. For predefined geometries these are selected automatically. For custom meshes, provide the corresponding projection mesh in MED format. 
+The displacement fields are projected onto surface meshes corresponding to the selected rail and sleeper geometries. For predefined geometries these are selected automatically. For custom meshes, provide the corresponding projection mesh in MED format. 
 
 > [!NOTE]
 > Using a custom projection mesh is an advanced option. Contact the developers for further information on how to prepare and configure the projection meshes.
@@ -361,7 +361,7 @@ The default value of 45, corresponds to a total of 91 sleeper sections (includin
 
 The maximum value depends on the total number of sleepers in the track model and is equal to **half the number of sleepers minus one**.
 
-This parameter also defines the portion of the track for which the structural response is exported when **Write MED** files is selected.
+This parameter also defines the portion of the track for which the structural response is exported when *Write MED* files is selected.
 
 ### Predefined inputs
 
