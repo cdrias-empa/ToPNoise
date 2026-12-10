@@ -97,7 +97,12 @@ Select this option to export the vibration response over the surface of one whee
 </p>
 
 **3 — FRF type**  
-Select whether the frequency response is calculated as **Displacement**, **Velocity** or **Acceleration**.
+
+Select whether the frequency response is calculated as:
+
+- **Accelerance [g/N]**;
+- **Mobility [m/(N·s)]**;
+- **Receptance [m/N]**.
 
 **4 — Material properties**  
 Define the density, Young's modulus and Poisson's ratio of the wheelset material. These properties are used when calculating the wheelset modes.
