@@ -109,7 +109,7 @@ Select whether the frequency response is calculated as:
 
 **4 — Material properties**
 
-Define the density, Young's modulus and Poisson's ratio of the wheelset. These properties are used when calculating the wheelset modes.
+Define the density [kg/m³], Young's modulus [GPa] and Poisson's ratio of the wheelset. These properties are used when calculating the wheelset modes.
 
 **5 — Damping**
 
