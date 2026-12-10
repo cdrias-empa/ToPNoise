@@ -421,7 +421,7 @@ Use the up and down arrows to change the order of execution of the simulations. 
 
 **16 — Show mesh**
 
-Select a simulation and click Show mesh to visualize the mesh of the assembled macro-element in Salome.
+Select a simulation and click *Show mesh* to visualize the mesh of the assembled macro-element in Salome.
 
 **17 — Add simulation to list**
 
@@ -429,7 +429,7 @@ Once all the parameters are defined, click Add simulation to list.
 
 When using predefined inputs, a separate entry is added to the list for each selected excitation position. The entries are displayed as `SimulationName/ContactPosition`.
 
-The modal basis is calculated only once (if *Compute eigenmodes* is selected) and reused for the remaining excitation positions.
+For the same track configuration, the modal basis is calculated only once (if *Compute eigenmodes* is selected) and reused for the remaining excitation positions.
 
 **18 — Update selected simulation**
 
@@ -462,12 +462,12 @@ track_structural/
         ├── parameters.json
         └── Outputs/
             ├── FRF.txt                      # Magnitude and phase of the extracted FRFs
-            ├── nodeCoordinates_rail.txt     # Node coordinates and connectivity of the rail BE projection mesh
-            ├── nodeDisplacement_rail.txt    # Displacement field projected onto the rail BE projection mesh
-            ├── nodeCoordinates_sleepers.txt # Node coordinates and connectivity of the sleeper BE projection mesh
-            ├── nodeDisplacement_sleepers.txt # Displacement field projected onto the sleeper BE projection mesh
-            ├── meshProj_rail.med            # Rail BE projection mesh
-            ├── meshProj_sleepers.med        # Sleeper BE projection mesh
+            ├── nodeCoordinates_rail.txt     # Node coordinates and connectivity of the rail projection mesh
+            ├── nodeDisplacement_rail.txt    # Displacement field projected onto the rail projection mesh
+            ├── nodeCoordinates_sleepers.txt # Node coordinates and connectivity of the sleeper projection mesh
+            ├── nodeDisplacement_sleepers.txt # Displacement field projected onto the sleeper projection mesh
+            ├── meshProj_rail.med            # Rail projection mesh
+            ├── meshProj_sleepers.med        # Sleeper projection mesh
             ├── skeletonProj_rail.med        # Rail FE surface mesh
             ├── skeletonProj_sleepers.med    # Sleeper FE surface mesh
             ├── resuProj_rail.med            # Projected rail displacement field for visualisation
@@ -485,9 +485,9 @@ where:
 
 The `Modes` and `Phase1` folders are generated when *Compute eigenmodes* is selected.
 
-The node coordinates, projected displacement fields and corresponding MED files are generated when *Extract rail displacement field* and/or *Extract sleepers displacement field* are selected. The node coordinates and displacement field text files are used as input for the Boundary Elements calculation.
+The node coordinates, projected displacement fields and corresponding MED files are generated when *Extract rail displacement field* and/or *Extract sleepers displacement field* are selected. The node coordinates and displacement field text files are used as input for the Boundary Element calculation.
 
-If *Write MED* is selected, the displacement field of the portion of the track defined by the *N° sleeper sections to extract (left/right of loaded sleeper)* is exported as `resultsHarmonic.med`. The saved displacement field MED files contain only the real part of the calculated displacement fields and can be opened in Salome or ParaView.
+If *Write MED* is selected, the displacement field of the portion of the track defined by the *N° sleeper sections to extract (left/right of loaded sleeper)* is exported as `resultsHarmonic.med`. The saved displacement field MED files contain only the **real part of the calculated displacement fields** and can be opened in Salome or ParaView.
 
 ### Track Decay Rate (TDR)
 
