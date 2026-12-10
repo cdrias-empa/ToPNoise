@@ -41,14 +41,14 @@ Select the folder where the simulation results will be stored.
 
 **3 — Write MED**  
 
-Select **Write MED** to additionally export the wheel response as MED files to visualize the wheelset surface vibration (can be read with ParaView for example).
+Select it to additionally export the wheelset vibration response as MED files to visualize it in ParaView or Salome for example.
 
 **4 — Compute modes**  
 
 If **Compute modes** is selected, the wheelset modes are calculated.
 
 **5 — Existing modes folder**  
-If **Compute modes** is not selected, select an existing `Modes` folder. This allows previously calculated modes to be reused without repeating the modal calculation.
+If *Compute modes* is not selected, select an existing `Modes` folder. This allows previously calculated modes to be reused without repeating the modal calculation.
 
 ## 3.3 Modes and properties
 
