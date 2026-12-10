@@ -193,7 +193,7 @@ Define the Young's modulus, Poisson's ratio, loss factor and density of the rail
 
 **1 — Material properties**
 
-Select the files containing the frequency-dependent material properties of the rail pad.
+Select the files containing the frequency-dependent material properties of the rail pad and define its Poisson's ratio and density.
 
 Sample material property files for different rail pad types are provided:
 
@@ -204,8 +204,6 @@ Sample material property files for different rail pad types are provided:
 | Hard polyurethane | `E_PUhard.csv` | `tanD_PUhard.csv` |
 | Soft polyurethane | `E_PUsoft.csv` | `tanD_PUsoft.csv` |
 | Damping pad | `E_damped.csv` | `tanD_damped.csv` |
-
-Define Poisson's ratio and density of the rail pad.
 
 **2 — Geometry and mesh**
 
@@ -225,7 +223,7 @@ Define the thickness of the rail pad. This value can only be modified when using
 
 **1 — Material properties**
 
-The sleeper model uses **orthotropic material** properties, with three Young's moduli defined relative to the local directions of the sleeper:
+The sleeper model uses **orthotropic material** properties, with three Young's moduli [MPa] defined relative to the local directions of the sleeper:
 
 - E1: longitudinal direction;
 - E2: vertical direction;
@@ -246,7 +244,7 @@ The **Height** corresponds to the vertical distance between the bottom of the sl
 
 ### Clamps
 
-Define the stiffness [kN/mm] and damping [Ns/mm] of the clamps in the three directions:
+Define the **stiffness [kN/mm]** and **damping [Ns/mm]** of the clamps in the three directions:
 
 - **X:** longitudinal direction;
 - **Y:** vertical direction;
@@ -263,15 +261,13 @@ Select **Include USPs** to include under-sleeper pads in the track model.
 
 **1 — Material properties**
 
-Select the files containing the frequency-dependent material properties of the USP
+Select the files containing the frequency-dependent material properties of the USP and define its Poisson's ratio and density.
 
 Sample material property files for a USP are provided:
 
 | Material | Young's modulus | Damping |
 |---|---|---|
 | USP | `E_USP400.csv` | `tanD_USP.csv` |
-
-Define Poisson's ratio and density of the USP
 
 **2 — Geometry and mesh**
 
@@ -286,7 +282,7 @@ Select **Custom** to use your own USP mesh in MED format. For a custom mesh, spe
 
 ![Multi-Sleeper Model — Ballast tab](images/04-04-track-ballast.png)
 
-The ballast is modelled using discrete spring-damper elements. Their stiffness and damping properties are calculated from the material properties and the effective dimensions of the ballast layer.
+The ballast is modelled using discrete spring-damper elements attached to the bottom of the sleepers (or USPs when it is selected). The provided Young's modulus, loss factor, Poisson's ratio and the effective dimensions of the ballast layer are used to calculate stiffness and damping.
 
 **1 — Young's modulus and Damping (tanD)**
 
@@ -297,8 +293,6 @@ Sample material property files for the ballast are provided:
 | Material | Young's modulus | Damping |
 |---|---|---|
 | Viscoelastic ballast | `E_bal_viscoelastic.csv` | `tanD_bal_viscoelastic.csv` |
-
-Define the Poisson's ratio of the ballast to calculate its shear modulus.
 
 **2 — Virtual height (m)**
 
