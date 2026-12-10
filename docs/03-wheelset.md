@@ -2,7 +2,7 @@
 
 ## 3.1 Overview
 
-The Wheelset FE module simulates the dynamics of a 3D railway wheelset. The harmonic response of the wheelset is calculated for a **unit force** applied at the wheel/rail contact in **vertical and lateral directions** separately. The main outputs are:
+The Wheelset Finite Element module simulates the dynamics of a 3D railway wheelset. The harmonic response of the wheelset is calculated for a **unit force** applied at the wheel/rail contact in **vertical and lateral directions** separately. The main outputs are:
 
 - **Driving-point FRFs** at the wheel–rail contact, used to calculate the wheel–rail interaction;
 - **Vibration field over the wheel surface**, used to calculate the acoustic radiation with the Boundary Elements Method.
