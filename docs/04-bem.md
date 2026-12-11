@@ -138,13 +138,13 @@ The number of substructures determines the total length of the rail and sleepers
   <b>UIC 60E2 rail substructure (3.6 m), left; B91-60E2 sleeper substructure (5 sleepers), right.</b>
 </p>
 
-The surface velocity field obtained from the FE models is projected onto each substructure, and the BE problem is solved separately for each one. The total acoustic pressure at the receiver positions is then obtained by summing the complex pressure contributions from all substructures.
+The surface velocity field obtained from the FE models is projected onto each substructure, and the BE problem is solved separately for each one. The total acoustic pressure at the receiver positions is then obtained by summing the complex pressure fields from all substructures.
 
 The total number of substructures is defined by the user. For example, for a UIC 60E2 rail profile, a 54 m rail section can be simulated using **15 substructures**.
 The required number of substructures depends on the spatial extent of the structural vibration field obtained from the FE models and on its contribution to the acoustic pressure at the receiver positions. It can be determined through a convergence study by progressively increasing the number of substructures and comparing the resulting acoustic pressure spectra. Increasing the number of substructures also increases the computation time.
 
 > [!NOTE]
-> The number of substructures must be an **odd number** so that the acoustic model remains centred around the reference substructure.
+> The number of substructures must be an **odd number** so that the acoustic model remains symmetric around the reference substructure.
 
 **8 — Number of workers**  
 
