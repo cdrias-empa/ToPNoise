@@ -211,7 +211,7 @@ For each wheel/track contact case, the acoustic transfer functions are **automat
 
 Select this option to calculate the sound power radiated by each component. 
 
-For each structure, the surface normal velocity and surface pressure calculated for vertical and lateral unit forces are multiplied by the corresponding contact forces:
+For each structure, the surface normal velocity and surface pressure calculated for vertical and lateral unit forces are multiplied by the corresponding contact forces for unit roughness:
 
 ```math
 u_n =
