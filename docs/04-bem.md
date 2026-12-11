@@ -197,8 +197,8 @@ Select the folder corresponding to the previously calculated wheel contact posit
 
 Select the BE mesh used for the wheel. Predefined meshes are available for:
 
-- **Wheel 1 (small)**
-- **Wheel 2 (large)**
+- **Wheel 1 (small)**: diameter 750 mm;
+- **Wheel 2 (large)**: diameter 920 mm.
 
 When an input displacement field folder is selected, the wheel type is read from the structural simulation and the corresponding BE mesh is selected automatically.
 
