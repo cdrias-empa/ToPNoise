@@ -173,7 +173,7 @@ The **Wheel** tab defines the input structural response and the BE calculation s
 
 **1 — Wheel case name**  
 
-Enter a name for the wheel acoustic simulation. A folder with this name is created in which the BE results are stored.
+Enter a name for the wheel simulation. A folder with this name is created in which the results are stored.
 
 **2 — Input displacement field folder**  
 
@@ -189,9 +189,9 @@ The selected folder must correspond to one of the following contact positions:
 
 **3 — Use existing BE results**  
 
-Select this option to reuse an existing BE boundary solution and calculate the acoustic pressure at different receiver positions without repeating the first step of the BE solution.
+Select this option to reuse an existing boundary solution and calculate the acoustic pressure at different receiver positions without repeating the first step of the BE solution.
 
-Select the folder corresponding to the previously calculated wheel contact position. Only the acoustic field at the new receiver positions is recalculated.
+Select the folder corresponding to the previously calculated wheel contact position.
 
 **4 — BE mesh**  
 
