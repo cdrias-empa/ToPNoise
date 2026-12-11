@@ -327,14 +327,12 @@ L_p(x)=10\log_{10}\left(
 
 where $p_j(x)$ is the sound pressure in the one-third-octave frequency band $j$ at the receiver position $x$ and $p_0$ is the reference sound pressure (20 µPa).
 
-For a constant train speed, the distance between two consecutive receivers $\Delta x$ can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting time history corresponds to the passage of a single axle in front of a stationary receiver. The pass-by of multiple axles is reconstructed as described in section 7.
-
-The pass-by signals and spectra are calculated separately for each combination of train speed and wheel load, for unit roughness and, if available, for the applied contact filtered roughness.
-
-The frequency range considered in the pass-by calculation is 100 Hz to 5000 Hz.
+For a **constant train speed**, the distance between two consecutive receivers $\Delta x$ can be converted to a time step $\Delta t=\frac{\Delta x}{v}$. The resulting **time history** corresponds to the passage of a **single axle in front of a stationary receiver**. The pass-by of multiple axles is reconstructed as described in section 7.
 
 > [!NOTE]
-> The pass-by calculation currently requires the predefined receiver distributions (M75 or M3), consisting of 501 receivers distributed along the track from −25 m to +25 m with a spacing of 0.1 m.
+> The pass-by signals and spectra are calculated separately for each combination of train speed and wheel load, for unit roughness and, if available, for the applied contact filtered roughness.
+> The pass-by calculation currently requires the predefined receiver distributions (M75 or M3), consisting of **501 receivers distributed along the track from −25 m to +25 m with a spacing of 0.1 m**.
+> The frequency range considered in the pass-by calculation is 100 Hz to 5000 Hz.
 
 > [!WARNING]
 > **TODO:** Adapt the pass-by calculation to read the receiver positions from the acoustic results files instead of using a fixed receiver distribution.
@@ -343,7 +341,7 @@ The frequency range considered in the pass-by calculation is 100 Hz to 5000 Hz.
 
 Define the time window [s] over which the pass-by spectra are averaged.
 
-For a source moving at a constant speed $v$ over a distance $L$, the temporal average of the squared sound pressure at a stationary receiver is approximated by the spatial average of the squared sound pressure along a line of receivers for a stationary source.
+For a source moving at a constant speed $v$ over a distance $L$, the **temporal average** of the squared sound pressure at a stationary receiver is approximated by **the spatial average** of the squared sound pressure along a **line of receivers for a stationary source**.
 
 The averaging time window $T$ is converted to a spatial averaging window of length $L=vT$.
 
@@ -356,10 +354,10 @@ The one-third-octave pass-by spectra are obtained by averaging the squared sound
 ```
 where $j$ denotes the one-third-octave frequency band. This spatially-averaged SPL is equivalent to an $L_{\text{eq}}$ over the defined time window.
 
-The overall equivalent sound pressure level as a single-number quantity $L_{\mathrm{eq}}$ is obtained by adding contributions of all frequency bands. If A-weighting is applied, the corresponding overall level is $L_{\mathrm{A,eq}}$.
+The overall equivalent sound pressure level as a **single-number quantity $L_{\mathrm{eq}}$** is obtained by adding contributions of all frequency bands. If A-weighting is applied, the corresponding overall level is $L_{\mathrm{A,eq}}$.
 
 > [!NOTE]
-> The averaging window is centred on the midpoint between the first and last axles. 
+> The averaging window is **centred on the midpoint** between the first and last axles. 
 
 **7 — Axle positions**
 
