@@ -62,9 +62,9 @@ The *Contact force* tab defines the inputs for the wheel/track interaction model
 
 Select this option to calculate the contact forces from the wheelset and track contact FRFs.
 
-The wheel/track interaction model is based on the frequency-domain moving roughness approach described by Thompson [1]. The wheel and track are coupled through a contact spring and creep forces at the contact.
+The wheel/track interaction model is based on the **frequency-domain moving roughnes**s approach described by Thompson [1]. The wheel and track are coupled through a contact spring and creep forces at the contact.
 
-The interaction model considers two degrees of freedom at the contact point: the vertical direction ($y$) and the lateral direction ($z$). The dynamic contact forces for roughness excitation, which include the vertical and lateral force components $F_y$ and $F_z$, are calculated as:
+The interaction model considers **two degrees of freedom** at the contact point: the vertical direction ($y$) and the lateral direction ($z$). The dynamic contact forces for roughness excitation, which include the vertical and lateral force components $F_y$ and $F_z$, are calculated as:
 
 ```math
 \begin{bmatrix}
@@ -96,13 +96,13 @@ Y_{zy} & Y_{zz}
 ```
 
 > [!NOTE]
-> The contact forces are calculated for **unit roughness** acting in the vertical direction.
+> The contact forces are calculated for **unit roughness** acting in the **vertical direction**.
 
 **2 & 3 — Train speed and wheel load**
 
-Define the train speed [km/h] and the static load applied on **one wheel** [N]. The two parameters are used to calculate the contact zone mobility matrix. 
+Define the train speed [km/h] and the static load applied on **one wheel** [N]. The two parameters are used to calculate the **contact zone mobility matrix**. 
 
-The wheel load determines the dimensions of the contact patch and the contact stiffness. The train speed is used in the calculation of the lateral contact mobility.
+The wheel load determines the **dimensions of the contact patch** and the **contact stiffness**. The train speed is used in the calculation of the **ateral contact mobility**.
 
 The contact zone mobility matrix is given by [1]:
 
