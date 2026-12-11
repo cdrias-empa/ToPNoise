@@ -2,7 +2,7 @@
 
 ## 2.1 Overview
 
-The Multi-Sleeper Model is a 3D Finite Element (FE) model of a railway track. The model uses frequency-dependent dynamic substructuring to calculate the vibration response of a track with an arbitrary number of sleepers. The track module is based on the Multi-Sleeper model from the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox). The model was adapted to fit within the ToPNoise rolling noise prediction workflow.
+The *Multi-Sleeper* Model is a 3D Finite Element (FE) model of a railway track. The model uses frequency-dependent dynamic substructuring to calculate the vibration response of a track with an arbitrary number of sleepers. The track module is based on the Multi-Sleeper model from the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox). The model was adapted to fit within the ToPNoise rolling noise prediction workflow.
 
 The track module offers two modes of calculation:
 
