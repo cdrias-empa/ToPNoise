@@ -148,7 +148,7 @@ The required number of substructures depends on the spatial extent of the struct
 
 **8 — Number of workers**  
 
-The BE problem is solved separately for each substructure. Dividing the track into substructures overcomes the memory constraints due to the large scale of a lengthy rail/sleepers section. It also allows the parallelization of the calculations and reduces the overall computation time. The number of substructure simulations running simultaneously is controlled by the *number of workers*. Increasing the number of workers reduces the calculation time, provided that sufficient CPU cores are available.
+The BE problem is solved separately for each substructure. Dividing the track into substructures overcomes the **memory constraints due to the large scale of a lengthy rail/sleepers section**. It also allows the **parallelization** of the calculations and reduces the overall computation time. The number of substructure simulations running **simultaneously** is controlled by the *number of workers*. Increasing the number of workers reduces the calculation time, provided that sufficient CPU cores are available.
 
 > [!NOTE]
 > The number of workers should be selected according to the available computational resources. As a rule of thumb, use at least **3 to 4 CPU cores per worker**. It is also recommended to choose the number of workers as an **integer divisor of the total number of available CPU cores**.
@@ -157,7 +157,7 @@ The BE problem is solved separately for each substructure. Dividing the track in
 
 Specify physical groups of the BE mesh for which the normal surface velocity is set to zero. Multiple group names can be entered separated by commas.
 
-The sleepers are embedded within the ballast and their bottom surface does not radiate. For the predefined sleeper meshes the default group is named `bottom`. It corresponds to the bottom surface of the sleepers, for which the velocity field is set to zero.
+The sleepers are embedded within the ballast and their bottom surface does not radiate. For the predefined sleeper meshes the default group is named `bottom`. It corresponds to the bottom surface of the sleepers, for which the **velocity field is set to zero**.
 
 Leave the field empty if no surface should be excluded from the acoustic radiation.
 
