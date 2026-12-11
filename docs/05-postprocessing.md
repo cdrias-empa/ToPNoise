@@ -2,7 +2,7 @@
 
 ## 5.1 Overview
 
-The **Post-processing** module combines the structural and acoustic results of the track and wheels calculated with the previous FE and BE modules to predict rolling noise.
+The *Post-processing* module combines the structural and acoustic results of the track and wheels calculated with the previous FE and BE modules for rolling noise prediction.
 
 The main processing workflow is:
 
@@ -26,10 +26,10 @@ The main processing workflow is:
 
 The main inputs of the module are:
 
-- the **wheelset contact FRFs** calculated with the Wheelset FE model;
-- the **track contact FRFs** calculated with the Multi-Sleeper Model;
-- the **acoustic transfer functions** calculated with the BE model;
-- the **rail and/or wheel roughness spectra**.
+- **Wheelset contact FRFs** calculated with the Wheelset FE model;
+- **Track contact FRFs** calculated with the Multi-Sleeper Model;
+- **Acoustic transfer functions** calculated with the BE model;
+- **Rail and/or wheel roughness spectra**.
 
 The graphical interface is divided into four tabs:
 
@@ -40,7 +40,7 @@ The graphical interface is divided into four tabs:
 
 ## 5.2 General
 
-The **General** tab defines the case name and output location for the post-processing results.
+The **General** tab defines the case name and output location for the results.
 
 ![Post-processing — General tab](images/07-01-post-general.png)
 
