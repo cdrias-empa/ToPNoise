@@ -200,37 +200,37 @@ Select the BE mesh used for the wheel. Predefined meshes are available for:
 - **Wheel 1 (small)**: diameter 750 mm;
 - **Wheel 2 (large)**: diameter 920 mm.
 
-When an input displacement field folder is selected, the wheel type is read from the structural simulation and the corresponding BE mesh is selected automatically.
+For predefined mwheels, when an input displacement field folder is selected, the wheel type is read from the structural simulation parameters and the corresponding BE mesh is selected automatically.
 
 **5 — Custom BE mesh**  
 
 Select **Custom** to use another wheel BE mesh and specify the corresponding `.msh` file.
 
 > [!NOTE]
-> Using a **Custom** BE mesh is an advanced option. Contact the developers for further information on setting up a new mesh.
+> Using a **Custom** mesh is an advanced option. Contact the developers for further information on setting up a new BE mesh.
 
 **6 — Zero-velocity groups**  
 
-Specify physical groups of the BE mesh for which the normal surface velocity is set to zero. Multiple group names can be entered separated by commas.
+Specify physical groups of the BE mesh for which the surface normal velocity is set to zero. Multiple group names can be entered separated by commas.
 
 Leave the field empty if no surface should be excluded from the acoustic radiation.
 
 **7 — Number of workers**  
 
-The BE calculations for the wheel are executed in parallel for different frequencies. The number of frequency calculations performed simultaneously is controlled by the **number of workers**.
+The BE calculations for the wheel are executed in parallel for different frequencies. The number of frequency calculations performed simultaneously is controlled by the *number of workers*.
 
-Increasing the number of workers can reduce the calculation time, provided that sufficient CPU cores are available.
+Increasing the number of workers reduces the calculation time, provided that sufficient CPU cores are available.
 
 > [!NOTE]
 > It is recommended to use at least **3 to 4 CPU cores per worker** and to choose the number of workers as an **integer divisor of the total number of available CPU cores**.
 
 **8 — Save VTK**  
 
-Select this option to export the interpolated vibration field on the wheel BE mesh in VTK format for visualization (with ParaView for example).
+Select this option to export the projected displacement field on the wheel BE mesh in VTK format for visualization (with ParaView for example).
 
 ## 4.5 Execution
 
-The **Execution** tab defines the components to be calculated and manages the simulation queue.
+The **Execution** tab defines which components are calculated and manages the simulation queue.
 
 ![BEM — Execution tab](images/06-04-bem-execution.png)
 
@@ -254,11 +254,11 @@ Shows the simulations added to the queue, including the simulation name, compone
 
 Each combination of **component** and **force direction** is treated as a separate simulation. For example, selecting the rail and sleepers together with both vertical and lateral directions adds four simulations to the queue.
 
-The simulations in the queue are executed sequentially. The parallelization defined through the **number of workers** is applied internally within each individual simulation.
+The simulations in the queue are executed sequentially.
 
 **6 — Add to queue**  
 
-Add the defined simulations to the queue according to the selected components and force directions.
+Add the defined simulations to the queue.
 
 If a simulation with the same name, component, contact position and force direction is already present in the queue, the user is asked whether it should be replaced.
 
