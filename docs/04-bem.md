@@ -88,7 +88,7 @@ Enter a name for the track simulation. A folder with this name is created in whi
 
 Select the folder corresponding to one contact case calculated with the Multi-Sleeper Model.
 
-The rail and sleeper types are read automatically from the structural simulation parameters and the corresponding predefined BE meshes are selected.
+The rail and sleeper types are read automatically from the structural simulation parameters and their corresponding BE meshes are selected.
 
 The selected folder must correspond to one of the following contact cases:
 
@@ -104,9 +104,9 @@ The selected folder must correspond to one of the following contact cases:
 
 **3 — Use existing BE results**  
 
-Select this option to reuse an existing BE boundary solution and calculate the acoustic pressure at different receiver positions without repeating the first step of the BE solution.
+Select this option to reuse an existing boundary solution and calculate the acoustic pressure at different receiver positions without repeating the first step of the BE solution.
 
-Select the folder corresponding to the previously calculated track contact case. The existing boundary solutions of the rail and/or sleepers are then used depending on the components selected for execution. Only the acoustic field at the new receiver positions is recalculated.
+Select the folder corresponding to the previously calculated track contact case. The existing boundary solutions of the rail and/or sleepers are then used depending on the components selected for execution.
 
 **4 — BE mesh**  
 
@@ -119,16 +119,11 @@ When an input displacement field folder is selected, the rail and sleeper types 
 Select **Custom** to use another rail and/or sleeper BE mesh and specify the corresponding `.msh` file.
 
 > [!NOTE]
-> Using a **Custom** BE mesh is an advanced option. Contact the developers for further information on setting up a new mesh.
+> Using a **Custom** mesh is an advanced option. Contact the developers for further information on setting up a new BE mesh.
 
 **6 — Rail height**  
 
-Define the rail height used to position the sleeper receiver points relative to the rail head.
-
-For the predefined rail meshes, the value is assigned automatically:
-
-- **60E2**: 0.172 m;
-- **54E2**: 0.161 m.
+The rail height is used to create the receiver points for the sleepers. It only is needed for *Custom* meshes. For the predefined meshes it is selected automatically.
 
 **7 — Number of substructures**  
 
