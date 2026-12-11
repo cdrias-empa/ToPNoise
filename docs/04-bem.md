@@ -64,8 +64,8 @@ For custom receivers, select a `.csv` or `.xlsx` file without a header. Each row
 
 Select the computational backend used for the BE calculation:
 
-- **opencl** (recommended for faster computations);
-- **numba**.
+- **Opencl**: recommended for faster computations;
+- **Numba**: use this option if there are issues with the drivers.
 
 **5 — Force direction**  
 
