@@ -291,7 +291,7 @@ The roughness files should be in `.txt` format and contain the following columns
 
 The two columns must be separated by **spaces** or **tabs**. The files **must not contain a header**.
 
-If only one roughness file is provided, the roughness of the other component is assumed to be zero.
+If only **one roughness file** is provided, the roughness of the other component is assumed to be **zero**.
 
 The frequency range of the resulting acoustic response is limited to the common frequency range covered by the acoustic response and the provided roughness spectra.
 
