@@ -276,7 +276,7 @@ Remove the selected simulation from the queue.
 
 ## 4.6 Results
 
-The BE results are stored separately for each component, contact position and force direction.
+The results are stored separately for each component, contact position and force direction.
 
 For track and wheel simulations called `track_acoustic` and `wheel_acoustic`, respectively, the results are organized as follows:
 
@@ -304,12 +304,12 @@ For both track and wheel simulations, the files generated in the `<direction>` f
 
 where:
 - `<contact_position>` corresponds to one of the nine predefined track contact positions (e.g. `midSpan_nominal` or `onSleeper_offsetOUT`) for the track, and to `nominal`, `offsetIN` or `offsetOUT` for the wheel;
-- `<component_folder>` corresponds to `Rail` or `Sleepers`;
+- `<component_folder>` corresponds to `Rail` or `Sleepers` for thr track simulation;
 - `<component>` corresponds to `rail`, `sleepers` or `wheel`;
 - `<direction>` corresponds to `vertical` or `lateral`.
 
 > [!NOTE]
-> The VTK files are generated when *Save VTK* is selected and contain both the real and imaginary parts of the interpolated displacement fields. For the rail and sleepers, the normalisation applied during the BE calculation is reversed to recover the original FE displacement scale (mm for a force of 100 kN). For the wheel, the displacement field is exported without additional scaling (m for a unit force).
+> The VTK files are generated when *Save VTK* is selected and contain both the real and imaginary parts of the projected displacement fields. For the rail and sleepers, the normalisation applied during the BE calculation is reversed to recover the original FE displacement scale (mm for a force of 100 kN). For the wheel, the displacement field is exported without additional scaling (m for a unit force).
 
 > [!WARNING]
 > **TODO**:Fix this scaling inconsistency
