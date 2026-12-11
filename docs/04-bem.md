@@ -82,7 +82,7 @@ The **Track** tab defines the input structural response and the BE calculation s
 
 **1 — Track case name**  
 
-Enter a name for the track acoustic simulation. A folder with this name is created in which the BE results are stored.
+Enter a name for the track simulation. A folder with this name is created in which the results are stored.
 
 **2 — Input displacement field folder**  
 
