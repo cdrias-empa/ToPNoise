@@ -114,13 +114,14 @@ The wheel load determines the **dimensions of the contact patch** and the **cont
 
 where:
 
+- $\omega$ is the angular frequency 
 - $K_H$ is the linearised vertical Hertzian contact stiffness;
 - $a$ and $b$ are the semi-axes of the elliptical contact patch in the rolling and transverse directions, respectively;
 - $G$ is the shear modulus;
 - $v$ is the train speed;
 - $C_{22}^{*}$ is the frequency dependent creep coefficient [1].
 
-The wheel transverse and rail longitudinal radii of curvature are assumed infinite, the rail transverse radius of curvature is set to 0.3 m and the wheel rolling radius is obtained from the wheelset FE model. The material properties used for the contact model are fixed at a Young's modulus of 210 GPa and a Poisson's ratio of 0.3.
+The wheel transverse and rail longitudinal radii of curvature are assumed **infinite**, the rail transverse radius of curvature is set to **0.3 m** and the wheel rolling radius is obtained from the wheelset FE model. The material properties used for the contact model are fixed at a **Young's modulus of 210 GPa** and a **Poisson's ratio of 0.3**.
 
 **4 & 5 — Add/remove**
 
