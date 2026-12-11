@@ -476,7 +476,7 @@ The acoustic results group contains:
 | `power3_w` | A-weighted one-third-octave band sound power **[W]** |
 | `Leq_p3_w` | Overall A-weighted sound pressure level at each receiver **[dB(A)]** |
 | `Leq_w3_w` | Overall A-weighted sound power level **[dB(A)]** |
-| `receiver_positions` | Absolute Cartesian coordinates of the receiver positions **[m]** (individual components only) |
+| `receiver_positions` | Absolute Cartesian coordinates of the receiver positions **[m]** (for individual components only) |
 
 ### Pass-by
 
