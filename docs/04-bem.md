@@ -123,7 +123,7 @@ Select **Custom** to use another rail and/or sleeper BE mesh and specify the cor
 
 **6 — Rail height**  
 
-The rail height is used to create the receiver points for the sleepers. It only is needed for *Custom* meshes. For the predefined meshes it is selected automatically.
+The rail height is used to create the receiver points for the sleepers. It is only needed for *Custom* meshes. For the predefined meshes it is selected automatically.
 
 **7 — Number of substructures**  
 
