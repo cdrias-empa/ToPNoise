@@ -242,7 +242,7 @@ The **total radiated sound power** is obtained by summing the sound power radiat
 
 Select this option to apply the **contact filtered combined roughness** of the wheel and rail to the acoustic responses calculated for **unit roughness**.
 
-The wheel and rail roughness are assumed to be uncorrelated and are combined as:
+The wheel and rail roughness are assumed to be **uncorrelated** and are combined as:
 
 ```math
 r^2 = r_{\mathrm{wheel}}^2 + r_{\mathrm{rail}}^2
@@ -256,7 +256,7 @@ The roughness wavelengths $\lambda$ are converted to frequencies from the train 
 f = \frac{v}{\lambda}
 ```
 
-The finite size of the wheel/rail contact patch reduces the excitation from roughness at short wavelengths (low-pass filter). This effect is accounted for using the following analytical contact filter [1]:
+The **finite size** of the wheel/rail contact patch reduces the excitation from roughness at short wavelengths (**low-pass filter**). This effect is accounted for using the following **analytical contact filter** [1]:
 
 ```math
 |H(k)|^2 =
