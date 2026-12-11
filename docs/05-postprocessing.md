@@ -317,7 +317,7 @@ where $N_c$ is the number of contact conditions included in the pass-by calculat
 > [!NOTE]
 > The averaging is done over the contact cases common to all detected components. For example, if the acoustic responses are available for 27 contact cases for the rail and wheel but only nine for the sleepers, only these nine contact cases are considered in the averaging.
 
-The spatial distribution of the overall sound pressure level is calculated for each available component and their total contribution. It is obtained by summing the squared sound pressures at each receiver over the one-third octave frequency bands:
+The **spatial distribution** of the overall sound pressure level is calculated for each available component and their total contribution. It is obtained by summing the squared sound pressures at each receiver **over the one-third octave frequency bands**:
 
 ```math
 L_p(x)=10\log_{10}\left(
