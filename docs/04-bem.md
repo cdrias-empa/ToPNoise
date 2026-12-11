@@ -18,7 +18,7 @@ The main outputs **per component** are:
 
 The calculated structural vibration field from the FE models is first projected onto the BE surface mesh (**linear triangular surface elements**). The surface normal velocity field is then used as boundary condition for the acoustic calculation. The simulation is therefore carried out in two main steps:
 
-1. solving the boundary element probelm to calculate the pressure field on the boundary of the vibrating surface;
+1. solving the boundary element probelm to calculate the pressure field on the boundary of the vibrating component;
 2. from the boundary solution calculate the pressure field at the given receiver positions.
 
 If an existing boundary solution is used, only the second step is repeated.
