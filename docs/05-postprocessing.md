@@ -348,9 +348,9 @@ The averaging time window $T$ is converted to a spatial averaging window of leng
 The one-third-octave pass-by spectra are obtained by averaging the squared sound pressures at all receivers within the spatial window $L$:
 
 ```math
-\left\langle\overline{p^2}\right\rangle =
+\left\langle\overline{p_j^2}\right\rangle =
 \frac{1}{L}\int_{-L/2}^{L/2}
-\overline{p^2}(x)\,\mathrm{d}x
+\overline{p_j^2}(x)\,\mathrm{d}x
 ```
 where $j$ denotes the one-third-octave frequency band. This spatially-averaged SPL is equivalent to an $L_{\text{eq}}$ over the defined time window.
 
