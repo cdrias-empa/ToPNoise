@@ -186,7 +186,7 @@ The `Modes` folder is generated when *Compute modes* is selected. It contains th
 
 The files `nodeCoordinates.txt` and `FRF_<dir>.txt` in the `Outputs` folder are generated when *Export displacement field for BEM* is selected and are used as input for the Boundary Element calculation. The exported vibration field depends on the selected *FRF type*.
 
-If *Write MED* is selected, the projected vibration fields are also exported as `FRF_<dir>.med`. These files contain only the real part of the calculated vibration fields and can be visualized in Salome or ParaView.
+If *Write MED* is selected, the projected vibration field is also exported as `FRF_<dir>.med`. This file contains the real part of the calculated vibration fields and can be visualized in Salome or ParaView.
 
 ## References
 
