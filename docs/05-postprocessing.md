@@ -512,3 +512,8 @@ The `results` group of the spectra files (`spectra_unit.h5` and `spectra.h5`) co
 | `p2_per_contact/<contact_condition>/` | Squared sound pressure spectra of each component and their total contribution for each individual contact condition |
 
 The squared sound pressures are expressed in **[Pa²/m²]** for unit roughness and in **[Pa²]** after applying the roughness.
+
+## References
+
+[1] D. J. Thompson. Railway Noise and Vibration: Mechanisms, Modelling and Means of Control. Elsevier,
+Oxford, UK, 1st edition, 2009.
