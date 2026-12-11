@@ -363,9 +363,9 @@ The overall equivalent sound pressure level as a **single-number quantity $L_{\m
 
 Define the longitudinal positions of the train axles [m], separated by commas.
 
-For a single axle, enter `0`. For multiple axles, enter their positions relative to the first axle.
+For a single axle, enter `0`. For multiple axles, enter their positions relative to the first axle (e.g. 0, 2.7, 15.9, 18.6).
 
-The pass-by of multiple train axles is obtained by replicating spatially/temporally shifted results of the single-axle and adding their contributions incoherently, i.e. add the squared sound pressure of each axle. This is done via convolution of the single-axle pass-by signal with an impulse train, in which the separation of the impulses corresponds to the axle distances.
+The pass-by of multiple train axles is obtained by **replicating spatially/temporally shifted results of the single-axle** and adding their contributions incoherently, i.e. add the squared sound pressure of each axle. This is done via **convolution** of the single-axle pass-by signal with an **impulse train**, in which the separation of the impulses corresponds to the **axle distances**.
 
 **8 — Apply A-weighting**
 
@@ -373,10 +373,10 @@ Select this option to apply A-weighting to the pass-by signals and spectra.
 
 **9 — Use existing scaled acoustic response**
 
-Select this option to reuse the acoustic responses calculated in a previous post-processing case. Select its corresponding post-processing results folder.
+Select this option to reuse the acoustic responses calculated in a previous post-processing case. Select its corresponding folder.
 
 > [!NOTE]
-> If the selected case contains only the acoustic responses for unit roughness, the contact filtered roughness can be applied and the pass-by can be calculated. If the roughness has already been applied, only the pass-by calculation is available.
+> If the selected case contains only the acoustic responses for unit roughness, the contact filtered roughness can be applied and the pass-by can be calculated. If the roughness has already been applied, only the pass-by calculation is possible.
 
 ## 5.5 Results
 
