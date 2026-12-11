@@ -205,7 +205,7 @@ p_{\mathrm{wheel}}^2
 
 The table displays the components and the corresponding contact conditions detected in the selected acoustic results folders.
 
-For each wheel/track contact case, the corresponding acoustic transfer functions and contact forces are automatically matched.
+For each wheel/track contact case, the acoustic transfer functions are **automatically matched** with the corresponding contact forces based on the **contact-case folder names**.
 
 **3 — Calculate power**
 
