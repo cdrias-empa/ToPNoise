@@ -214,9 +214,9 @@ Select this option to calculate the sound power radiated by each component.
 For each structure, the surface normal velocity and surface pressure calculated for vertical and lateral unit forces are multiplied by the corresponding contact forces for unit roughness:
 
 ```math
-u_n =
-u_{n,y}F_y +
-u_{n,z}F_z
+u_s =
+u_{s,y}F_y +
+u_{s,z}F_z
 ```
 
 ```math
@@ -228,7 +228,7 @@ p_{s,z}F_z
 The sound power is then calculated from the resulting complex surface fields:
 
 ```math
-W = \frac{1}{2}\mathrm{Re}\Big( \int_S p_s\,u_n^{*}\,\mathrm{d}S \Big)
+W = \frac{1}{2}\mathrm{Re}\Big( \int_S p_s\,u_s^{*}\,\mathrm{d}S \Big)
 ```
 
 where $S$ is the radiating surface and $(\cdot)^*$ denotes the complex conjugate.
