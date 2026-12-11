@@ -18,8 +18,8 @@ The main outputs **per component** are:
 
 The calculated structural vibration field from the FE models is first projected onto the BE surface mesh (**linear triangular surface elements**). The **surface normal velocity field** is then used as **boundary condition** for the acoustic calculation. The simulation is therefore carried out in two main steps:
 
-1. solving the boundary element probelm to calculate the **pressure field on the boundary** of the vibrating component;
-2. from the **boundary solution** calculate the pressure field at the given receiver positions.
+1. Solve the boundary element probelm to calculate the **pressure field on the boundary** of the vibrating component;
+2. From the **boundary solution** calculate the pressure field at the given receiver positions.
 
 If an existing boundary solution is used, only the second step is repeated.
 
@@ -38,17 +38,17 @@ The **General** tab defines the output location, receiver positions, computation
 
 **1 — Output folder**  
 
-Select the folder where the BE results will be stored.
+Select the folder where the results will be stored.
 
 **2 — Receiver position**  
 
-Select the receiver positions where the acoustic pressure is calculated. Two predefined measurement positions are available:
+Select the receiver positions where the pressure field is calculated. Two predefined measurement positions are available:
 
 - **M75**: 7.5 m from the track centreline and 1.2 m above the rail head;
 - **M3**: 3 m from the track centreline and 1.2 m above the rail head.
 
 > [!NOTE]
-> For both predefined positions, an array of receivers distributed along a line parallel to the track from **−25 m to +25 m**, with a spacing of **0.1 m** is created. These receivers are used later to reconstruct the single-axle pass-by.
+> For both predefined positions, an array of receivers distributed along a line parallel to the track from **−25 m to +25 m**, with a spacing of **0.1 m** is created. These receivers are used later to reconstruct the **single-axle pass-by**.
 
 Select **Custom** to define other receiver positions.
 
@@ -56,9 +56,9 @@ Select **Custom** to define other receiver positions.
 
 For custom receivers, select a `.csv` or `.xlsx` file without a header. Each row defines one receiver using three columns:
 
-1. lateral distance from the track centreline [m];
-2. height above the rail head [m];
-3. longitudinal position relative to the centre of the model [m].
+1. Lateral distance from the track centreline [m];
+2. Height above the rail head [m];
+3. Longitudinal position relative to the centre of the model [m], which in this case is 0 m.
 
 **4 — Device Interface**  
 
