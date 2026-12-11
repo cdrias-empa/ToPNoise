@@ -14,17 +14,14 @@ The main outputs **per component** are:
 ### Assumptions
 
 - The acoustic radiation is calculated in **free field**. Propagation effects from the ground and ballast are not taken into account.
-- The **rail, sleepers and wheel are treated as independent acoustic radiators**.
-- The acoustic model includes **one rail and one wheel** only.
+- Only a **single rail** and a **single wheel** are considered.
 
-The structural vibration field is first transferred from the FE surface mesh to the corresponding BE mesh. The normal surface velocity is then used as boundary condition for the acoustic calculation. The resulting surface pressure is used to calculate the radiated sound power and the acoustic pressure at the receiver positions.
+The calculated structural vibration field from the FE models is first projected onto the BE surface mesh (**linear triangular surface elements**). The surface normal velocity field is then used as boundary condition for the acoustic calculation. The simulation is therefore carried out in two main steps:
 
-Internally, the calculation is therefore carried out in two main steps:
+1. solving the boundary element probelm to calculate the pressure field on the boundary of the vibrating surface;
+2. from the boundary solution calculate the pressure field at the given receiver positions.
 
-1. calculation of the BE boundary solution from the structural vibration field;
-2. calculation of the acoustic field at the selected receiver positions.
-
-If an existing BE boundary solution is used, only the second step is repeated.
+If an existing boundary solution is used, only the second step is repeated.
 
 The graphical interface is divided into four tabs:
 
