@@ -38,7 +38,7 @@ The graphical interface is divided into four tabs:
 
 ## 5.2 General
 
-The **General** tab defines the case name and output location for the results.
+The *General* tab defines the case name and output location for the results.
 
 ![Post-processing — General tab](images/07-01-post-general.png)
 
@@ -54,7 +54,7 @@ Select the folder where the post-processing results will be stored.
 
 ## 5.3 Contact force
 
-The **Contact force** tab defines the inputs for the wheel/track interaction model.
+The *Contact force* tab defines the inputs for the wheel/track interaction model.
 
 ![Post-processing — Contact force tab](images/07-02-post-contactforce.png)
 
