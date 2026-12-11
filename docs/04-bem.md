@@ -295,10 +295,10 @@ For both track and wheel simulations, the files generated in the `<direction>` f
 
 ```text
 <direction>/
-├── bemData_<component>_<direction>.h5      # BE boundary solution and corresponding BE mesh
+├── bemData_<component>_<direction>.h5      # Boundary solution and corresponding BE mesh
 ├── acouRes_<component>_<direction>.h5      # Acoustic results
 ├── parameters_<component>_<direction>.json # Parameters used for the calculation
-├── <component>_<direction>.vtk             # Interpolated displacement field on the BE mesh
+├── <component>_<direction>.vtk             # Displacement field on the BE mesh
 └── log.txt                                 # Calculation log
 ```
 
@@ -309,7 +309,7 @@ where:
 - `<direction>` corresponds to `vertical` or `lateral`.
 
 > [!NOTE]
-> The VTK files are generated when *Save VTK* is selected and contain both the real and imaginary parts of the projected displacement fields. For the rail and sleepers, the normalisation applied during the BE calculation is reversed to recover the original FE displacement scale (mm for a force of 100 kN). For the wheel, the displacement field is exported without additional scaling (m for a unit force).
+> The VTK files are generated when *Save VTK* is selected and contain both the real and imaginary parts of the projected displacement fields. For the rail and sleepers, the normalisation applied during the BE calculation is reversed to recover the original FE displacement scale **(mm for a force of 100 kN)**. For the wheel, the displacement field is exported without additional scaling **(m for a unit force)**.
 
 > [!WARNING]
 > **TODO**:Fix this scaling inconsistency
@@ -322,10 +322,10 @@ The file `bemData_<component>_<direction>.h5` contains the BE boundary solution.
 |---|---|
 | `frequencies` | Calculated frequencies **[Hz]** |
 | `vertices`, `elements` | Node coordinates **[m]** and connectivity of the BE mesh |
-| `nodal_displacement` | Structural displacement on the BE mesh nodes (complex) **[m/N]** |
-| `normal_velocity` | Normal surface velocity on the BE mesh elements (complex) **[ms⁻¹/N]** |
-| `nodal_pressure` | Pressure on the BE mesh nodes (complex) **[Pa/N]** |
-| `element_areas` | Areas of mesh elements **[m²]** |
+| `nodal_displacement` | Structural displacement on the mesh nodes (complex) **[m/N]** |
+| `normal_velocity` | Surface normal velocity on the mesh elements (complex) **[ms⁻¹/N]** |
+| `nodal_pressure` | Pressure on the mesh nodes (complex) **[Pa/N]** |
+| `element_areas` | Areas of the mesh elements **[m²]** |
 | `domain_indices` | Physical domain indices of the BE mesh elements (when available) |
 | `c` | Speed of sound **[m/s]** |
 | `rho` | Air density **[kg/m³]** |
@@ -334,7 +334,7 @@ The file `bemData_<component>_<direction>.h5` contains the BE boundary solution.
 
 For the rail and sleepers, the number of solver iterations and calculation times are stored separately for each substructure and frequency.
 
-This file contains the information required to evaluate the acoustic pressure at other receiver positions without solving the first step of the BE problem again.
+The bemData_<component>_<direction>.h5` file contains the information required to evaluate the acoustic pressure at other receiver positions without solving the first step of the BE problem again.
 
 ### Acoustic results
 
@@ -349,7 +349,7 @@ The file `acouRes_<component>_<direction>.h5` contains:
 | `mean_square_velocity` | Spatially averaged mean square velocity **[m²s⁻²/N²]** |
 | `radiation_efficiency` | Radiation efficiency |
 
-When *Use existing BE results* is selected, the existing `bemData_<component>_<direction>.h5` and `acouRes_<component>_<direction>.h5` files are used to generate a new acoustic results file for the new receiver positions. Only the acoustic pressure is recalculated. The radiated sound power, mean square velocity and radiation efficiency are retrieved from the existing acoustic results.
+When *Use existing BE results* is selected, the existing `bemData_<component>_<direction>.h5` and `acouRes_<component>_<direction>.h5` files are used to generate a new acoustic results file for the new receiver positions. Only the acoustic pressure is recalculated. The radiated sound power, mean square velocity and radiation efficiency are taken from the existing acoustic results.
 
 > [!NOTE]
 > The boundary solution file is not copied into the new results folder. If sound power is to be calculated in the Post-processing module, the corresponding `bemData_<component>_<direction>.h5` file must be copied into that folder.
