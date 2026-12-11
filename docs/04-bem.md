@@ -2,7 +2,7 @@
 
 ## 4.1 Overview
 
-The Boundary Element Method (BEM) module calculates the acoustic radiation of the **rail, sleepers and wheel**. It uses the vibration fields calculated with the *Track* and *Wheelset FE* modules to obtain the vibro-acoustic transfer functions of each component for **vertical** and **lateral unit forces**.
+The *Boundary Element Method (BEM)* module calculates the acoustic radiation of the **rail, sleepers and wheel**. It uses the vibration fields calculated with the *Track* and *Wheelset FE* modules to obtain the vibro-acoustic transfer functions of each component for **vertical** and **lateral unit forces**.
 
 The main outputs **per component** are:
 
