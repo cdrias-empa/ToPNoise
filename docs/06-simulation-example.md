@@ -7,3 +7,6 @@
 - The machine on which this simulation is running has a Processor with **16 cores**. In the modal phase (*Phase I*) two modal bases are calculated simultaneously. For optimal calculation times we recommend setting *Number of cores* equal to **half** the number of available cores (in our case 8 cores). 
 
 <br clear="all">
+
+## Execution parameters
+
