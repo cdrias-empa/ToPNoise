@@ -26,5 +26,7 @@
 
 ### Rail
 
-<img src="images/06-track-properties-rails.png" align="right" width="60%">
+<img src="images/06-track-properties-rails.png" align="right" width="50%">
+
+- Select the **60E2** rail profile. The material properties in the screenshot correspond to the values for steel. 
 
