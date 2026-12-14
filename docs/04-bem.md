@@ -34,7 +34,7 @@ The graphical interface is divided into four tabs:
 
 The **General** tab defines the output location, receiver positions, computational backend and force directions used for the acoustic calculations.
 
-![BEM — General tab](images/06-01-bem-general.png)
+![BEM — General tab](images/04-bem-general.png)
 
 **1 — Output folder**  
 
@@ -78,7 +78,7 @@ Select the force directions to be considered in the acoustic calculation: **vert
 
 The **Track** tab defines the input structural response and the BE calculation settings for the **rail and sleepers**.
 
-![BEM — Track tab](images/06-02-bem-track.png)
+![BEM — Track tab](images/04-bem-track.png)
 
 **1 — Track case name**  
 
@@ -130,8 +130,8 @@ The rail height is used to create the receiver points for the sleepers simulatio
 The number of substructures determines the total length of the rail and sleepers section included in the acoustic calculation. To simulate the acoustic radiation of a given rail and/or sleeper section, a **substructuring approac**h is used. A **reference substructure mesh** is defined for both the rail and sleepers, as shown below. This reference substructure is **duplicated to the left and right** along the longitudinal direction of the track until the required length is reached.
 
 <p align="center">
-  <img src="images/06-03-bem-60E2-mesh.png" alt="UIC 60E2 rail cell (3.6 meters)" width="48%">
-  <img src="images/06-04-bem-B91-60E2-mesh.png" alt="B91-60E2 sleepers cell (5 sleepers)" width="48%">
+  <img src="images/04-bem-60E2-mesh.png" alt="UIC 60E2 rail cell (3.6 meters)" width="48%">
+  <img src="images/04-bem-B91-60E2-mesh.png" alt="B91-60E2 sleepers cell (5 sleepers)" width="48%">
 </p>
 
 <p align="center">
@@ -169,7 +169,7 @@ Select this option to export the projected displacement field on the full mesh o
 
 The **Wheel** tab defines the input structural response and the BE calculation settings for the **wheel**.
 
-![BEM — Wheel tab](images/06-03-bem-wheel.png)
+![BEM — Wheel tab](images/04-bem-wheel.png)
 
 **1 — Wheel case name**  
 
@@ -232,7 +232,7 @@ Select this option to export the projected displacement field on the wheel BE me
 
 The **Execution** tab defines which components are calculated and manages the simulation queue.
 
-![BEM — Execution tab](images/06-04-bem-execution.png)
+![BEM — Execution tab](images/04-bem-execution.png)
 
 **1–3 — Components**  
 
