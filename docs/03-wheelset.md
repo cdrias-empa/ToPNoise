@@ -27,7 +27,7 @@ The graphical interface is divided into three tabs:
 
 The **General** tab defines the simulation name, the output location, and whether the wheelset modes are calculated or reused from a previous simulation.
 
-![Wheelset FE — General tab](images/05-01-wheelset-general.png)
+![Wheelset FE — General tab](images/03-wheelset-general.png)
 
 **1 — Simulation name**  
 
@@ -55,15 +55,15 @@ If *Compute modes* is not selected, select an existing `Modes` folder. This allo
 
 The **Modes and properties** tab defines the wheelset geometry, material properties and the settings used for the frequency response.
 
-![Wheelset FE — Modes and properties tab](images/05-02-wheelset-modes.png)
+![Wheelset FE — Modes and properties tab](images/03-wheelset-modes.png)
 
 **1 — Wheel geometry**
 
 Two predefined railway passenger wheels are available. Their geometries are shown below.
 
 <p align="center">
-  <img src="images/05-03-wheelset-geometry-small.png" alt="Wheelset 1 (small)" width="48%">
-  <img src="images/05-04-wheelset-geometry-large.png" alt="Wheelset 2 (large)" width="48%">
+  <img src="images/03-wheelset-geometry-small.png" alt="Wheelset 1 (small)" width="48%">
+  <img src="images/03-wheelset-geometry-large.png" alt="Wheelset 2 (large)" width="48%">
 </p>
 
 <p align="center">
@@ -91,8 +91,8 @@ Select this option to export the vibration response over the surface of one whee
 > The structural response is calculated for the full wheelset. For the acoustic radiation, the vibration field on the wheelset surface is extracted and projected on a **single wheel** only. The **projection mesh** is provided automatically for each predefined wheelset.
 
 <p align="center">
-  <img src="images/05-05-wheelset-projection-mesh-small.png" alt="Wheelset 1 (small)" width="48%">
-  <img src="images/05-06-wheelset-projection-mesh-large.png" alt="Wheelset 2 (large)" width="48%">
+  <img src="images/03-wheelset-projection-mesh-small.png" alt="Wheelset 1 (small)" width="48%">
+  <img src="images/03-wheelset-projection-mesh-large.png" alt="Wheelset 2 (large)" width="48%">
 </p>
 
 <p align="center">
@@ -134,7 +134,7 @@ Set the minimum and maximum frequencies of the calculated frequency response. Th
 
 ## 3.4 Execution
 
-![Wheelset FE — Execution tab](images/05-03-wheelset-execution.png)
+![Wheelset FE — Execution tab](images/03-wheelset-execution.png)
 
 **1 — Simulation queue**
 
