@@ -15,4 +15,4 @@
 - Give a name to your simulation and browse to the folder where you want to save your results in.
 
 > [!NOTE]
-- During the first installation of ToPNoise you were asked to browse and select a folder that you want to share with the GUI. This folder can be found in `/mnt/shared`.
+> During the first installation of ToPNoise you were asked to browse and select a folder that you want to share with the GUI. This folder can be found in `/mnt/shared`.
