@@ -15,7 +15,7 @@
 - Give a name to your simulation and browse to the folder where you want to save your results in.
 
 > [!NOTE]
-> During the first installation of ToPNoise you were asked to browse and select a folder that you want to share with the GUI. This folder can be found in `/mnt/shared`.
+> During the installation of ToPNoise you were asked to browse and select a folder that you want to share with the GUI. This folder can be found in `/mnt/shared`.
 
 - Leave *Debug modes* and *Write MED files* unchecked. The latter option saves the displacement field for visualization. Enabling it will slow down the simulation and the resulting files require large storage space depending on the length of the track.
 - Select *Number of jobs* and *Number of cores per job* depending on your hardware. The larger the number of jobs the better the **approximation of the frequency-dependent material properties** is. For each job we recommend having **2 to 4 cores**. On our 16 cores machine we use 4 jobs with 4 cores per job.
