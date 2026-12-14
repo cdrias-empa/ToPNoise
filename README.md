@@ -2,61 +2,39 @@
 
 ToPNoise (**To**ol for **P**rediction of railway **N**oise) is an open-source framework for predicting railway rolling noise.
 
-It uses the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox) to compute the structural response of the track. The resulting vibration fields of the rail and sleepers are then used in a Boundary Element (BE) calculation with [Bempp-cl](https://github.com/bempp/bempp-cl).
+It combines Finite Element (FE) models of the track and wheelset, a Boundary Element (BE) model for the acoustic radiation of the vibrating railway components, and a post-processing module for contact forces and rolling noise prediction.
 
-ToPNoise provides a graphical user interface that brings together the structural, acoustic, and post-processing tools required for the rolling-noise calculation.
+The four modules are accessible through the ToPNoise launcher.
 
 ## Modules
 
-ToPNoise is organized into four main modules.
+### 1. Multi-Sleeper Model
 
-<p align="center">
-  <img src=".github/GUI_screenshot_1.png" alt="ToPNoise main GUI" width="900">
-</p>
+The *Multi-Sleeper Model* is a 3D Finite Element (FE) model of a railway track. It calculates the vibration response of a track with an arbitrary number of sleepers.
 
-### 1. Structural Response of the Track
+The model is based on the Multi-Sleeper Model from the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox) and was adapted to fit within the ToPNoise rolling noise prediction workflow.
 
-The structural response of the track is calculated using the Multi-sleeper FE model from the [RailTrackModellingToolbox](https://github.com/jcugnoni-heig/RailTrackModellingToolbox).
+### 2. Wheelset FE
 
-It is a large-scale 3D structural model of a railway track with an arbitrary number of sleepers. It uses frequency-dependent dynamic substructuring efficiently evaluate the vibration response of the rail and sleepers in detail. 
+The *Wheelset FE* model simulates the dynamics of a 3D railway wheelset using *Code_Aster*. 
 
-### 2. Structural Response of the Wheels
+### 3. Boundary Element Method (BEM)
 
-The structural response of the wheels is calculated using a finite-element model implemented with *Code_Aster*. 
+The *Boundary Element Method (BEM)* module calculates the acoustic radiation of the rail, sleepers and wheel using [Bempp-cl](https://github.com/bempp/bempp-cl).
 
-The 3D model includes two types of wheelsets with their detailed geometries.
+The vibration fields calculated with the Multi-Sleeper Model and Wheelset FE modules are used as input data for the BE simulation to obtain the vibro-acoustic transfer functions of each component. 
 
-### 3. Noise Radiation
+### 4. Post-processing
 
-The acoustic radiation from the vibrating railway components is calculated using the Boundary Element Method with [Bempp-cl](https://github.com/bempp/bempp-cl).
+The *Post-processing* module combines the structural and acoustic results calculated with the FE and BE modules for rolling noise prediction.
 
-The vibration responses obtained from the structural models are used as input to the acoustic calculation.
-
-### 4. Rolling-Noise Post-processing
-
-The post-processing module calculates the wheel-track interaction and combines the structural and acoustic results to obtain the rolling-noise response.
-
-It uses the wheel and track frequency-response functions to calculate the wheel-rail contact forces and applies these forces to the acoustic responses obtained from the Boundary Element calculations.
+It calculates the wheel–rail contact forces, scales the vibro-acoustic transfer functions accordingly, and applies the combined roughness of the wheel and rail to construct pass-by signals and spectra for single or multiple train axles.
 
 ## Installation
 
-ToPNoise is currently intended for Linux systems based on Debian/Ubuntu on x86_64/amd64 architecture.
+ToPNoise has been tested on **Ubuntu 24.04 LTS, on 64-bit PCs (x86_64 / amd64)**. The four ToPNoise modules are distributed as Singularity container images.
 
-The individual ToPNoise modules are distributed as Singularity container images and are launched through the main ToPNoise graphical interface.
-
-### 1. Download ToPNoise
-
-Download the repository from GitHub using **Code → Download ZIP**, then extract the archive.
-
-After extraction, open a terminal in the `ToPNoise` directory.
-
-### 2. Download the container images
-
-From the `ToPNoise` directory, run:
-
-```bash
-bash setup/download_images.sh
-```
+Refer to the [Getting started](docs/01-getting-started.md) chapter of the documentation for the system requirements and step-by-step instructions on installing and launching ToPNoise.
 
 ## Funding & Acknowledgement
 
