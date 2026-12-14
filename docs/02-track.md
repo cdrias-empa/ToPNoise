@@ -31,7 +31,7 @@ The graphical interface is divided into four tabs:
 
 The **Modes definition** tab defines the parameters used for the modal calculation of the macro-element (*Phase I*).
 
-![Multi-Sleeper Model — Modes definition tab](images/04-01-track-modes.png)
+![Multi-Sleeper Model — Modes definition tab](images/02-track-modes.png)
 
 **1 — Compute eigenmodes**
 
@@ -84,7 +84,7 @@ Since the two modal calculations are executed in parallel, it is recommended to 
 
 The **Execution parameters** tab defines the simulation name, output location, computational resources and modal selection parameters used for the harmonic response calculation (*Phase II*).
 
-![Multi-Sleeper Model — Execution parameters tab](images/04-02-track-execution.png)
+![Multi-Sleeper Model — Execution parameters tab](images/02-track-execution.png)
 
 ### Harmonic simulation parameters
 
@@ -189,7 +189,7 @@ Define the Young's modulus, Poisson's ratio, loss factor and density of the rail
 
 ### Rail pads
 
-![Multi-Sleeper Model — Rail pads tab](images/04-03-track-railpads.png)
+![Multi-Sleeper Model — Rail pads tab](images/02-track-railpads.png)
 
 **1 — Material properties**
 
@@ -219,7 +219,7 @@ Define the thickness of the rail pad. This value can only be modified when using
 
 ### Sleepers
 
-![Multi-Sleeper Model — Sleepers tab](images/04-04-track-sleepers.png)
+![Multi-Sleeper Model — Sleepers tab](images/02-track-sleepers.png)
 
 **1 — Material properties**
 
@@ -254,7 +254,7 @@ The stiffness and damping values are defined per clamp. Each rail pad is compres
 
 ### USPs
 
-![Multi-Sleeper Model — USPs tab](images/04-04-track-USPs.png)
+![Multi-Sleeper Model — USPs tab](images/02-track-USPs.png)
 
 Select **Include USPs** to include under-sleeper pads in the track model.
 
@@ -279,7 +279,7 @@ Select **Custom** to use your own USP mesh in MED format. For a custom mesh, spe
 
 ### Ballast
 
-![Multi-Sleeper Model — Ballast tab](images/04-04-track-ballast.png)
+![Multi-Sleeper Model — Ballast tab](images/02-track-ballast.png)
 
 The ballast is modelled using discrete spring-damper elements connected to the bottom of the sleepers (or USPs when it is selected). The provided Young's modulus, loss factor, Poisson's ratio and the effective dimensions of the ballast layer are used to calculate stiffness and damping.
 
@@ -308,7 +308,7 @@ Define the ratio between the effective loaded area of the ballast underneath the
 
 The Simulation setup tab defines the number of sleepers in the track, the frequencies and excitation positions for the harmonic response calculation, and the results to be extracted.
 
-![Multi-Sleeper Model — Rail pads tab](images/04-05-track-setup.png)
+![Multi-Sleeper Model — Rail pads tab](images/02-track-setup.png)
 
 ### Parameters
 
