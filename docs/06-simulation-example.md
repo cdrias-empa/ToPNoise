@@ -16,3 +16,8 @@
 
 > [!NOTE]
 > During the first installation of ToPNoise you were asked to browse and select a folder that you want to share with the GUI. This folder can be found in `/mnt/shared`.
+
+- Leave *Debug modes* and *Write MED files* unchecked. The latter option saves the displacement field for visualization. Enabling it will slow down the simulation and the resulting files require large storage space depending on the length of the track.
+- Select *Number of jobs* and *Number of cores per job* depending on your hardware. The larger the number of jobs the better the **approximation of the frequency-dependent material properties** is. For each job we recommend having **2 to 4 cores**. On our 16 cores machine we use 4 jobs with 4 cores per job.
+- The default *Working directory* is set to `/tmp/`. **Temporary** simulation files are saved in this folder and are **deleted** at the end of the simulation. Leave it as it is or insert the path to a folder of your choice. Make sure that such a folder exists (`/tmp/` is in general a default folder within Linux systems' **root directory**).
+- The memory limit defines the maximum memory used per job. Set it based on the number of jobs you selected. We set it to **32 GB** for our machine with **125 GB of RAM**.
