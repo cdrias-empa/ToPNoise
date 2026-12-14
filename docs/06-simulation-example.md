@@ -1,4 +1,4 @@
-<img src="images/06-01-bem-general.png" align="right" width="60%">
+<img src="images/06-track-modes.png" align="right" width="60%">
 
 Select **Compute eigenmodes**.
 
