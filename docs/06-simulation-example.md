@@ -10,4 +10,4 @@
 
 ## Execution parameters
 
-<img src="images/06-harmonic-parameters.png" align="right" width="60%">
+<img src="images/06-track-harmonic-parameters.png" align="right" width="60%">
