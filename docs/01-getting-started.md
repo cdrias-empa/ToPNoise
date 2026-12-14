@@ -111,7 +111,7 @@ By default, the user's home directory is accessible from the ToPNoise modules. T
 
 When ToPNoise is launched for the first time, you are asked to select this folder. 
 
-![Select local folder](images/03-01-shared-folder.png)
+![Select local folder](images/01-shared-folder.png)
 
 The selected folder is accessible from all four ToPNoise modules under `/mnt/shared`.
 
@@ -122,7 +122,7 @@ The selected folder is saved and used again the next time ToPNoise is launched.
 
 The ToPNoise launcher then opens:
 
-![The ToPNoise launcher](images/03-02-launcher.png)
+![The ToPNoise launcher](images/01-launcher.png)
 
 ### ToPNoise modules
 
