@@ -11,7 +11,7 @@ ToPNoise provides a graphical user interface that brings together the structural
 ToPNoise is organized into four main modules.
 
 <p align="center">
-  <img src=".github/GUI_screenshot.png" alt="ToPNoise main GUI" width="900">
+  <img src=".github/GUI_screenshot_1.png" alt="ToPNoise main GUI" width="900">
 </p>
 
 ### 1. Structural Response of the Track
