@@ -125,8 +125,8 @@
 ### Modes calculation
 
 <p align="center">
-  <img src="images/06-01-track-main-terminal.png" width="48%">
-  <img src="images/06-01-track-bases-terminals.png" width="48%">
+  <img src="images/06-01-track-main-terminal.png" width="50%">
+  <img src="images/06-01-track-bases-terminals.png" width="50%">
 </p>
 
 - Once the simulation is executed, **three** terminals pop up.
