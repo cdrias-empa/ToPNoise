@@ -1,4 +1,6 @@
-## Modes definition
+# 1. Multi-Sleeper model
+
+## 1.1. Modes definition
 
 <img src="images/06-track-modes.png" align="right" width="60%">
 
@@ -8,7 +10,7 @@
 
 <br clear="all">
 
-## Execution parameters
+## 1.2. Execution parameters
 
 <img src="images/06-track-harmonic-parameters.png" align="right" width="70%">
 
@@ -22,7 +24,7 @@
 - The default *Working directory* is set to `/tmp/`. **Temporary** simulation files are saved in this folder and are **deleted** at the end of the simulation. Leave it as it is or insert the path to a folder of your choice. Make sure that such a folder exists (`/tmp/` is in general a default folder inside Linux systems' **root directory**).
 - The memory limit defines the maximum memory used per job. Set it based on the number of jobs you selected. We set it to **32 GB** for our machine with **125 GB of RAM**.
 
-## Parts and materials
+## 1.3. Parts and materials
 
 ### Rail
 
@@ -68,7 +70,24 @@
 <img src="images/06-track-properties-ballast.png" align="right" width="50%">
 
 - The ballast is modelled using **discrete spring-damper** elements connected to the bottom of the sleepers (or USPs when it is selected). The available material proprties files `E_bal_viscoelastic` and `tanD_bal_viscoelastic` correspond to frequency-dependent Young's modulus and $\tan\delta$ fitted from **measurements**.
-- The *Virtual height* is the effective height of the ballast bed. The *Effective area coef* is the ratio between the loaded area of the ballast and the area of the bottom surface of the sleeper. With the given *Poisson's ratio*, they are used to calculate the **effective stiffness** of the ballast. 
+- The *Virtual height* is the effective height of the ballast bed. The *Effective area coef* is the ratio between the loaded area of the ballast and the area of the bottom surface of the sleeper. With the given *Poisson's ratio*, they are used to calculate the **effective stiffness** of the ballast.
+
+<br clear="all">
+
+## 1.4. Simulation setup
+
+### Parameters
+
+<img src="images/06-track-properties-ballast.png" align="right" width="50%">
+
+
+- For the second phase of the simulation (*Phase II*), we need to define the number of sleepers in the track we want to model. For the EVA rail pads that we are using for this tutorial, **400 sleepers** is enough to **avoid reflections** from the ends of the track.
+- The *Sleeper spacing* is greyed out. In the current version of the tool, this parameter cannot be modified.
+- For the Frequency Response Functions (FRFs), we extract them as **acceleration**. In this case, the resulting FRFs will be **accelerance [g/N]**.
+- When you click on the *Select frequencies...* button a window with a list of frequencies pops up. The default list corresponds to  **350** logarithmically spaced frequencies between **10 and 5700 Hz**.
+
+
+
 
 
 
