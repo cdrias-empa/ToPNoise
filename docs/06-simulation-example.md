@@ -97,6 +97,12 @@
 
 <img src="images/06-track-setup-predefined-inputs.png" align="right" width="45%">
 
+- Select *Predefined inputs*. The available force positions are given for 3 longitudinal positions within a sleeper span. For each of these positions, 3 position of the rail head are given: a nominal position and two offsets. Select **Nominal** at **Mid-span**.
+- Check the *Compute Track Decay Rate (TDR)** box to calculate the vertical and lateral TDR.
+
+> [!NOTE]
+> TDR calculation requires the force to be applied at the mid-span for a nominal position on the rail head.
+
 
 
 
