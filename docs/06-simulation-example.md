@@ -78,7 +78,7 @@
 
 ### Parameters
 
-<img src="images/06-track-properties-ballast.png" align="right" width="50%">
+<img src="images/06-track-setup-parameters.png" align="right" width="50%">
 
 
 - For the second phase of the simulation (*Phase II*), we need to define the number of sleepers in the track we want to model. For the EVA rail pads that we are using for this tutorial, **400 sleepers** is enough to **avoid reflections** from the ends of the track.
