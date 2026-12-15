@@ -124,8 +124,10 @@
 
 ### Modes calculation
 
-<img src="images/06-01-track-main-terminal.png" align="right" width="60%">
-<img src="images/06-01-track-bases-terminals.png" align="right" width="60%">
+<p align="center">
+  <img src="images/06-01-track-main-terminal.png" width="48%">
+  <img src="images/06-01-track-bases-terminals.png" width="48%">
+</p>
 
 - Once the simulation is executed, **three** terminals pop up.
 - The first window (**picture on the left**) corresponds to the **main terminal** where you can follow the **progress** of the simulation. It is also where the **errors** are shown.
