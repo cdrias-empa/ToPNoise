@@ -126,6 +126,7 @@
 
 <img src="images/06-01-track-main-terminal.png" align="right" width="40%">
 
+<br clear="all">
 
 ## Simulation outputs
 
