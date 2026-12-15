@@ -56,5 +56,15 @@
 <img src="images/06-track-properties-clamps.png" align="right" width="60%">
 
 - Each rail pad is compressed by two clamps, each modelled using two **discrete edge elements**.
-- For our case, we assign stiffness in the **vertical direction only** and we give it a values of **0.75 kN/mm**. 
+- For our case, we assign stiffness in the **vertical direction only** and we give it a values of **0.75 kN/mm**.
+
+<br clear="all">
+
+> [!NOTE]
+> We will not include USPs in this tutorial. Leave it unchecked.
+
+### Ballast
+
+
+
 
