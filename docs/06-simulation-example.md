@@ -34,7 +34,7 @@
 
 ### Rail pads
 
-<img src="images/06-track-properties-rail-pads.png" align="right" width="50%">
+<img src="images/06-track-properties-rail-pads.png" align="right" width="60%">
 
 - Select Young's modulus and loss factor $\tan\delta$ for the **EVA** rail pads. These are the **stiff** pads commonly used in Switzerland.
 - Use the given Poisson's ratio and density to calculate the **stiffness** of the pads.
