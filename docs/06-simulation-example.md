@@ -86,6 +86,9 @@
 - For the Frequency Response Functions (FRFs), we extract them as **acceleration**. In this case, the resulting FRFs will be **accelerance [g/N]**.
 - When you click on the *Select frequencies...* button, a window with a list of frequencies pops up. We will use the default list which corresponds to  **350** logarithmically spaced frequencies between **10 and 5700 Hz**.
 
+### Inputs for BEM
+
+
 
 
 
