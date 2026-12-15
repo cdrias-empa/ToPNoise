@@ -109,7 +109,7 @@
 
 ## Simulation queue
 
-<img src="images/06-track-execution.png" align="right" width="45%">
+<img src="images/06-track-execution.png" align="right" width="60%">
 
 - Once you introduce all the parameters, click on *Add simulation to list*. This will include an item within the simulation queue labeled according to the *Simulation name* that you gave and the *Force position* that you selected.
 - Click on *Simulate all* to run the calculations.
