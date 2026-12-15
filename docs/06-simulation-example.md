@@ -80,9 +80,9 @@
 
 <img src="images/06-track-setup-parameters.png" align="right" width="45%">
 
-
 - For the second phase of the simulation (*Phase II*), we need to define the number of sleepers in the track we want to model. For the EVA rail pads that we are using for this tutorial, **400 sleepers** is enough to **avoid reflections** from the ends of the track.
 - The *Sleeper spacing* is greyed out. In the current version of the tool, this parameter cannot be modified.
+- For the typical Swiss tracks, the rail titl is **1/40**. 
 - For the Frequency Response Functions (FRFs), we extract them as **acceleration**. In this case, the resulting FRFs will be **accelerance [g/N]**.
 - When you click on the *Select frequencies...* button, a window with a list of frequencies pops up. We will use the default list which corresponds to  **350** logarithmically spaced frequencies between **10 and 5700 Hz**.
 
