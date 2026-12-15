@@ -107,7 +107,7 @@
 
 ## 1.5. Execution & Outputs
 
-## Simulation queue
+## Running the simulation
 
 <img src="images/06-track-execution.png" align="right" width="60%">
 
@@ -118,7 +118,17 @@
 > We selected only **one force position**. For this case, the eigenmodes calculation runs first. Once the modal bases are calculated, the harmonic response is calculated for **vertical and lateral unit forces**.
 > If **two force positions** were selected for the same track properties, the modes calculation is done **only once** and **reused** for the remaining positions.
 
-## 
+## Simulation progress
+
+
+
+## Simulation outputs
+
+# 2. Wheelset FE
+
+## 2.1. General
+
+
 
 
 
