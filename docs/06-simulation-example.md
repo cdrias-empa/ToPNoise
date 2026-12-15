@@ -124,9 +124,10 @@
 
 <br clear="all">
 
-<img src="images/06-01-track-main-terminal.png" align="right" width="45%">
-
-<img src="images/06-01-track-bases-terminals.png" align="right" width="45%">
+<p align="center">
+  <img src="images/06-01-track-main-terminal.png" width="48%">
+  <img src="images/06-01-track-bases-terminals.png" width="48%">
+</p>
 
 <br clear="all">
 
