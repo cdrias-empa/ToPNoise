@@ -34,3 +34,4 @@
 
 ### Rail pads
 
+<img src="images/06-track-properties-rails.png" align="right" width="50%">
