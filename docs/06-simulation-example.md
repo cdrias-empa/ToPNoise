@@ -145,6 +145,8 @@
 
 <img src="images/06-01-track-main-terminal-modes-over.png" align="right" width="50%">
 
+<br clear="all">
+
 ## Simulation outputs
 
 
