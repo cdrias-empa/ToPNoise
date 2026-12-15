@@ -103,6 +103,22 @@
 > [!NOTE]
 > TDR calculation requires the force to be applied at the mid-span for a nominal position on the rail head.
 
+<br clear="all">
+
+## 1.5. Execution & Outputs
+
+## Simulation queue
+
+<img src="images/06-track-execution.png" align="right" width="45%">
+
+- Once you introduce all the parameters, click on *Add simulation to list*. This will include an item within the simulation queue labeled according to the *Simulation name* that you gave and the *Force position* that you selected.
+- Click on *Simulate all* to run the calculations.
+
+> [!NOTE]
+> We selected only **one force position**. For this case, the eigenmodes calculation runs first. Once the modal bases are calculated, the harmonic response is calculated for **vertical and lateral unit forces**.
+> If **two force positions** were selected for the same track properties, the modes calculation is done **only once** and **reused** for the remaining positions.
+
+## 
 
 
 
