@@ -143,19 +143,12 @@
 
 ### Harmonic simulation
 
-<img src="images/06-01-track-main-terminal-modes-over.png" align="right" width="50%">
-<img src="images/06-01-track-harmonic-terminal.png" align="right" width="50%">
+<img src="images/06-01-track-main-terminal-modes-over.png" align="right" width="48%">
 
 - The message `Running eigenmodes simulation: "MODES" over` is shown when the modal calculation runs successfully.
 - The harmonic simulation starts when `Running harmonic simulation: "lat" ...` is displayed. The harmonic response is calculated for **lateral unit force first**.
 - In addition to the main terminal windows, another **4 terminal windows** pop up as the harmonic simulation starts (**bottom** screenshot). This because we chose the value of **4** for the number of jobs.
 - The harmonic simulation for **vertical unit force** runs directly after the lateral direction. When both direction are finished `Running harmonic simulation: "vert" over.` is displayed.
-
-<br clear="all">
-
-<img src="images/06-01-track-main-terminal-modes-over.png" align="right" width="48%">
-
-Your text goes here.
 
 <br clear="all">
 
