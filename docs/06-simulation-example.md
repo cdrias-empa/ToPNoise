@@ -132,7 +132,7 @@
   <img src="images/06-01-track-bases-terminals.png" width="49%">
 </p>
 
-- The message `Running eigenmodes simulation: "MODES" ...` is displayed (as in the **screenshot on the left**) when the modal calculation is starts.
+- The message `Running eigenmodes simulation: "MODES" ...` is displayed (as in the **screenshot on the left**) when the modal calculation starts.
 
 - The other two terminals (**screenshot on the right**) correspond to the calculation of the **two modal bases**. The two simulations run in **parallel**. These two windows will close once the modal caclulation runs successfully.
 
