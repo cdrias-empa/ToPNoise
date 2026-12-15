@@ -7,7 +7,7 @@ It combines Finite Element (FE) models of the track and wheelset, a Boundary Ele
 The four modules are accessible through the ToPNoise launcher.
 
 <p align="center">
-  <img src=".github/GUI_screenshot.png" alt="ToPNoise launcher" width="900">
+  <img src=".github/GUI_screenshot_2.png" alt="ToPNoise launcher" width="900">
 </p>
 
 ## Modules
