@@ -147,7 +147,9 @@
 <img src="images/06-01-track-main-terminal-jobs.png" align="right" width="50%">
 
 - The message `Running eigenmodes simulation: "MODES" over` is shown when the modal calculation runs successfully.
-- The start of the harmonic simulation begins when `Running harmonic simulation: "lat" ...` is displayed. The harmonic response is calculated for **lateral unit force first**.
+- The harmonic simulation starts when `Running harmonic simulation: "lat" ...` is displayed. The harmonic response is calculated for **lateral unit force first** and then for vertical direction.
+- The terminal (**bottom** screenshot) displays also the number of jobs running simultaneously.  
+- 
 
 <br clear="all">
 
