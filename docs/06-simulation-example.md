@@ -124,7 +124,7 @@
 
 <br clear="all">
 
-<img src="images/06-01-track-main-terminal.png" align="right" width="60%">
+<img src="images/06-01-track-main-terminal.png" align="right" width="40%">
 
 
 ## Simulation outputs
