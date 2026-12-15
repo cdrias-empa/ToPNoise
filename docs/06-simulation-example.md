@@ -37,7 +37,7 @@
 <img src="images/06-track-properties-rail-pads.png" align="right" width="60%">
 
 - Select Young's modulus and loss factor $\tan\delta$ for the **EVA** rail pads. These are the **stiff** pads commonly used in Switzerland.
-- Use the given Poisson's ratio and density to calculate the **stiffness** of the pads.
+- Use the given *Poisson's ratio* and *density* to calculate the **stiffness** of the pads.
 - We use the **SingleMat** mesh. It correpsonds to a **160x150 mm²** pad with a **7 mm** thickness.
 
 <br clear="all">
@@ -64,6 +64,12 @@
 > We will not include USPs in this tutorial. Leave it unchecked.
 
 ### Ballast
+
+<img src="images/06-track-properties-ballast.png" align="right" width="50%">
+
+- The ballast is modelled using **discrete spring-damper** elements connected to the bottom of the sleepers (or USPs when it is selected). The available material proprties files `E_bal_viscoelastic` and `tanD_bal_viscoelastic` correspond to frequency-dependent Young's modulus and $\tan\delta$ fitted from **measurements**.
+- The *Virtual height* is the effective height of the ballast bed. The *Effective area coef* is the ratio between the loaded area of the ballast and the area of the bottom surface of the sleeper. With the given *Poisson's ratio*, they are used to calculate the **effective stiffness** of the ballast. 
+
 
 
 
