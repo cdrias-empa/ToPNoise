@@ -144,7 +144,7 @@
 ### Harmonic simulation
 
 <img src="images/06-01-track-main-terminal-modes-over.png" align="right" width="50%">
-<img src="images/06-01-track-main-terminal-jobs.png" align="right" width="50%">
+<img src="images/06-01-track-main-harmonic-terminal.png" align="right" width="50%">
 
 - The message `Running eigenmodes simulation: "MODES" over` is shown when the modal calculation runs successfully.
 - The harmonic simulation starts when `Running harmonic simulation: "lat" ...` is displayed. The harmonic response is calculated for **lateral unit force first** and then for vertical direction.
