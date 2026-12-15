@@ -44,4 +44,5 @@
 
 ### Sleepers
 
+<img src="images/06-track-properties-sleepers.png" align="right" width="60%">
 
