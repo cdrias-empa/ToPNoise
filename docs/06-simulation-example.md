@@ -46,5 +46,5 @@
 
 <img src="images/06-track-properties-sleepers.png" align="right" width="60%">
 
-- We use the **B91 concrete sleeper**, also commonly used in Switzerland. For this sleepers, the 214 mm height corresponds to the vertical distance between the bottom of the sleeper and the centre of the surface in contact with the rail pad.
+- We use the **B91 concrete sleeper**, also commonly used in Switzerland. For this sleepers, the **214 mm** height corresponds to the vertical distance between the bottom of the sleeper and the centre of the surface in contact with the rail pad.
 - The values given for the material properties are the typical values for **concrete** sleepers. 
