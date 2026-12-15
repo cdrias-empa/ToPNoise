@@ -30,5 +30,7 @@
 
 - Select the **60E2** rail profile. The material properties in the screenshot correspond to the values for **steel**.
 
+<br clear="all">
+
 ### Rail pads
 
