@@ -88,6 +88,7 @@
 
 ### Inputs for BEM
 
+<img src="images/06-track-setup-BEM.png" align="right" width="45%">
 
 
 
