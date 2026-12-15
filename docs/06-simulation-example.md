@@ -154,7 +154,7 @@
 
 <p align="center">
   <img src="images/06-01-track-harmonic-terminal.png" width="48%">
-  <img src="images/06-01-track-main-terminal-modes-over.png" width="48%">
+  <img src="images/06-01-track-main-terminal-harmonic-over.png" width="48%">
 </p>
 
 ## Simulation outputs
