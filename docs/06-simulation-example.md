@@ -124,13 +124,13 @@
 
 ### Modes calculation
 
+- Once the simulation is executed, **three** terminals pop up.
+- The first window (**picture on the left**) corresponds to the **main terminal** where you can follow the **progress** of the simulation. It is also where the **errors** are shown.
+
 <p align="center">
   <img src="images/06-01-track-main-terminal.png" width="49%">
   <img src="images/06-01-track-bases-terminals.png" width="49%">
 </p>
-
-- Once the simulation is executed, **three** terminals pop up.
-- The first window (**picture on the left**) corresponds to the **main terminal** where you can follow the **progress** of the simulation. It is also where the **errors** are shown.
 
 > [!NOTE]
 > If you see `Running eigenmodes simulation: "MODES" ...` (as in the screenshot on the left), this means that the modal calculation is running.
