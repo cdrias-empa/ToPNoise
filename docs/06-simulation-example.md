@@ -93,7 +93,7 @@
 - We check both extraction tick boxes so that the displacement field on the surface of the rail and sleepers is saved for later Boundary Element (BE) calculation.
 - We set the N° of sleeper sections to extract to **45**. This means that we extract the displacement field on 45 sleepers left and right of the sleeper on which the load is applied. This corresponds to **91 sleepers** (54.6 m track length).
 
-### Predefned inputs - force position
+### Predefned inputs - Force position
 
 <img src="images/06-track-setup-predefined-inputs.png" align="right" width="45%">
 
