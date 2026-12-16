@@ -158,11 +158,6 @@
 
 ## Simulation outputs
 
-- You will find a folder in the `Ouput folder` that you selected with the name of the simulation that you chose.
-- The results folder contains the results for the selected contact position(s) (**top left** screenshot).
-- It contains the `Modes` folder which can be re-selected and used for a new harmonic simulation without repeating the modal calculation.
-- `Phase 1` folder contains files generated after the modes calculation.
-
 <p align="center">
   <img src="images/06-01-track-output-main-folder.png" width="49%">
   <img src="images/06-01-track-output-secondary-folder.png" width="49%">
@@ -172,6 +167,10 @@
 
 <img src="images/06-01-track-output-tertiary-folder.png" align="right" width="30%">
 
+- You will find a folder in the `Ouput folder` that you selected with the name of the simulation that you chose.
+- The results folder contains the results for the selected contact position(s) (**top left** screenshot).
+- It contains the `Modes` folder which can be re-selected and used for a new harmonic simulation without repeating the modal calculation.
+- `Phase 1` folder contains files generated after the modes calculation.
 - We selected `Midspan_nominal` as the contact position. If the simulation ran properly, you should see `lat` and `vert` folders inside the corresponding folder (**top right** screenshot). Inside each, and within the `Outputs` folder are the main results (**bottom right** screenshot). Refer to [Section 2.7 – Results](02-track.md#27-results) for the description of each file.
 - All the FRFs are stored in `FRF.txt`.
 - When *Compute TDR* is selected then the vertical and lateral TDRs are saved in `TDR.txt`.    
