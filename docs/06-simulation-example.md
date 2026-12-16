@@ -163,6 +163,8 @@
   <img src="images/06-01-track-output-main-folder.png" width="48%">
 </p>
 
+<br clear="all">
+
 <img src="images/06-01-track-output-secondary-folder.png" align="right" width="30%">
 
 <br clear="all">
