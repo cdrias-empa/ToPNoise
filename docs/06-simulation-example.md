@@ -162,9 +162,9 @@
 
 <img src="images/06-01-track-output-secondary-folder.png" align="right" width="30%">
 
-<br clear="all">
-
 <img src="images/06-01-track-output-tertiary-folder.png" align="right" width="30%">
+
+<br clear="all">
 
 - Text here
 - Text here
