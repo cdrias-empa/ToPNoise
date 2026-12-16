@@ -188,5 +188,11 @@
 - In the *General* tab, enter a name for your wheelset simulation and browse to the folder where you want to save your results. A folder with the name that you gave is created within this output folder.
 - We are running a simulation from scratch so keep *Compute modes* checked.
 
+## 2.2. Geometry and material properties
+
+<img src="images/06-02-wheelset-geometry-material.png" align="right" width="60%">
+
+- Select the small wheels geometry. This correspond to a passenger wheelset with a **diameter of 750 mm**.
+- 
 
 
