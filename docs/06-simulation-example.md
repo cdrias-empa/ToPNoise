@@ -159,8 +159,8 @@
 ## Simulation outputs
 
 <p align="center">
-  <img src="images/06-01-track-output-main-folder.png" width="48%">
-  <img src="images/06-01-track-output-secondary-folder.png" width="48%">
+  <img src="images/06-01-track-output-main-folder.png" width="49%">
+  <img src="images/06-01-track-output-secondary-folder.png" width="49%">
 </p>
 
 <br clear="all">
