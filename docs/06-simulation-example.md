@@ -158,16 +158,17 @@
 
 ## Simulation outputs
 
+- You will find a folder in the `Ouput folder` that you selected with the name of the simulation that you chose.
+
 <p align="center">
-  <img src="images/06-01-track-output-main-folder.png" width="49%">
-  <img src="images/06-01-track-output-secondary-folder.png" width="49%">
+  <img src="images/06-01-track-output-main-folder.png" width="40%">
+  <img src="images/06-01-track-output-secondary-folder.png" width="40%">
 </p>
 
 <br clear="all">
 
 <img src="images/06-01-track-output-tertiary-folder.png" align="right" width="30%">
 
-- You will find a folder in the `Ouput folder` that you selected with the name of the simulation that you chose.
 - The results folder contains the results for the selected contact position(s) (**top left** screenshot).
 - It contains the `Modes` folder which can be re-selected and used for a new harmonic simulation without repeating the modal calculation.
 - `Phase 1` folder contains files generated after the modes calculation.
