@@ -160,7 +160,7 @@
 
 <img src="images/06-01-track-output-main-folder.png" align="right" width="30%">
 
-<img src="images/06-01-track-output-main-folder.png" align="right" width="30%">
+<img src="images/06-01-track-output-secondary-folder.png" align="right" width="30%">
 
 <br clear="all">
 
