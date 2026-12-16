@@ -198,4 +198,11 @@
 - The given material properties correspond to **steel**.
 - We use **Nominal** damping. These, values are adapted from **[1]**  and they are assigned based on the number of **nodal diameters** of the wheelset modes.
 
+## 2.3. Contact position and frequency range
+
+<img src="images/06-02-wheelset-force-frequency.png" align="right" width="60%">
+
+
+
+
 
