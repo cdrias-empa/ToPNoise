@@ -156,7 +156,16 @@
 
 ## Simulation outputs
 
+<img src="images/track-output-main-folder.png" align="right" width="30%">
 
+<img src="images/track-output-main-folder.png" align="right" width="30%">
+<img src="images/track-output-tertiary-folder.png" align="right" width="30%">
+
+- Text here
+- Text here
+- Text here
+
+<br clear="all">
 
 # 2. Wheelset FE
 
