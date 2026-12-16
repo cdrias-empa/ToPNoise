@@ -192,10 +192,10 @@
 
 <img src="images/06-02-wheelset-geometry-material.png" align="right" width="60%">
 
-- Select the small wheels geometry. This correspond to a passenger wheelset with a **diameter of 750 mm**.
+- Select the small wheels geometry. This correspond to a **passenger** wheelset with a **diameter of 750 mm**.
 - We set the *FRF type* to **Accelerance [g/N]**.
 - Check the *Export vibration field for BEM* so that the necessary files for the BE calculation are stored.
 - The given material properties correspond to **steel**.
-- We use **Nominal** damping. These, values are adapted from **[1]**  and they are assigned based on the number of nodal diameters of the wheelset modes.
+- We use **Nominal** damping. These, values are adapted from **[1]**  and they are assigned based on the number of **nodal diameters** of the wheelset modes.
 
 
