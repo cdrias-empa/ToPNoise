@@ -174,7 +174,8 @@
 - `Phase 1` folder contains files generated after the modes calculation.
 - We selected `Midspan_nominal` as the contact position. If the simulation ran properly, you should see `lat` and `vert` folders inside the corresponding folder (**top right** screenshot). Inside each, and within the `Outputs` folder are the main results (**bottom right** screenshot). Refer to [Section 2.7 – Results](02-track.md#27-results) for the description of each file.
 - All the FRFs are stored in `FRF.txt`.
-- When *Compute TDR* is selected then the vertical and lateral TDRs are saved in `TDR.txt`.    
+- When *Compute TDR* is selected then the vertical and lateral TDRs are saved in `TDR.txt`.
+- Now that the track simulation is done we move to the wheelset simulation.   
 
 <br clear="all">
 
