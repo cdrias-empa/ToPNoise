@@ -154,6 +154,8 @@
   <img src="images/06-01-track-main-terminal-harmonic-over.png" width="48%">
 </p>
 
+<br clear="all">
+
 ## Simulation outputs
 
 <img src="images/06-01-track-output-main-folder.png" align="right" width="30%">
