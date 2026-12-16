@@ -181,8 +181,14 @@
 
 # 2. Wheelset FE
 
+<br clear="all">
+
 ## 2.1. General
 
+- In the *General* tab, enter a name for your wheelset simulation and browse to the folder where you want to save your results. A folder with the name that you gave is created within this output folder.
+- 
+
+<img src="images/06-02-wheelset-general.png" align="right" width="50%">
 
 
 
