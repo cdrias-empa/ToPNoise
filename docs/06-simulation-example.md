@@ -120,7 +120,7 @@
 
 <br clear="all">
 
-## Simulation progress
+### Simulation progress
 
 ### Modes calculation
 
@@ -205,7 +205,9 @@
 - Three positions on the wheel tread are available. We select the **nominal** position located **7 cm** from the back face rim of the wheel.
 - Set the frequency range to **10-5700 Hz**.
 
-## 2.4. Execution
+## 2.4. Execution & Outputs
+
+### Running the simulation
 
 <img src="images/06-02-wheelset-execution.png" align="right" width="60%">
 
@@ -215,7 +217,7 @@
 
 <br clear="all">
 
-## 2.5. Execution & Outputs
+### Simulation progress
 
 - When you start the simulation two terminal windows pop up.
 - Similar to the track model, the first window (**left screenshot**) is the **main** terminal. It displays the overall **progress** of the simulation. The highlighted parts in the screenshot show the beginning and end of the modes and harmonic simulations.
@@ -227,6 +229,8 @@
   <img src="images/06-02-wheelset-main-terminal.png" width="48%">
   <img src="images/06-02-wheelset-secondary-terminal.png" width="48%">
 </p>
+
+## Simulation outputs
 
 
 
