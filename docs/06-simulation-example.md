@@ -215,7 +215,10 @@
 
 ## 2.5. Execution & Outputs
 
-
+<p align="center">
+  <img src="images/06-02-wheelset-main-terminal.png" width="48%">
+  <img src="images/06-02-wheelset-secondary-terminal.png" width="48%">
+</p>
 
 
 
