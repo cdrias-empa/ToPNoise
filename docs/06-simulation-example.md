@@ -156,7 +156,7 @@
 
 <br clear="all">
 
-## Simulation outputs
+### Simulation outputs
 
 - You will find a folder in the `Ouput folder` that you selected with the name of the simulation that you chose.
 
