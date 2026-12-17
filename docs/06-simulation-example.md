@@ -188,7 +188,9 @@
 - In the *General* tab, enter a name for your wheelset simulation and browse to the folder where you want to save your results. A folder with the name that you gave is created within this output folder.
 - We are running a simulation from scratch so keep *Compute modes* checked.
 
-## 2.2. Geometry and material properties
+## 2.2. Modes and properties
+
+### Geometry and material properties
 
 <img src="images/06-02-wheelset-geometry-material.png" align="right" width="60%">
 
@@ -198,14 +200,14 @@
 - The given material properties correspond to **steel**.
 - We use **Nominal** damping. These, values are adapted from **[1]**  and they are assigned based on the number of **nodal diameters** of the wheelset modes.
 
-## 2.3. Contact position and frequency range
+### Contact position and frequency range
 
 <img src="images/06-02-wheelset-force-frequency.png" align="right" width="60%">
 
 - Three positions on the wheel tread are available. We select the **nominal** position located **7 cm** from the back face rim of the wheel.
 - Set the frequency range to **10-5700 Hz**.
 
-## 2.4. Execution & Outputs
+## 2.3. Execution & Outputs
 
 ### Running the simulation
 
@@ -230,7 +232,7 @@
   <img src="images/06-02-wheelset-secondary-terminal.png" width="48%">
 </p>
 
-## Simulation outputs
+### Simulation outputs
 
 
 
