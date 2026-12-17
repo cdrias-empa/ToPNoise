@@ -107,7 +107,7 @@
 
 ## 1.5. Execution & Outputs
 
-## Running the simulation
+### Running the simulation
 
 <img src="images/06-track-execution.png" align="right" width="60%">
 
@@ -211,7 +211,9 @@
 
 - Once you enter all the parameters click on *Add to queue*. If no error message is shown, an item is added to the queue table.
 - The simulation is labeled according to the name you entered  and contact position.
-- Click on *Start queue* and track the simulation progress in the *Status* column.  
+- Click on *Start queue* and track the simulation progress in the *Status* column.
+
+  
 
 
 
