@@ -122,7 +122,7 @@
 
 ### Simulation progress
 
-### Modes calculation
+#### Modes calculation
 
 - Once the simulation is executed, **three** terminals pop up.
 - The first window (**picture on the left**) corresponds to the **main terminal** where you can follow the **progress** of the simulation. It is also where the **errors** are shown.
@@ -138,7 +138,7 @@
 
 <br clear="all">
 
-### Harmonic simulation
+#### Harmonic simulation
 
 <img src="images/06-01-track-main-terminal-modes-over.png" align="right" width="48%">
 
