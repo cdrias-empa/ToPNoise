@@ -217,6 +217,12 @@
 
 ## 2.5. Execution & Outputs
 
+- When you start the simulation two terminal windows pop up.
+- Similar to the track model, the first window (**left screenshot**) is the **main** terminal. It displays the overall **progress** of the simulation. The highlighted parts in the screenshot show the beginning and end of the modes and harmonic simulations.
+- The harmonic simulation uses the calculated **modal basis** to calculate the response for **vertical** and **lateral** **unit forces** separately.
+- The message `runSingleSimu.py finished` is displayed when the simulation is over.
+- The second window (**screenshot on the right**) is an auxilary window that displays the details of the calculation steps. 
+
 <p align="center">
   <img src="images/06-02-wheelset-main-terminal.png" width="48%">
   <img src="images/06-02-wheelset-secondary-terminal.png" width="48%">
