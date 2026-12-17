@@ -205,6 +205,11 @@
 - Three positions on the wheel tread are available. We select the **nominal** position located 7 cm from the back face rim of the wheel.
 - Set the frequency range to **10-5700 Hz**.
 
+## 2.4. Execution
+
+<img src="images/06-02-wheelset-execution.png" align="right" width="60%">
+
+
 
 
 
